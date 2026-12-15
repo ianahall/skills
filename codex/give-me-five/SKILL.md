@@ -15,6 +15,8 @@ State the intended user, the decision, what stays fixed and any assumptions. Ask
 
 ## Explore and verify
 
+**Push beyond the obvious.** Treat exploration as an opportunity to discover possibilities the user may never have imagined. Explore emerging interaction patterns, expressive motion, unexpected functionality, spatial relationships and technically ambitious ideas where relevant. Challenge assumptions about how the experience should work. Include genuinely surprising directions that remain purposeful, desirable and feasible. Demonstrate their potential through working interactions. Novelty alone is insufficient.
+
 Choose distinct mechanisms that test competing answers to the decision. Give each a reason it might win and a real cost. Vary only the open dimensions. Avoid fixed categories. If the brief supports fewer credible options, explain the constraint and show the viable set.
 
 For UI, follow [the viewer recipe](references/viewer.md). Build just the interaction being compared at equal fidelity in isolated local files. Use representative synthetic data. Label simulations. Keep production files untouched during exploration.
