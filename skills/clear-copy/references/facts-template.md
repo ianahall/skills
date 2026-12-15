@@ -18,10 +18,10 @@ Each offer: what the client gets, how long it takes, the price or price range if
 
 ## Proof bank
 
-Only real, checkable results. For each: client (and whether we may name them), what we did, the result as a number or visible change, the date, and a quote with the person's name and role if we have permission.
+Only real, checkable results. Where a result comes from is one question; whether we may publish it is another. Record both.
 
-| Client | May we name them? | What we did | Result | Source or date |
-|---|---|---|---|---|
+| Client | What we did | Result, in the wording we may use | Source | Date | May we name them? | May we quote them? |
+|---|---|---|---|---|---|---|
 
 ## Voice
 

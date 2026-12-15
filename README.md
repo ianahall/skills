@@ -43,10 +43,10 @@ clear-copy closes that gap by asking before it writes.
 
 - **It asks for the instance.** Say "we help teams align on strategy" and it asks what happened, for whom, and what the client would have seen. The answer is usually the copy.
 - **It asks what this piece is for, every time.** It reads your company's own files for background (objectives, positioning, a facts file), but those never say what this page or email is meant to do. So before it writes or reviews, it asks: what are you trying to accomplish with this copy, specifically? A page whose proof supports a different promise gets caught here, before anyone polishes a sentence.
-- **It won't invent proof.** No made-up numbers, clients or quotes. It leaves a marked gap and a question: `[proof: what changed for the client, as a number?]`.
+- **It keeps the truth through the edit.** No made-up numbers, clients or quotes, and no rewrite that says more than the facts do: a two-week pilot stays a two-week pilot. Where a fact is missing it leaves a marked gap and a question: `[proof: what changed for the client, as a number?]`.
 - **It shows the copy before the design.** With Figma connected, it can put the agreed words into a plain grey-box frame, so you see the message at its real length and order before a designer starts. Changing your mind then costs ten minutes, not a redesign.
 - **It reasons from sources and says so.** The writing advice is paraphrased from Steven Pinker and William Zinsser. The messaging advice comes from Nielsen Norman Group's reading studies and from practitioners. Each point is marked with where it came from and how well supported it is, and Claude is told to use its own judgment and say when it departs from them.
-- **It sends you to a real reader.** Once you've briefed it, it shares your blind spots. It ends by naming one kind of person outside your company who should read the piece before it ships.
+- **It gives you a reader test.** Once you've briefed it, it shares your blind spots. For a substantial piece it suggests showing the copy to one person like your reader and asking a single neutral question, such as "What would you expect to pay?"
 
 ### The advice inside
 
@@ -64,7 +64,7 @@ The skill carries the working advice of people who have thought hard about clear
 - "Due to the fact that" is "because". "At this point in time" is "now".
 
 **Nielsen Norman Group** (reading studies)
-- People scan web pages and take in about a fifth of the words. Headings have to make sense read alone.
+- People scan web pages; by one estimate they have time to read about a fifth of the words. Headings have to make sense read alone.
 - In their test, neutral wording beat promotional wording. Readers spend effort discounting hype.
 
 **April Dunford, Jakob Nielsen and others** (positioning and messaging)
@@ -75,17 +75,31 @@ Where these disagree, the skill says so and picks a side. Pinker would stop Zins
 
 ### An example
 
+A made-up exchange.
+
 > **You:** I need a LinkedIn post about our AI work for operations leaders. We help them leverage AI to drive operational efficiency.
 >
-> **Claude:** Any firm selling AI could say that, and an operations leader can't picture it. Pick one client. What was going wrong before you arrived, what did you do, and what would someone walking through their operation see now?
+> **Claude:** Any firm selling AI could say that, and an operations leader can't picture it. Pick one client. What was going wrong before you arrived, and what did you do?
 >
-> **You:** One had a pilot that sat unused for months. We rebuilt it around what the warehouse team did each morning, and now people use it.
+> **You:** One had a pilot that sat unused for months. We rebuilt it around what the warehouse team did each morning, and now they use it.
 >
-> **Claude:** That story is the post. *(A 110-word draft follows, opening on the unused pilot, with a marked gap for what the warehouse team does first each morning.)*
+> **Claude:** That story is the post. What would you like another operations leader to do after reading it?
+>
+> **You:** Tell us where their own pilots stalled.
+>
+> **Claude:**
+>
+> Our AI pilot sat unused for months.
+>
+> We rebuilt it around what the warehouse team did each morning. Now they use it.
+>
+> If your team tried a pilot and went back to the old routine, where did the pilot get in the way?
+
+The post doesn't claim the team got faster, because nobody said they did.
 
 ### Your company's facts
 
-The skill looks for a file named `copy-facts.md` in the folder you're working in: your audiences, offers and real results. There's a template in `skills/clear-copy/references/facts-template.md`. Keep yours private. This repo holds none.
+The skill works with no setup: it asks for what it needs. To save re-explaining, it also reads what your project folder already holds, such as project instructions, positioning or voice notes, and a file named `copy-facts.md` with your audiences, offers and real results. There's a template in `skills/clear-copy/references/facts-template.md`. Keep yours private, in your own project. This repo holds none, and the skill uses only the facts of the project it's working in.
 
 ### Sources
 

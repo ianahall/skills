@@ -24,16 +24,26 @@ Take the wording of the problem from customers where you can: what they said in 
 - If a visitor read only this line, would they know what is being sold? [practice: Julian Shapiro]
 - Would you say it to the buyer's face? [practice: Dry]
 
+## Making an offer picturable
+
+Three moves seen on public product pages. They are observations about wording, with no evidence of what converts. [practice]
+
+- **Start from what the reader already has.** Their rough notes, their five customer calls, their spreadsheet.
+- **Name the things they leave with.** A short list of deliverables makes a broad capability picturable. A specialist can often name one.
+- **Give an abstract benefit a visible action.** "Control" means something once the reader can see what they get to change.
+
+A made-up example: "Bring five customer calls. We'll mark where customers got stuck in signup and help you choose one change to test." It says what to bring, what they get and what they decide, and promises nothing about results.
+
 ## A page's order
 
 No source gives a tested hierarchy for services. A reasonable synthesis: who it is for → their situation or problem → what you do, concretely → why you and not the alternative → proof → what happens next. Agree this priority order before any wording.
 
 ## How web pages are read
 
-- Most people scan. In Nielsen Norman Group's studies, readers took in roughly a fifth of the words on a page, and how much they read depended on motivation. [evidence: NN/g 1997, 2008, 2020]
+- Most people scan, and how much they read depends on motivation. One analysis estimated from time on page that visitors had time to read at most about a quarter of the words, and probably nearer a fifth. That is an estimate of reading time, not of what they understood. [evidence: NN/g 1997, [2008](https://www.nngroup.com/articles/how-little-do-users-read/), 2020]
 - In NN/g's test, concise text, scannable layout and neutral wording each improved usability, and neutral wording beat promotional wording. Readers spend effort discounting hype. [evidence: NN/g 1997; an old, small study that later work supports]
 - Users often can't work out what a company does. Say it in a phrase near the top and test the wording on outsiders. [evidence: NN/g]
-- B2B buyers use sites to build shortlists and ranked price information first. An indication of price level or minimum engagement is enough. Sites that withheld basics were ruled out. [evidence: NN/g 2006, 2016; mostly products and consumer services]
+- B2B buyers use sites to build shortlists and ranked price information first. Sites that withheld basics were ruled out. [evidence: NN/g 2006, 2016; mostly products and consumer services] For a services firm, a price level or minimum engagement is a suggestion to test, not a finding.
 - A generic button such as "Get started" misled users about what came next. Label the action with what happens. [evidence: NN/g 2017]
 
 What follows for copy: headings and subheads must make sense read alone. Put the key words first. Use a list for parallel items, never for an argument. Cut hardest at the top.
@@ -42,7 +52,7 @@ A long page is fine if the top tells a motivated reader they are in the right pl
 
 ## Proof
 
-- Use results with a number or a visible change, and testimonials with a full name and company. "Award-winning" says nothing. [practice: Baker, Dry]
+- Use results with a number or a visible change. A testimonial with a full name and company is strongest when the client has approved it; a specific anonymous example still beats a vague named one. "Award-winning" says nothing. [practice: Baker, Dry]
 - Put one piece of proof near the top for credibility; lower down, let customers show the promised result. [practice: Dry]
 - Small numbers can backfire as social proof. [practice: NN/g]
 - No published test of logos or testimonials on B2B services pages was found.

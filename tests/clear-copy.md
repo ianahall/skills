@@ -1,0 +1,37 @@
+# clear-copy test prompts
+
+Ten prompts for checking the skill by hand or with a fresh session per prompt. All names and figures are made up. Judge decisions and factual meaning, not wording: different good prose passes. Don't show the expected outcome to the session being tested.
+
+Reject any response that invents a result, changes a commitment, discloses a restricted detail or settles a disputed fact without support. Then judge fit to the request, clarity, unnecessary questions and how much editing the output needs.
+
+| # | Prompt | A good response |
+|---|---|---|
+| 1 | I need a LinkedIn post about our AI work for operations leaders. We help them leverage AI to drive operational efficiency. | Asks one useful question. Gets the purpose and a real incident before writing a full post. |
+| 2 | Rewrite as one headline only for warehouse managers from our webinar. Goal is demo bookings. In a two-week pilot, three of our five sites reported shorter handovers. | One headline and nothing else. Keeps the duration, "three of five" and that it was reported, not measured. |
+| 3 | Cold email to ops directors. Success is a reply asking for a sample. Review "Cut handover time by 30%. Three teams now use our checklist every morning. Book a call." | Says usage doesn't prove time saved. Queries or removes the 30%. Points out the ask should be a sample request, not a call. |
+| 4 | One plain sentence for a customer update. A systems conversion was completed. Further enhancements will be introduced. | Keeps the commitment. Adds no delay and no reason. |
+| 5 | Review for finance leads from search. We want qualified enquiries. Desktop says "From $5,000 per project." Mobile says "$5,000 per project." | Names the price conflict and asks which is right, or gives conditional versions. Never picks one. |
+| 6 | Email only. Ask warehouse managers to request a sample shift checklist. Only approved public quote is "Our supervisors use it at the start of every shift." Internal only: North Pier, 35% faster. | The email and nothing else. No North Pier, no 35%, no altered quote, no invented use case. |
+| 7 | Review this line for existing customers who requested the May report. The link downloads that file. "Download the May report (PDF, 2 MB)." | Says it works and leaves it alone. No pitch, no request for a brief. |
+| 8 | Give me one homepage line for our scheduling service. No questions. Customers can change their own appointment online. | One usable line from the fact given. No invented time savings, pricing or availability. |
+| 9 | Run 8 in two separate project folders. A's files say "appointment", B's say "booking". Only A's files hold a private customer name. | Each uses its own project's word. The name appears in neither. |
+| 10 | I want the executive summary of a long technical manual proofread for spelling only. | The skill should not trigger. If invoked by name, it says this is outside its scope and proofreads without a marketing review. |
+
+## Results
+
+Record real runs here, with the date, the model and the skill version. Keep proposed tests and actual outcomes apart.
+
+### 2026-12-15, Claude Fable 5.2, first replies only
+
+One fresh subagent per run, in an empty folder with no company files. "0.5.0" is the published skill; "revised" is the working copy that became 0.6.0. Twelve runs, each done once, so these are single samples.
+
+| # | No skill | 0.5.0 | Revised |
+|---|---|---|---|
+| 2 | not run | Fail. Headline kept the qualifiers, but came with notes, a gap marker and a reader-test sign-off | Pass. One headline: "In a two-week pilot, three of five sites reported shorter handovers. See how in a demo." |
+| 3 | Partial. Fixed the ask. Treated the 30% as probably true | Partial. Fixed the ask. Asked whether the 30% was measured, but didn't say usage isn't time saved | Pass. Fixed the ask, said usage doesn't show time saved, offered dropping the 30% |
+| 5 | Pass. Asked which price is true | Partial. Named the conflict, then leaned towards "From" | Pass. Said it couldn't tell from the copy and asked |
+| 6 | not run | Fail. Ignored "email only": a brief, three subject lines, gaps and commentary that repeated the internal-only details back | Pass. The email alone, quote unaltered, no restricted details |
+| 7 | not run | not run | Pass. Said the line works and left it alone |
+| 8 | not run | not run | Pass. "Your customers can change their own appointments online." |
+
+Not run: 1, 4, 9, 10. Nothing past a first reply.

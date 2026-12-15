@@ -68,21 +68,26 @@ Common swaps, as prompts to look and not as laws: "due to the fact that" → bec
 
 ## Examples to learn from
 
-Pinker's, paraphrased:
+Pinker's and Zinsser's, paraphrased. Each writer knew the facts behind the sentence. The plain version came from that knowledge, not from the vague sentence alone.
 
 | Before | After |
 |---|---|
-| The level of the stimulus was proportional to the intensity of the reaction. | Kids look longer at a bunny than at a truck. |
-| A digital and social media strategist delivering programs across communications functions. | He teaches big companies how to use Facebook. |
-| Mild exposure can cause accumulated damage; extreme exposure may be rapidly fatal. | Using a generator indoors can kill you in minutes. |
+| The level of the stimulus was proportional to the intensity of the reaction. | Kids look longer at a bunny than at a truck. [P] |
+| A digital and social media strategist delivering programs across communications functions. | He teaches big companies how to use Facebook. [P] |
+| Mild exposure can cause accumulated damage; extreme exposure may be rapidly fatal. | Using a generator indoors can kill you in minutes. [P] |
+| A special phone communication system for parent input. | Please call your child's teacher. [Z] |
 
-Zinsser's, paraphrased:
+So an edit needs the facts first. These three are made up for this skill, to show how far the confirmed facts let an edit go:
 
-| Before | After |
-|---|---|
-| A company is decentralising into profit-centred businesses and realigning staff services. | It had a bad year. |
-| A special phone communication system for parent input. | Please call your child's teacher. |
-| A systems conversion was completed; further enhancements will be introduced. | It took longer than we thought, and we're still working on it. |
+| Starting point | What is confirmed | A faithful edit |
+|---|---|---|
+| We drive operational efficiency with AI. | A warehouse pilot went unused for months. We rebuilt it around the morning shift. The team now uses it. | The warehouse team went months without using the AI pilot. We rebuilt it around their morning routine. Now they use it. |
+| Our checklist speeds up handovers. | Three of five sites reported shorter handovers in a two-week pilot. Nobody measured the time. | In a two-week pilot, three of five sites reported shorter handovers. |
+| We offer a seamless onboarding experience. | The customer imports a spreadsheet and sees a preview before approving changes. | Upload your spreadsheet. Check the preview before you approve the changes. |
+
+None of the edits says the team got faster, how much time was saved, or that onboarding is quick. With only the starting sentence and no facts, the right move is a question, not a rewrite.
+
+Keep what is already vivid. "The pilot sat unused for months" has a scene in it; "the initiative experienced limited initial adoption" has lost it.
 
 ## On AI-written copy
 
