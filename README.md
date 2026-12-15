@@ -1,10 +1,27 @@
 # Clear
 
-A set of skills for Claude that settle what a piece of work is for before polishing it. Each one is a folder of plain markdown: no scripts, nothing to configure. They install together as one plugin named `clear`, and each skill shows up as `clear:<name>`.
+A set of skills for Claude that settle what a piece of work is for before polishing it. They install together as one plugin named `clear`, and each skill shows up as `clear:<name>`.
 
 | Skill | What it's for |
 |---|---|
 | [clear:copy](#clearcopy) | Plan, write and review marketing copy that fits its purpose, using writing advice from Steven Pinker and William Zinsser |
+| [clear:give-me-five](#cleargive-me-five) | Try five ways to solve one design problem, compare two finalists and see which one Claude recommends |
+
+## clear:give-me-five
+
+Try this in Claude Code after [installing Clear](#install).
+
+```text
+/clear:give-me-five blind Explore ways to set a reminder on a task. Keep the current task list layout.
+```
+
+Open the resulting HTML file in a browser. Switch between A–E, try the same task in each, or compare two side by side. Choose a direction and copy your feedback into chat before closing the page. In blind mode, the recommendation stays folded away until you open it.
+
+- Use `interview` for a short creative brief, or `concepts` for ideas in chat without building prototypes.
+- Try `refine C` or `combine A D` in the same conversation to explore another round.
+- For motion, games, identity or writing, the skill adapts the comparison to the medium.
+
+The bundled viewer builder uses Python 3 and its standard library. It runs locally when building previews. No APIs or extra packages are required by the builder. The skill can also assemble the page directly. The existing copy skill remains Markdown only.
 
 ## clear:copy
 
@@ -94,7 +111,7 @@ Restart the app or start a new session.
 
 **Cowork.** In Customize, open Plugins, add a marketplace, enter `ianahall/clear-skills` and install clear.
 
-**By hand.** Copy the `skills/copy` folder into `~/.claude/skills/` as `clear-copy`.
+**By hand.** To install only Give Me Five, copy the entire `skills/give-me-five` directory to `~/.claude/skills/give-me-five` and use `/give-me-five`. For Copy alone, copy `skills/copy` into `~/.claude/skills/` as `clear-copy`.
 
 ## Updates
 
