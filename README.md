@@ -86,13 +86,13 @@ Not yet tested on a second machine or in Cowork.
 **Claude Code, or the Code tab of the Claude desktop app.** In a terminal:
 
 ```
-claude plugin marketplace add ianahall/skills
-claude plugin install clear@ianahall-skills
+claude plugin marketplace add ianahall/clear-skills
+claude plugin install clear@clear-skills
 ```
 
 Restart the app or start a new session.
 
-**Cowork.** In Customize, open Plugins, add a marketplace, enter `ianahall/skills` and install clear.
+**Cowork.** In Customize, open Plugins, add a marketplace, enter `ianahall/clear-skills` and install clear.
 
 **By hand.** Copy the `skills/copy` folder into `~/.claude/skills/` as `clear-copy`.
 
@@ -101,8 +101,8 @@ Restart the app or start a new session.
 Claude doesn't update third-party plugins by itself unless you turn auto-update on for this marketplace. By hand:
 
 ```
-claude plugin marketplace update ianahall-skills
-claude plugin update clear@ianahall-skills
+claude plugin marketplace update clear-skills
+claude plugin update clear@clear-skills
 ```
 
 ## License

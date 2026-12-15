@@ -1,6 +1,6 @@
 {
   "name": "clear",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Clear: skills that settle what a piece of work is for before polishing it. First skill: clear:copy, which plans, drafts and reviews marketing and outreach copy. Markdown only: no scripts, hooks or commands.",
   "author": {
     "name": "Ian Hall"
