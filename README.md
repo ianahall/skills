@@ -1,124 +1,84 @@
-# Skills
+# Ian’s skills for Claude and Codex
 
-Skills I've built for Claude and use at work. They install together as one plugin named `ian`, so each skill shows up as `ian:<name>`.
+I made these for two moments I keep running into at work. The copy reads beautifully and could be about anyone. Or the first design looks good enough that we stop looking.
 
-| Skill | What it's for |
-|---|---|
-| [clear-copy](#clear-copy) | Plan, write and review marketing copy that fits its purpose, using writing advice from Steven Pinker and William Zinsser |
-| [give-me-five](#give-me-five) | Try five ways to solve one design problem, compare two finalists and see which one Claude recommends |
+- **[Clear Copy](#clear-copy)** asks the awkward questions before you put words in front of a customer.
+- **[Give Me Five](#give-me-five)** builds five ways to do the same thing so you can try them side by side.
 
-## give-me-five
+[Install for Claude or Codex](#install) · [See where the writing advice comes from](#the-thinking-behind-clear-copy)
 
-Try this in Claude Code after [installing](#install).
+## Clear Copy
+
+“We help teams leverage AI to drive operational efficiency.”
+
+Clear Copy might ask, “Pick one team. What changed for them?”
+
+Say a client had an AI pilot sitting unused for months. You rebuilt it around the warehouse team’s morning routine. Now they use it.
+
+There’s your opening line.
+
+> For months, nobody at the warehouse used the AI pilot.
+
+Did the team get faster? You haven’t said. Clear Copy won’t put that in your mouth.
+
+### Try it on a line you’re about to publish
 
 ```text
-/ian:give-me-five Explore five ways to set a task reminder. Keep the layout and hide your pick until I ask.
+/ian:clear-copy Review this homepage for operations directors who arrive
+by referral. We want them to request a demo. Which promise is hardest
+to believe, and what would you change first?
+
+[Paste your copy here]
 ```
 
-Open the resulting HTML file in a browser. Switch between A–E, try the same task in each, or compare two side by side. Choose a direction and copy your feedback into chat before closing the page. In blind mode, the recommendation stays folded away until you open it.
+In Codex, start with `$clear-copy`.
 
-Invoke the skill explicitly. Ask in plain language for a short interview, concepts only, or a closer look at your favourite. The test brief records assumptions, a difficult case and ordered criteria. Use Expand for tall pages. Phone mode fits laptop screens.
+**Starting from scratch?** It asks one question at a time until you have a brief. If you already know the reader, the goal and the facts, it can go straight to a draft.
 
-The skill checks the finished designs for duplicates. When you ask to implement a pick, it checks the result against the preview before offering cleanup.
+**Have a draft?** It looks for the biggest thing getting in the reader’s way. Ask for a sharper headline and it might point out that the next step is a sales call your reader isn’t ready for. If a line works, it can stay. Especially if it sounds like you.
 
-The bundled viewer builder uses Python 3 and its standard library. It runs locally when building previews. No APIs or extra packages are required by the builder. The skill can also assemble the page directly. clear-copy is Markdown only.
+**Designing a page?** With Figma connected, you can ask to see the agreed words in a simple layout before committing to the design.
 
-## clear-copy
+### The thinking behind Clear Copy
 
-Ask an AI for landing page copy and you get tidy sentences that could be about any company. The grammar is fine. The page is aimed at nobody in particular, promises what every competitor promises, and makes up for missing proof with adjectives.
+Steven Pinker’s *The Sense of Style* and William Zinsser’s *On Writing Well* pull in useful directions. Zinsser makes me want to cut a sentence. Pinker makes me check whether it was the one example a stranger needed.
 
-The model isn't the problem. It doesn't know who your reader is, what you want them to do, or what you actually did for your last client. You know all of that, and you know it so well that you can't see what a stranger is missing.
+The [writing notes](skills/clear-copy/references/principles.md) explain which advice made it in and where I’d depart from it. The [messaging notes](skills/clear-copy/references/messaging.md) draw on Nielsen Norman Group’s reading studies and practitioners including April Dunford, Blair Enns and David C. Baker. They distinguish research from professional opinion. None of them was involved in this project or endorses it.
 
-clear-copy starts with what you already know and asks for what's missing.
+If you often write about the same company, keep a private [copy-facts.md](skills/clear-copy/references/facts-template.md) in your project. Include your customers’ words, the results you can share and anything that’s off limits. It’s optional.
 
-### What it does
+## Give Me Five
 
-| You bring | It does |
-|---|---|
-| An idea or a blank page | **Brief.** About six questions, one at a time, ending in a one-page message brief: the reader, the promise, the proof, the ask, and the page's content in priority order |
-| A clear brief or copy to rewrite | **Draft.** One complete version in the form you asked for, with options when you’re exploring directions and word budgets when you’re planning a layout |
-| Copy you want assessed | **Review.** Findings in order of importance: fit to purpose, message, order, clarity, cuts |
+“Remind me tomorrow.” Easy enough. Where do you tap?
 
-### What's different about it
+And if you do it every day, why do you still have to tap anything?
 
-- **It asks for the instance.** Say "we help teams align on strategy" and it asks what happened, for whom, and what the client would have seen. The answer is usually the copy.
-- **It checks the purpose of each piece.** Give it the audience and objective up front and it can start writing. If either is missing, it asks one question at a time. It can challenge a weak objective or spot proof that supports a different promise.
-- **It keeps the truth through the edit.** No made-up numbers, clients or quotes, and no rewrite that says more than the facts do: a two-week pilot stays a two-week pilot. Where a fact is missing it leaves the claim out, or asks.
-- **It shows the copy before the design.** With Figma connected, it can put the agreed words into a plain grey-box frame, so you see the message at its real length and order before a designer starts. Changing your mind then costs ten minutes, not a redesign.
-- **It reasons from sources and says so.** The writing advice is paraphrased from Steven Pinker and William Zinsser. The messaging advice comes from Nielsen Norman Group's reading studies and from practitioners. Each point is marked with where it came from and how well supported it is, and Claude is told to use its own judgment and say when it departs from them.
-- **It can suggest a reader test.** If a review leaves a question about how readers will interpret the copy, it suggests one neutral question to ask someone like your reader, such as “What would you expect to pay?”
+```text
+/ian:give-me-five Explore five ways to help me remember a recurring task.
+Hide your pick until I ask.
+```
 
-### The advice inside
+In Codex, start with `$give-me-five`.
 
-The skill carries the working advice of people who have thought hard about clear writing and honest selling, paraphrased and credited point by point. A sample:
+Open the HTML preview in a browser. Try each approach on the same task. Put your two favourites side by side, then see whether the recommendation changes your mind.
 
-**Steven Pinker** (*The Sense of Style*)
-- The main cause of unclear writing is the curse of knowledge: once you know something, you can't easily imagine not knowing it. You can't feel it from the inside, so a real outsider has to read the draft.
-- Understanding is made of images, not words. Nobody can picture a framework or a process. Name what a person would see.
-- Give an example for every general claim, and a point for every example.
-- Start a sentence with what the reader already has, and end on the news.
+Paste your feedback into the chat. You can keep the best part of one option, borrow something from another or ask for a closer look at a single direction.
 
-**William Zinsser** (*On Writing Well*)
-- Can you say the same thing in fewer words? Bracket every word that does no work, then read it without them.
-- Organisations sound alike because the people have been written out. Say who did what.
-- "Due to the fact that" is "because". "At this point in time" is "now".
-
-**Nielsen Norman Group** (reading studies)
-- People scan web pages; by one estimate they have time to read about a fifth of the words. Headings have to make sense read alone.
-- In their test, neutral wording beat promotional wording. Readers spend effort discounting hype.
-
-**April Dunford, Jakob Nielsen and others** (positioning and messaging)
-- Start from what the reader would do without you, not from what you offer.
-- Test a headline two ways: could a competitor say it, and would anyone claim the opposite?
-
-Where these disagree, the skill says so and picks a side. Pinker would stop Zinsser from cutting a needed example. Clear writing wins over marketing habit when a benefit turns generic.
-
-### An example
-
-A made-up exchange.
-
-> **You:** I need a LinkedIn post about our AI work for operations leaders. We help them leverage AI to drive operational efficiency.
->
-> **Claude:** Any firm selling AI could say that, and an operations leader can't picture it. Pick one client. What was going wrong before you arrived, and what did you do?
->
-> **You:** One had a pilot that sat unused for months. We rebuilt it around what the warehouse team did each morning, and now they use it.
->
-> **Claude:** That story is the post. What would you like another operations leader to do after reading it?
->
-> **You:** Tell us where their own pilots stalled.
->
-> **Claude:**
->
-> Our AI pilot sat unused for months.
->
-> We rebuilt it around what the warehouse team did each morning. Now they use it.
->
-> If your team tried a pilot and went back to the old routine, where did the pilot get in the way?
-
-The post doesn't claim the team got faster, because nobody said they did.
-
-### Your company's facts
-
-The skill works with no setup: it asks for what it needs. To save re-explaining, it also reads what your project folder already holds, such as project instructions, positioning or voice notes, and a file named `copy-facts.md` with your audiences, offers and real results. There's a template in `skills/clear-copy/references/facts-template.md`. Keep yours private, in your own project. This repo holds none, and the skill uses only the facts of the project it's working in.
-
-### Sources
-
-- Steven Pinker: *The Sense of Style*, his essays and lectures on writing, and a 2025 interview with David Perell.
-- William Zinsser: *On Writing Well* and his talks.
-- Nielsen Norman Group's studies of how people read on the web.
-- April Dunford on positioning; Blair Enns and David C. Baker on selling expertise.
-
-Their advice is paraphrased and credited. None of them had any part in this project or endorses it.
+If you only want ideas, ask for concepts in chat. The bundled preview builder runs locally with Python 3 and its standard library.
 
 ## Install
 
-**Codex.** Copy [skills/clear-copy](skills/clear-copy) into `~/.agents/skills/`, including its references. Invoke it with `$clear-copy`.
+Claude bundles both skills in one plugin called `ian`. In Codex you can install either skill on its own.
+
+### Codex
+
+Copy [skills/clear-copy](skills/clear-copy) into `~/.agents/skills/`, including its references. Invoke it with `$clear-copy`.
 
 For Give Me Five, copy [codex/give-me-five](codex/give-me-five) into `~/.agents/skills/` and invoke it with `$give-me-five`. This explicit-only version includes the same offline viewer as the Claude plugin.
 
-Not yet tested on a second machine or in Cowork.
+### Claude Code
 
-**Claude Code, or the Code tab of the Claude desktop app.** In a terminal:
+Run these commands in a terminal to install both skills for Claude Code or the Code tab of the Claude desktop app.
 
 ```
 claude plugin marketplace add ianahall/skills
@@ -127,13 +87,15 @@ claude plugin install ian@ianahall-skills
 
 Restart the app or start a new session.
 
-**Cowork.** In Customize, open Plugins, add a marketplace, enter `ianahall/skills` and install ian.
+**Cowork (untested).** In Customize, open Plugins, add a marketplace, enter `ianahall/skills` and install ian.
 
 **By hand.** To install only Give Me Five, copy the entire `skills/give-me-five` directory to `~/.claude/skills/give-me-five` and use `/give-me-five`. For clear-copy alone, copy `skills/clear-copy` into `~/.claude/skills/`.
 
+I haven’t tested installation on a second machine.
+
 ## Updates
 
-Claude doesn't update third-party plugins by itself unless you turn auto-update on for this marketplace. By hand:
+For Codex, copy the latest skill folders into the same location. For Claude Code, run these commands to update the plugin manually.
 
 ```
 claude plugin marketplace update ianahall-skills

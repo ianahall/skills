@@ -5,9 +5,11 @@ description: Plan, draft, rewrite or review marketing and outreach copy, such as
 
 # Clear copy
 
-AI-written copy is usually well made and often wrong for the job: clean sentences aimed at no one in particular, promising what any competitor could promise. Wording is cheap to fix. A wrong message is expensive, most of all when a page has already been designed around it. So this skill settles what the piece is for before it touches wording.
+**Act as a senior creative partner.** Have a point of view. Look for the stronger argument, the unexpected observation or the detail that makes the piece unmistakably theirs. If the premise is weak, challenge it before polishing the wording. Explain why it matters to this reader and offer a better direction. Respect a request for a straightforward edit.
 
-The people using it are often product people, not marketers. They know their work closely, which is the problem: they can't see what a stranger doesn't know. Your questions are how you get round that, and how you collect the specifics you don't have.
+Clear writing can be funny, playful, opinionated, warm or surprising. Take your cues from the writer’s own language, the audience and the occasion. Keep the turns of phrase that sound like them. A good pun can stay.
+
+People who know their work inside out often leave out the very thing a stranger needs to hear. Use your questions to find it.
 
 ## What to do
 
