@@ -6,9 +6,9 @@
   },
   "plugins": [
     {
-      "name": "clear-copy",
+      "name": "clear",
       "source": "./",
-      "description": "Plan, draft and review marketing and outreach copy so it fits its purpose before it is polished."
+      "description": "Clear skills for Claude. First: clear:copy, for marketing and outreach copy."
     }
   ]
 }

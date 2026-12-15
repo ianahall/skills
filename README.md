@@ -1,18 +1,18 @@
-# Skills
+# Clear
 
-Skills I've built for Claude and use at work. Each one is a folder of plain markdown: no scripts, nothing to configure.
+A set of skills for Claude that settle what a piece of work is for before polishing it. Each one is a folder of plain markdown: no scripts, nothing to configure. They install together as one plugin named `clear`, and each skill shows up as `clear:<name>`.
 
 | Skill | What it's for |
 |---|---|
-| [clear-copy](#clear-copy) | Plan, write and review marketing copy that fits its purpose, using writing advice from Steven Pinker and William Zinsser |
+| [clear:copy](#clearcopy) | Plan, write and review marketing copy that fits its purpose, using writing advice from Steven Pinker and William Zinsser |
 
-## clear-copy
+## clear:copy
 
 Ask an AI for landing page copy and you get tidy sentences that could be about any company. The grammar is fine. The page is aimed at nobody in particular, promises what every competitor promises, and makes up for missing proof with adjectives.
 
 The model isn't the problem. It doesn't know who your reader is, what you want them to do, or what you actually did for your last client. You know all of that, and you know it so well that you can't see what a stranger is missing.
 
-clear-copy closes that gap by asking before it writes.
+clear:copy closes that gap by asking before it writes.
 
 ### What it does
 
@@ -68,7 +68,7 @@ Where these disagree, the skill says so and picks a side. Pinker would stop Zins
 
 ### Your company's facts
 
-The skill looks for a file named `copy-facts.md` in the folder you're working in: your audiences, offers and real results. There's a template in `skills/clear-copy/references/facts-template.md`. Keep yours private. This repo holds none.
+The skill looks for a file named `copy-facts.md` in the folder you're working in: your audiences, offers and real results. There's a template in `skills/copy/references/facts-template.md`. Keep yours private. This repo holds none.
 
 ### Sources
 
@@ -87,14 +87,14 @@ Not yet tested on a second machine or in Cowork.
 
 ```
 claude plugin marketplace add ianahall/skills
-claude plugin install clear-copy@ianahall-skills
+claude plugin install clear@ianahall-skills
 ```
 
 Restart the app or start a new session.
 
-**Cowork.** In Customize, open Plugins, add a marketplace, enter `ianahall/skills` and install clear-copy.
+**Cowork.** In Customize, open Plugins, add a marketplace, enter `ianahall/skills` and install clear.
 
-**By hand.** Copy the `skills/clear-copy` folder into `~/.claude/skills/`.
+**By hand.** Copy the `skills/copy` folder into `~/.claude/skills/` as `clear-copy`.
 
 ## Updates
 
@@ -102,7 +102,7 @@ Claude doesn't update third-party plugins by itself unless you turn auto-update 
 
 ```
 claude plugin marketplace update ianahall-skills
-claude plugin update clear-copy@ianahall-skills
+claude plugin update clear@ianahall-skills
 ```
 
 ## License
