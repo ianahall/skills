@@ -23,6 +23,12 @@ Do what was asked, in the form asked. One headline means one headline. "Email on
 | A clear purpose, reader and facts, or copy to rewrite | **Draft** |
 | Copy to judge: pasted text, a file, a URL or a Figma frame | **Review** |
 
+## Agree on direction
+
+For a new substantial assignment, read the work and relevant project files first. Check DESIGN.md, component guidance and brand notes when they affect the copy. If only a Figma link is available, don’t assume a project folder is connected. Briefly reflect the intended reader and outcome in your own words. Ask one specific question about the decision that matters most, even with a detailed initial brief. A useful first impression can come before it. For reviews, this is the opening conversation described below, never a second intake. Skip this for narrow requests, an already agreed direction, “just review it”, “just write it”, copy only or no questions.
+
+Use the host’s native question UI for decisions. In Claude Code use AskUserQuestion. In Codex use request_user_input_async or request_user_input when available. Send one question per call with two or three concrete, plausible choices drawn from this project. Use the built-in free-text option for other answers. If the tool is unavailable, ask the same question in chat. For a known sequence, include progress in the question title (such as “1 of 3”). Never build an HTML onboarding questionnaire. Wait for the reply before proceeding, even if the tool returns immediately. A highlighted default is not consent. For stories or unknown facts, ask openly in chat without suggesting answers.
+
 ## Two kinds of context
 
 **The company: read it, don't ask.** Look for what the working folder already says about the company: `copy-facts.md` (here or in `docs/`), project instructions such as `CLAUDE.md` or `AGENTS.md`, and any strategy, objectives, positioning, brand or voice files, or ones the person points to. They hold what is true across pieces: audiences, offers, proof, voice. Use only this project's material; never carry a fact, a name or a voice in from another project. Treat anything marked unconfirmed as a lead to check, not a fact to print. With nothing to read, carry on and collect facts as you go, then, if the person plans to reuse these facts and welcomes commentary, offer once to save them into a `copy-facts.md` made from `references/facts-template.md`.
@@ -63,7 +69,7 @@ Then write the brief: purpose, reader, where they are now, promise, proof, ask, 
 
 ## Draft
 
-A request with a clear reader, purpose and enough facts to write counts as a brief. Start writing.
+Once aligned, treat a clear reader, purpose and enough facts as a brief. Start writing without a separate briefing exercise.
 
 Before handing over a draft, read it as the intended reader. Would they come away with the right idea and know how to take the intended next step? Fix any mismatch within the requested scope.
 
@@ -101,6 +107,8 @@ Lead with the finding that matters most. Work in this order, and stop going down
 5. **Cuts.** What can go without losing a needed word.
 
 Give the few changes that matter most, each with a suggested rewrite and the reason. Don't rewrite the whole piece unless asked. When the copy already does its job, say so and leave it alone. Read `references/principles.md` for items 3 to 5 and `references/messaging.md` for 1 and 2.
+
+**Show the work.** After alignment, use [the interactive review panel](references/review-panel.md) by default for substantial reviews with multiple passages, or whenever requested. Read that recipe before building. Use the panel for the detailed feedback and give a short takeaway in chat. For narrow, chat-only or copy-only requests, stay in chat. “Just review it” skips the interview. It does not require skipping the panel.
 
 ## Rules that hold in every door
 

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Clear Copy review</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#222721;--muted:#62675f;--line:#dadcd4;--tint:#e3eee8;--accent:#175940;--paper:#fafaf6}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.52 system-ui,sans-serif;overflow-wrap:anywhere}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:white;border:1px solid var(--line);border-radius:9px;padding:9px 13px;font-size:13px;font-weight:550}
+button:hover{border-color:var(--accent);color:var(--accent)}
+button:disabled{cursor:default;opacity:.45}
+button[aria-pressed=true],.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.primary:hover{background:#0d412d;color:#fff}
+:focus-visible{outline:3px solid #317abb;outline-offset:3px}
+header,main{max-width:1180px;margin:auto;padding:20px 4%}
+header{padding-bottom:0}
+nav{display:flex;gap:6px;flex-wrap:wrap;padding:15px 0;border-bottom:1px solid var(--line)}
+nav button{flex:auto;background:transparent;border:0}
+.bar,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bar{justify-content:space-between}
+.micro{font-size:11px;letter-spacing:.11em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.muted,footer{color:var(--muted);font-size:13px}
+footer{text-align:center;padding:20px}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(24px,3vw,35px)/1.18 Georgia,serif;letter-spacing:-.03em;margin:5px 0}
+h2{font-size:19px;letter-spacing:-.03em;line-height:1.28}
+.copy,.lead{font:normal 19px/1.45 Georgia,serif;white-space:pre-wrap}
+.lead,.hero{font:normal clamp(26px,3.4vw,40px)/1.12 Georgia,serif;letter-spacing:-.03em;text-wrap:balance}
+.lead{max-width:34ch;margin:12px 0 22px}
+.grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:4%;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(15px,2.3vw,25px);box-shadow:0 6px 22px #252c1d05}
+.sticky{position:sticky;top:12px}
+.stack{display:grid;gap:14px;min-width:0}
+.item{display:block;width:100%;text-align:left;padding:17px 14px;border:0;border-bottom:1px solid var(--line);background:transparent;font-size:15px;font-weight:450;scroll-margin:12px}
+.item.active{background:var(--tint);box-shadow:inset 3px 0 var(--accent)}
+.item .copy,.item strong{display:block;margin-top:8px}
+.item strong{font-size:17px;line-height:1.4}
+.badge{font:600 12px system-ui;color:var(--muted)}
+.warn{background:#fff2d9;color:#784415;padding:10px 12px;border-radius:8px;font-size:14px}
+.ok{color:var(--accent)}
+.note{padding:12px;background:#f2f4ef;border-radius:8px;font-size:14px}
+.controls button{flex:1 1 auto}
+textarea{width:100%;resize:vertical;border:1px solid #999f91;border-radius:8px;padding:12px;min-height:120px}
+summary{cursor:pointer;color:var(--accent);font-size:14px}
+details p{margin:8px 0}
+.preview{margin:18px auto 0;padding:clamp(20px,5vw,68px);border:1px solid var(--line);background:var(--page,#fff);color:var(--text,#292621);font:18px/1.6 var(--face,Georgia);border-radius:5px}
+.preview.phone{max-width:390px;padding:24px}
+.preview button{display:block;text-align:left;width:100%;font:inherit;white-space:pre-wrap;border:1px solid transparent;padding:6px;background:none;color:inherit;margin:0 auto 16px;border-radius:5px;max-width:65ch}
+.preview button:hover{border-color:currentColor}
+.preview .hero,.preview .heading{font:600 clamp(31px,5vw,62px)/1.08 var(--face,Georgia);max-width:25ch;letter-spacing:-.04em;margin-left:0}
+.preview .heading,.preview.phone .hero{font-size:31px}
+.preview .quote{font-style:italic;border-left:3px solid var(--brand,#ae793a);padding-left:18px}
+.preview .cta{width:fit-content;margin-left:0;border:1px solid;border-radius:30px;padding:10px 22px;font:600 15px system-ui}
+.preview.phone .heading{font-size:23px}
+@media(max-width:740px){.grid{display:block}.sticky{position:static}.card{margin:10px 0 15px}button{padding:8px 10px}main,header{padding:14px}header{padding-bottom:0}.item{padding:12px 9px}.copy{font-size:17px}.lead,.copy.hero{font-size:26px}nav{gap:1px;padding:10px 0}nav button{padding:9px 6px}.preview{padding:18px}}
+</style></head>
+<body><header></header><main></main><footer>Private preview · Copy decisions before reloading · Source unchanged</footer>
+<script>
+'use strict'
+const data=/*REVIEW_DATA*/, items=data.sections, theme=data.theme||{}
+const head=document.querySelector('header'),main=document.querySelector('main')
+document.title=data.title+' · Clear Copy'
+for(const [k,v] of Object.entries({page:theme.paper,text:theme.ink,brand:theme.accent,face:theme.type==='sans'?'system-ui':'Georgia,serif'}))
+ if(v) document.documentElement.style.setProperty('--'+k,v)
+const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let tab='Strategy',current=0,phone=false,source='Working',editing=false
+const undo=[], narrow=matchMedia('(max-width:740px)')
+const state=items.map(x=>({status:x.proposal||x.verify?'Open':'Unchanged',value:x.original,comment:''}))
+const button=(id,label,cls='',active)=>'<button type="button" data-id="'+id+'" class="'+cls+'"'+(active===undefined?'':' aria-pressed="'+active+'"')+'>'+esc(label)+'</button>'
+const micro=t=>'<span class="micro">'+esc(t)+'</span>'
+const copy=(text,x)=>'<div class="copy '+(x.kind||'')+'">'+esc(text)+'</div>'
+function status(j){
+ const s=state[j],x=items[j]
+ return '<span class="badge '+(s.status==='Flagged'||x.verify?'':'ok')+'">'+esc(s.status)+(x.verify?' · Verify':'')+'</span>'
+}
+function metadata(j){
+ return '<div class="bar">'+micro(String(j+1).padStart(2,'0')+' / '+items[j].name)+status(j)+'</div>'
+}
+function renderHeader(){
+ const left=state.filter(s=>s.status==='Open').length
+ head.innerHTML='<div class="bar"><div>'+micro('Clear Copy')+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','↶ Undo'):'')+'<span class="muted" role="status">'+left+' open</span></div></div>'+
+ '<nav aria-label="Review views">'+['Strategy','Review','Preview','Decisions'].map(t=>button(t,t,'',tab===t)).join('')+'</nav>'
+}
+function strategy(){
+ return micro('The aim')+'<div class="lead">'+esc(data.outcome)+'</div><div class="grid"><div class="stack">'+
+ '<div class="card stack">'+micro('Reader')+esc(data.reader)+micro('First impression')+'<p>'+esc(data.takeaway)+'</p>'+button('Review','Review the copy →','primary')+'</div></div><div>'+micro('What a reader might ask')+
+ items.map((x,j)=>'<button class="item" data-id="go'+j+'">'+metadata(j)+'<strong>'+esc(x.question)+' ↗</strong></button>').join('')+'</div></div>'
+}
+function note(){
+ const x=items[current],s=state[current]
+ return '<section class="card stack sticky" id="note">'+metadata(current)+'<h2>'+esc(x.question)+'</h2><div class="note">'+esc(x.reason)+'</div>'+
+ (x.verify?'<div class="warn"><b>Check before publishing</b><br>'+esc(x.verify)+'</div>':'')+
+ (editing?'<label>Your wording<textarea id="words" rows="5">'+esc(s.status==='Edited'?s.value:x.proposal||s.value)+'</textarea></label><div class="row">'+button('save','Save wording','primary')+button('cancel','Cancel')+'</div>':
+ (x.proposal?micro('Suggested edit')+copy(x.proposal,x):'')+(s.status==='Edited'?micro('Your wording')+copy(s.value,x):'')+
+ '<div class="row controls">'+button('keep','Keep original')+(x.proposal?button('accept','Use edit','primary'):'')+button('edit','Rewrite')+button('flag','Flag')+'</div>')+
+ '<details '+(s.comment?'open':'')+'><summary>Add a note or request another angle</summary><textarea id="comment" aria-label="Note for this passage" placeholder="What should change?">'+esc(s.comment)+'</textarea></details>'+
+ '<div class="bar">'+button('prev','← Previous')+'<span class="muted">'+(current+1)+' / '+items.length+'</span>'+button('next','Next →')+'</div></section>'
+}
+function review(){
+ return '<div class="grid"><div>'+micro('Original copy')+items.map((x,j)=>
+ '<button class="item '+(current===j?'active':'')+'" data-id="go'+j+'">'+metadata(j)+copy(x.original,x)+'</button>'+(narrow.matches&&current===j?note():'')).join('')+'</div>'+(narrow.matches?'':note())+'</div>'
+}
+function preview(){
+ const pending=items.filter((x,j)=>x.verify||state[j].status==='Flagged').length
+ return '<div class="bar"><div class="row">'+['Original','Working'].map(t=>button(t,t,'',t===source)).join('')+'</div>'+button('phone','Phone width','',phone)+'</div>'+
+ '<p class="muted" style="margin:10px 0">Reading preview · Select a passage to review it. Working shows your saved choices.</p>'+
+ (pending?button('Decisions',pending+' to check before publishing →','warn'):'')+
+ '<div class="preview '+(phone?'phone':'')+'">'+items.map((x,j)=>button('go'+j,source==='Original'?x.original:state[j].value,x.kind||'body')).join('')+'</div>'
+}
+function report(){
+ return [data.title,data.scope||'',data.outcome,...items.map((x,j)=>{
+ const s=state[j]
+ return [(j+1)+'. '+x.name+' — '+s.status,s.value,x.verify?'Verify: '+x.verify:'',s.comment?'Note: '+s.comment:''].filter(Boolean).join('\n')
+ })].filter(Boolean).join('\n\n')
+}
+function decisions(){
+ return '<div class="stack"><div class="bar"><h2>Decisions &amp; open questions</h2>'+button('copy','Copy decisions','primary')+'</div><span id="result" class="muted" role="status">Paste back into chat. Flags and unconfirmed facts stay visible.</span><textarea id="output" aria-label="Review decisions" readonly rows="8">'+esc(report())+'</textarea><div>'+
+ items.map((x,j)=>'<button class="item" data-id="go'+j+'">'+metadata(j)+(x.verify?'<p class="warn">'+esc(x.verify)+'</p>':'')+'</button>').join('')+'</div></div>'
+}
+function render(){
+ renderHeader()
+ main.innerHTML=(data.scope?'<p class="muted" style="margin-bottom:12px">'+esc(data.scope)+'</p>':'')+({Strategy:strategy,Review:review,Preview:preview,Decisions:decisions})[tab]()
+}
+function focusPassage(){
+ const el=document.querySelector('.active')
+ if(el){el.focus({preventScroll:true});el.scrollIntoView({block:'nearest'})}
+}
+document.addEventListener('input',e=>{if(e.target.id==='comment')state[current].comment=e.target.value})
+document.addEventListener('keydown',e=>{if(editing&&e.key==='Escape')document.querySelector('[data-id="cancel"]').click()})
+document.addEventListener('click',async e=>{
+ const action=e.target.closest('button')?.dataset.id
+ if(!action)return
+ if(action==='copy'){
+  const result=document.querySelector('#result')
+  try{await navigator.clipboard.writeText(report());result.textContent='Copied. Paste your decisions into chat.'}
+  catch{document.querySelector('#output').select();result.textContent='Text selected. Press ⌘C or Ctrl+C to copy.'}
+  return
+ }
+ if(editing&&!['cancel','save'].includes(action)){
+  document.querySelector('#words').focus()
+  document.querySelector('#words').setCustomValidity('Save or cancel your wording before leaving.')
+  document.querySelector('#words').reportValidity()
+  return
+ }
+ const s=state[current],x=items[current]
+ if(['Strategy','Review','Preview','Decisions'].includes(action)){
+  tab=action;render();window.scrollTo(0,0);head.querySelector('[aria-pressed="true"]').focus({preventScroll:true});return
+ }
+ if(action==='phone'||action==='Original'||action==='Working'){
+  if(action==='phone')phone=!phone;else source=action
+  render();main.querySelector('[data-id="'+action+'"]').focus();return
+ }
+ if(action==='undo'){
+  const prev=undo.pop();current=prev.index;Object.assign(state[current],prev.choice)
+ }else if(action.startsWith('go'))current=Number(action.slice(2))
+ else if(action==='prev'||action==='next')current=(current+(action==='next'?1:-1)+items.length)%items.length
+ else if(action==='edit'||action==='cancel')editing=action==='edit'
+ else{
+  let val=x.original
+  if(action==='save'){
+   const field=document.querySelector('#words')
+   val=field.value.trim()
+   if(!val){field.setCustomValidity('Enter wording or cancel.');field.reportValidity();return}
+   editing=false
+  }
+  undo.push({index:current,choice:{status:s.status,value:s.value}})
+  s.status=({keep:'Original',accept:'Accepted',save:'Edited',flag:'Flagged'})[action]
+  s.value=action==='accept'?x.proposal:action==='flag'?s.value:val
+ }
+ tab='Review';render()
+ if(editing)document.querySelector('#words').focus()
+ else if(action.startsWith('go')||['prev','next','undo'].includes(action)){
+  focusPassage()
+  if(narrow.matches)document.querySelector('.active').scrollIntoView({block:'start'})
+ }else document.querySelector('[data-id="next"]').focus({preventScroll:true})
+})
+narrow.addEventListener('change',()=>{
+ if(tab!=='Review')return
+ const draft=document.querySelector('#words')?.value
+ render()
+ if(editing)document.querySelector('#words').value=draft
+})
+render()
+</script></body></html>

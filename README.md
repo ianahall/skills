@@ -7,6 +7,8 @@ I made these for two moments I keep running into at work. The copy reads beautif
 
 [Install for Claude or Codex](#install) · [See where the writing advice comes from](#the-thinking-behind-clear-copy)
 
+For a new project, both skills start by checking they’ve understood you. Pick an answer in Claude or Codex, or write your own. If your app doesn’t offer choices, you’ll get the question in chat. Say “no questions” to dive straight in.
+
 ## Clear Copy
 
 You ask for a punchier subject line. Clear Copy asks what you want the email to achieve.
@@ -35,6 +37,8 @@ In Codex, start with `$clear-copy`.
 
 **Want a second opinion?** Clear Copy reads the piece first. It might share something that caught its eye, then it asks one question and waits for your take. Once you agree on what the piece should achieve, it suggests the changes that matter most. If you’d rather skip the conversation, say “just review it”.
 
+**Reviewing a whole page?** You’ll get a local review panel. Start with the questions your reader needs answered in **Strategy**, work through suggestions in **Review**, then read your choices together in **Preview**. Flag anything that needs checking. Copy your decisions back into chat before closing. Your source file stays untouched.
+
 **Designing a page?** With Figma connected, you can ask to see the agreed words in a simple layout before committing to the design.
 
 ### The thinking behind Clear Copy
@@ -58,7 +62,7 @@ Hide your pick until I ask.
 
 In Codex, start with `$give-me-five`.
 
-Open the HTML preview in a browser. Try each approach on the same task. Put your two favourites side by side, then see whether the recommendation changes your mind.
+Use the in-app preview when available, or open the HTML file in a browser. Try each approach on the same task. Put your two favourites side by side, then see whether the recommendation changes your mind.
 
 Paste your feedback into the chat. You can keep the best part of one option, borrow something from another or ask for a closer look at a single direction.
 
@@ -67,6 +71,8 @@ If you only want ideas, ask for concepts in chat. The bundled preview builder ru
 ## Install
 
 Claude bundles both skills in one plugin called `ian`. In Codex you can install either skill on its own.
+
+The interactive panels use Python 3 and its standard library to build standalone HTML. Keep the entire skill folder together, including scripts and assets.
 
 ### Codex
 
