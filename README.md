@@ -4,7 +4,7 @@ Skills I've built for Claude and use at work. Each one is a folder of plain mark
 
 | Skill | What it's for |
 |---|---|
-| [clear-copy](#clear-copy) | Plan, write and review marketing copy that fits its purpose |
+| [clear-copy](#clear-copy) | Plan, write and review marketing copy that fits its purpose, using writing advice from Steven Pinker and William Zinsser |
 
 ## clear-copy
 
@@ -30,6 +30,31 @@ clear-copy closes that gap by asking before it writes.
 - **It shows the copy before the design.** With Figma connected, it can put the agreed words into a plain grey-box frame, so you see the message at its real length and order before a designer starts. Changing your mind then costs ten minutes, not a redesign.
 - **It reasons from sources and says so.** The writing advice is paraphrased from Steven Pinker and William Zinsser. The messaging advice comes from Nielsen Norman Group's reading studies and from practitioners. Each point is marked with where it came from and how well supported it is, and Claude is told to use its own judgment and say when it departs from them.
 - **It sends you to a real reader.** Once you've briefed it, it shares your blind spots. It ends by naming one kind of person outside your company who should read the piece before it ships.
+
+### The advice inside
+
+The skill carries the working advice of people who have thought hard about clear writing and honest selling, paraphrased and credited point by point. A sample:
+
+**Steven Pinker** (*The Sense of Style*)
+- The main cause of unclear writing is the curse of knowledge: once you know something, you can't easily imagine not knowing it. You can't feel it from the inside, so a real outsider has to read the draft.
+- Understanding is made of images, not words. Nobody can picture a framework or a process. Name what a person would see.
+- Give an example for every general claim, and a point for every example.
+- Start a sentence with what the reader already has, and end on the news.
+
+**William Zinsser** (*On Writing Well*)
+- Can you say the same thing in fewer words? Bracket every word that does no work, then read it without them.
+- Organisations sound alike because the people have been written out. Say who did what.
+- "Due to the fact that" is "because". "At this point in time" is "now".
+
+**Nielsen Norman Group** (reading studies)
+- People scan web pages and take in about a fifth of the words. Headings have to make sense read alone.
+- In their test, neutral wording beat promotional wording. Readers spend effort discounting hype.
+
+**April Dunford, Jakob Nielsen and others** (positioning and messaging)
+- Start from what the reader would do without you, not from what you offer.
+- Test a headline two ways: could a competitor say it, and would anyone claim the opposite?
+
+Where these disagree, the skill says so and picks a side. Pinker would stop Zinsser from cutting a needed example. Clear writing wins over marketing habit when a benefit turns generic.
 
 ### An example
 
