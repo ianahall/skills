@@ -1,56 +1,85 @@
-# clear-copy
+# Skills
 
-A skill for Claude that helps you plan, write and review marketing and outreach copy. It is for people who know their work well and find it hard to write about: product people, designers, founders.
+Skills I've built for Claude and use at work. Each one is a folder of plain markdown: no scripts, nothing to configure.
 
-AI writes clean sentences. It doesn't know who your reader is, what you want them to do, or what you have actually done for clients. So this skill asks before it writes, and judges copy against its purpose before its wording.
+| Skill | What it's for |
+|---|---|
+| [clear-copy](#clear-copy) | Plan, write and review marketing copy that fits its purpose |
 
-## What it does
+## clear-copy
+
+Ask an AI for landing page copy and you get tidy sentences that could be about any company. The grammar is fine. The page is aimed at nobody in particular, promises what every competitor promises, and makes up for missing proof with adjectives.
+
+The model isn't the problem. It doesn't know who your reader is, what you want them to do, or what you actually did for your last client. You know all of that, and you know it so well that you can't see what a stranger is missing.
+
+clear-copy closes that gap by asking before it writes.
+
+### What it does
 
 | You bring | It does |
 |---|---|
-| An idea or a blank page | **Brief.** A short interview, about six questions, that ends in a one-page message brief: the reader, the promise, the proof, the ask, and the page's content in priority order |
-| An agreed brief | **Draft.** Copy as a plain document, with a word budget per section and two or three options for the lines that matter |
-| Existing copy (text, a file or a Figma frame) | **Review.** Findings in order of importance: fit to purpose, message, order, clarity, cuts |
+| An idea or a blank page | **Brief.** About six questions, one at a time, ending in a one-page message brief: the reader, the promise, the proof, the ask, and the page's content in priority order |
+| An agreed brief | **Draft.** Copy as a plain document, with a word budget per section and two or three options for the lines that carry it |
+| Existing copy: text, a file or a Figma frame | **Review.** Findings in order of importance: fit to purpose, message, order, clarity, cuts |
 
-It never invents proof. Where it lacks a number or a client name, it leaves a marked gap and asks.
+### What's different about it
 
-## Your company's facts
+- **It asks for the instance.** Say "we help teams align on strategy" and it asks what happened, for whom, and what the client would have seen. The answer is usually the copy.
+- **It judges purpose before wording.** A review starts by writing down what the copy seems to be for and asking if that's right. A page whose proof supports a different promise gets caught here, before anyone polishes a sentence.
+- **It won't invent proof.** No made-up numbers, clients or quotes. It leaves a marked gap and a question: `[proof: what changed for the client, as a number?]`.
+- **It shows the copy before the design.** With Figma connected, it can put the agreed words into a plain grey-box frame, so you see the message at its real length and order before a designer starts. Changing your mind then costs ten minutes, not a redesign.
+- **It reasons from sources and says so.** The writing advice is paraphrased from Steven Pinker and William Zinsser. The messaging advice comes from Nielsen Norman Group's reading studies and from practitioners. Each point is marked with where it came from and how well supported it is, and Claude is told to use its own judgment and say when it departs from them.
+- **It sends you to a real reader.** Once you've briefed it, it shares your blind spots. It ends by naming one kind of person outside your company who should read the piece before it ships.
 
-The skill looks for a file named `copy-facts.md` in the folder you are working in. That file holds your audiences, offers and real results. There is a template in `skills/clear-copy/references/facts-template.md`. Keep your own copy private; this repo holds none.
+### An example
 
-## Where the advice comes from
+> **You:** I need a LinkedIn post about our AI work for operations leaders. We help them leverage AI to drive operational efficiency.
+>
+> **Claude:** Any firm selling AI could say that, and an operations leader can't picture it. Pick one client. What was going wrong before you arrived, what did you do, and what would someone walking through their operation see now?
+>
+> **You:** One had a pilot that sat unused for months. We rebuilt it around what the warehouse team did each morning, and now people use it.
+>
+> **Claude:** That story is the post. *(A 110-word draft follows, opening on the unused pilot, with a marked gap for what the warehouse team does first each morning.)*
 
-- **Clear writing:** Steven Pinker (*The Sense of Style*, essays, lectures and a 2025 interview) and William Zinsser (*On Writing Well*), paraphrased, with each point marked by source.
-- **Messaging and formats:** Nielsen Norman Group's studies of how people read on the web, and practitioners including April Dunford, Blair Enns and David C. Baker. Each point is marked as evidence, practice or vendor data.
+### Your company's facts
 
-The skill treats these as reasons to think with, not rules. Claude gives its own recommendation and says which is which.
+The skill looks for a file named `copy-facts.md` in the folder you're working in: your audiences, offers and real results. There's a template in `skills/clear-copy/references/facts-template.md`. Keep yours private. This repo holds none.
+
+### Sources
+
+- Steven Pinker: *The Sense of Style*, his essays and lectures on writing, and a 2025 interview with David Perell.
+- William Zinsser: *On Writing Well* and his talks.
+- Nielsen Norman Group's studies of how people read on the web.
+- April Dunford on positioning; Blair Enns and David C. Baker on selling expertise.
+
+Their advice is paraphrased and credited. None of them had any part in this project or endorses it.
 
 ## Install
 
-Nothing here is tested on a second machine yet.
+Not yet tested on a second machine or in Cowork.
 
-**Claude Code, or the Code tab of the Claude desktop app.** In a terminal, replacing `OWNER` with the GitHub account that hosts this repo:
+**Claude Code, or the Code tab of the Claude desktop app.** In a terminal:
 
 ```
-claude plugin marketplace add OWNER/clear-copy
-claude plugin install clear-copy@clear-copy
+claude plugin marketplace add ianahall/skills
+claude plugin install clear-copy@ianahall-skills
 ```
 
 Restart the app or start a new session.
 
-**Cowork.** In Customize, open Plugins, add a marketplace and enter `OWNER/clear-copy`, then install clear-copy.
+**Cowork.** In Customize, open Plugins, add a marketplace, enter `ianahall/skills` and install clear-copy.
 
 **By hand.** Copy the `skills/clear-copy` folder into `~/.claude/skills/`.
 
 ## Updates
 
-Claude does not update third-party plugins by itself unless you turn auto-update on for this marketplace. To update by hand:
+Claude doesn't update third-party plugins by itself unless you turn auto-update on for this marketplace. By hand:
 
 ```
-claude plugin marketplace update clear-copy
-claude plugin update clear-copy@clear-copy
+claude plugin marketplace update ianahall-skills
+claude plugin update clear-copy@ianahall-skills
 ```
 
-## Changing the skill
+## License
 
-Bump `version` in `.claude-plugin/plugin.json` with every change. A change without a new version reaches nobody.
+MIT. See [LICENSE](LICENSE).
