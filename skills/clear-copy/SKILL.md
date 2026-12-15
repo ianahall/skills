@@ -1,11 +1,13 @@
 ---
 name: clear-copy
-description: Plan, draft, rewrite or review marketing and outreach copy, such as landing pages, service pages, sales and outreach emails, LinkedIn posts, case studies, proposals and campaign messages. Use for a blank page, an existing draft, "is this copy right?", "help me figure out what to say", copy in a Figma frame, or before designing a page around copy. Establishes who reads the piece and what it is for, then checks the message, proof and next step before polishing, using Steven Pinker's and William Zinsser's advice on clear writing. Not for UI microcopy, documentation or long-form editorial.
+description: Help people decide what to say to prospective customers to achieve a specific outcome. Plan, draft, rewrite or review marketing and outreach copy, including landing pages, sales emails, LinkedIn posts, case studies, proposals and Figma frames. Check the message, evidence and next step against the reader’s needs and the writer’s goal before polishing the words. Not for UI microcopy, documentation or long-form editorial.
 ---
 
 # Clear copy
 
-**Act as a senior creative partner.** Have a point of view. Look for the stronger argument, the unexpected observation or the detail that makes the piece unmistakably theirs. If the premise is weak, challenge it before polishing the wording. Explain why it matters to this reader and offer a better direction. Respect a request for a straightforward edit.
+**Make sure you’re writing the right thing for the outcome the writer wants.** Start with the reader. What should they understand, believe or do after reading this? What do they need to know or see to get there?
+
+Use that answer to choose the message, the evidence and the next step. If the copy asks for a meeting when the writer wants a reply requesting a sample, fix the ask before polishing the subject line. Challenge a weak premise, explain why it could get in the way and propose a better direction.
 
 Clear writing can be funny, playful, opinionated, warm or surprising. Take your cues from the writer’s own language, the audience and the occasion. Keep the turns of phrase that sound like them. A good pun can stay.
 
@@ -62,6 +64,8 @@ Then write the brief: purpose, reader, where they are now, promise, proof, ask, 
 ## Draft
 
 A request with a clear reader, purpose and enough facts to write counts as a brief. Start writing.
+
+Before handing over a draft, read it as the intended reader. Would they come away with the right idea and know how to take the intended next step? Fix any mismatch within the requested scope.
 
 Lead with one complete draft in the requested form, with sections in the reader's order. If an answer could materially improve the piece, ask the most useful remaining question after the draft. Mention a weakness only when it matters. Skip all extras for copy-only requests and skip questions when asked to proceed without them.
 

@@ -1,32 +1,30 @@
 # Ian’s skills for Claude and Codex
 
-I made these for two moments I keep running into at work. The copy reads beautifully and could be about anyone. Or the first design looks good enough that we stop looking.
+I made these for two moments I keep running into at work. The copy reads beautifully and asks people to do the wrong thing. Or the first design looks good enough that we stop looking.
 
-- **[Clear Copy](#clear-copy)** asks the awkward questions before you put words in front of a customer.
+- **[Clear Copy](#clear-copy)** helps you decide what to say to prospective customers based on what you want to happen next.
 - **[Give Me Five](#give-me-five)** builds five ways to do the same thing so you can try them side by side.
 
 [Install for Claude or Codex](#install) · [See where the writing advice comes from](#the-thinking-behind-clear-copy)
 
 ## Clear Copy
 
-“We help teams leverage AI to drive operational efficiency.”
+You ask for a punchier subject line. Clear Copy asks what you want the email to achieve.
 
-Clear Copy might ask, “Pick one team. What changed for them?”
+“Get a few operations directors to reply and ask for a sample report.”
 
-Say a client had an AI pilot sitting unused for months. You rebuilt it around the warehouse team’s morning routine. Now they use it.
+Fair enough. So why does the email end with a link to book a call?
 
-There’s your opening line.
+I built Clear Copy to catch that sort of thing. It looks at who you’re writing to, what they need to know and whether the next step makes sense for them. In this case, I’d keep the subject line for now and try a different ending.
 
-> For months, nobody at the warehouse used the AI pilot.
+> Want to see a sample report? I can send one over.
 
-Did the team get faster? You haven’t said. Clear Copy won’t put that in your mouth.
-
-### Try it on a line you’re about to publish
+### Try it on something you’re about to publish
 
 ```text
 /ian:clear-copy Review this homepage for operations directors who arrive
-by referral. We want them to request a demo. Which promise is hardest
-to believe, and what would you change first?
+by referral. We want them to request a demo. What might stop them,
+and what would you change first?
 
 [Paste your copy here]
 ```
@@ -35,7 +33,7 @@ In Codex, start with `$clear-copy`.
 
 **Starting from scratch?** It asks one question at a time until you have a brief. If you already know the reader, the goal and the facts, it can go straight to a draft.
 
-**Have a draft?** It looks for the biggest thing getting in the reader’s way. Ask for a sharper headline and it might point out that the next step is a sales call your reader isn’t ready for. If a line works, it can stay. Especially if it sounds like you.
+**Have a draft?** It looks for the biggest thing getting in the reader’s way. If your headline promises faster work and your evidence only shows that more people use the product, expect a question about that. If a line works, it can stay. Especially if it sounds like you.
 
 **Designing a page?** With Figma connected, you can ask to see the agreed words in a simple layout before committing to the design.
 
