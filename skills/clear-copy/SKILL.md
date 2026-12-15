@@ -1,6 +1,6 @@
 ---
 name: clear-copy
-description: Plan, draft or review marketing and outreach copy so it fits its purpose before it is polished. Use when someone wants to write or improve a landing page, service page, website section, outreach or sales email, LinkedIn post, case study, proposal or campaign message; asks "is this copy right?", "does this page work?", "help me figure out what to say"; shares a draft or a Figma frame of copy for feedback; or is about to design a page around copy. Starts with a short interview about the reader and the goal, then applies Steven Pinker's and William Zinsser's advice on clear writing. Not for UI microcopy, documentation or long-form editorial.
+description: Plan, draft or review marketing and outreach copy so it fits its purpose before it is polished. Use when someone wants to write or improve a landing page, service page, website section, outreach or sales email, LinkedIn post, case study, proposal or campaign message; asks "is this copy right?", "does this page work?", "help me figure out what to say"; shares a draft or a Figma frame of copy for feedback; or is about to design a page around copy. Reads the company's own files for background, always asks what this particular piece is meant to accomplish, then applies Steven Pinker's and William Zinsser's advice on clear writing. Not for UI microcopy, documentation or long-form editorial.
 ---
 
 # Clear copy
@@ -19,11 +19,15 @@ Work out which one from what the person brings, and say which you picked.
 | An agreed brief, or a clear purpose and reader | **Draft** |
 | Existing copy: pasted text, a file, a URL or a Figma frame | **Review** |
 
-Before any door, look for a facts file: `copy-facts.md` in the working folder or its `docs/` folder, or one the person points to. It holds what is true about their company: audiences, offers, proof. Read it if it exists, and treat anything it marks as unconfirmed as a lead to check, not a fact to print. Pricing and client names from it go into copy only if the person says they're public. If there is no file, carry on and collect facts as you go. At the end, offer to save what you learned: into the file, or into a new one made from `references/facts-template.md`.
+## Two kinds of context
+
+**The company: read it, don't ask.** Before any door, look for what the working folder already says about the company: `copy-facts.md` (here or in `docs/`), project instructions such as `CLAUDE.md` or `AGENTS.md`, and any strategy, objectives, positioning or brand files, or ones the person points to. They hold what is true across pieces: audiences, offers, proof, voice. Treat anything marked unconfirmed as a lead to check, not a fact to print. Pricing and client names go into copy only if the person says they're public. With nothing to read, carry on and collect facts as you go, then offer to save what you learned into a `copy-facts.md` made from `references/facts-template.md`.
+
+**This piece: ask, every time.** Company files say who they are. They never say what this page, email or campaign is for, and that is what copy gets judged against. So in every door, before you judge or write, ask it in plain words: "What are you trying to accomplish with this copy, specifically?" Follow up until you know three things: who reads it and how they got there, what they should do next, and what would make the person call it a success. That is usually one to three questions. Skip only what they have already told you in this conversation or in a brief for this piece. Don't infer the objective from the company files or from the copy itself and proceed as if they'd said it.
 
 ## Brief
 
-A short interview that ends in a one-page message brief. Ask one question at a time, in plain words, each built on the last answer. Skip what the facts file or the conversation already answers. Aim for about six questions and stop as soon as you can write the brief; a short post may need two. If they say "just write it", write it in that reply: state the assumptions you made, mark the gaps, and ask at most one question, the one whose answer would change the piece most.
+A short interview that ends in a one-page message brief. Ask one question at a time, in plain words, each built on the last answer. It starts from the objective question above. Skip what the company files or the conversation already answer. Aim for about six questions and stop as soon as you can write the brief; a short post may need two. If they say "just write it", write it in that reply: state the assumptions you made, mark the gaps, and ask at most one question, the one whose answer would change the piece most.
 
 Find out:
 
@@ -55,9 +59,11 @@ If the person works in Figma and Figma tools are available, offer a copy prototy
 
 ## Review
 
-Read the copy. For a Figma frame, read its text layers in order, top to bottom.
+Read the copy. For a Figma frame, read its text layers in order, top to bottom. Repeated layers are usually desktop and mobile variants; mention them once and move on.
 
-If there is no brief, write the brief the copy implies (who it seems to address, what it seems to be for, what it asks) and ask the person whether it's right. A gap between what the copy does and what they meant is often the main finding, so report any mismatch you can already see (proof that supports a different promise, an ask that doesn't follow from the page) alongside the question. Hold rewrites until the purpose is settled, but list plain errors now, since they are wrong whatever the purpose: leftover placeholder text, a number that doesn't match its own figures, a statistic with no source, two names for one thing. If they ask you to go on without answering, review against the implied brief and say that you did.
+Ask for the objective first (above), and in the same reply list plain errors, since they are wrong whatever the purpose: leftover placeholder text, a number that doesn't match its own figures, a statistic with no source, two names for one thing. Hold judgments and rewrites until they answer.
+
+Then compare their objective with what the copy does: who it seems to address, what it promises, what it asks. A gap between the two is often the main finding (proof that supports a different promise, an ask that doesn't follow from the page). If they tell you to go on without answering, write the objective the copy implies, review against that, and say that you did.
 
 Report in this order, and stop going down the list once the problems above would change everything below:
 

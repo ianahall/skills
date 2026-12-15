@@ -25,7 +25,7 @@ clear-copy closes that gap by asking before it writes.
 ### What's different about it
 
 - **It asks for the instance.** Say "we help teams align on strategy" and it asks what happened, for whom, and what the client would have seen. The answer is usually the copy.
-- **It judges purpose before wording.** A review starts by writing down what the copy seems to be for and asking if that's right. A page whose proof supports a different promise gets caught here, before anyone polishes a sentence.
+- **It asks what this piece is for, every time.** It reads your company's own files for background (objectives, positioning, a facts file), but those never say what this page or email is meant to do. So before it writes or reviews, it asks: what are you trying to accomplish with this copy, specifically? A page whose proof supports a different promise gets caught here, before anyone polishes a sentence.
 - **It won't invent proof.** No made-up numbers, clients or quotes. It leaves a marked gap and a question: `[proof: what changed for the client, as a number?]`.
 - **It shows the copy before the design.** With Figma connected, it can put the agreed words into a plain grey-box frame, so you see the message at its real length and order before a designer starts. Changing your mind then costs ten minutes, not a redesign.
 - **It reasons from sources and says so.** The writing advice is paraphrased from Steven Pinker and William Zinsser. The messaging advice comes from Nielsen Norman Group's reading studies and from practitioners. Each point is marked with where it came from and how well supported it is, and Claude is told to use its own judgment and say when it departs from them.

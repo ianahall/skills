@@ -1,6 +1,6 @@
 {
   "name": "clear-copy",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Plan, draft and review marketing and outreach copy so it fits its purpose before it is polished. A short interview about the reader and the goal, then Steven Pinker's and William Zinsser's advice on clear writing. Markdown only: no scripts, hooks or commands.",
   "author": {
     "name": "Ian Hall"
