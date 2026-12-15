@@ -112,7 +112,9 @@ Their advice is paraphrased and credited. None of them had any part in this proj
 
 ## Install
 
-**Codex.** Copy [codex/give-me-five](codex/give-me-five) into `~/.agents/skills/` and invoke it with `$give-me-five`. This explicit-only version includes the same offline viewer as the Claude plugin.
+**Codex.** Copy [skills/clear-copy](skills/clear-copy) into `~/.agents/skills/`, including its references. Invoke it with `$clear-copy`.
+
+For Give Me Five, copy [codex/give-me-five](codex/give-me-five) into `~/.agents/skills/` and invoke it with `$give-me-five`. This explicit-only version includes the same offline viewer as the Claude plugin.
 
 Not yet tested on a second machine or in Cowork.
 
