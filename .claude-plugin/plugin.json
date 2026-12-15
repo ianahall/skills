@@ -1,6 +1,6 @@
 {
   "name": "ian",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Ian Hall's skills for Claude. Plan and review marketing copy with ian:clear-copy, or compare five interactive design directions with ian:give-me-five.",
   "author": {
     "name": "Ian Hall"

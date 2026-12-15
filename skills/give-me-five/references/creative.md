@@ -7,7 +7,6 @@ Match fidelity to the decision. Keep constraints, audience and production effort
 | Motion | trigger, start/end states, intent | timing, choreography, physical response, continuity | replay, interruption, reduced motion |
 | Game interaction | goal, challenge, input device | controls, feedback, pacing, spatial relationships | playable loop, recovery, clarity of consequences |
 | Identity | brand promise, name, applications | silhouette, visual metaphor, type, rhythm | tiny size, monochrome, realistic placement |
-| Copy | claim accuracy, audience, desired action | argument, opening, tone, proof, order | clarity, specificity, length, unsupported claims |
 | Narrative or campaign | premise, audience, resources | point of view, tension, sequence, payoff | distinct emotional effect and feasibility |
 
-For time-based work give equal replay controls and a shared starting state. Use the viewer recipe for HTML-playable work. For static pieces provide equal-size proofs. For writing show complete alternatives in the requested format. Present the same winner, rival, cost and reversal analysis after the work, respecting blind review.
+For time-based work give equal replay controls and a shared starting state. Use the viewer recipe for HTML-playable work. For static pieces provide equal-size proofs. Present the same winner, rival, cost and reversal analysis after the work, respecting blind review.

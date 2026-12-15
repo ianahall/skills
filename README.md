@@ -12,14 +12,14 @@ Skills I've built for Claude and use at work. They install together as one plugi
 Try this in Claude Code after [installing](#install).
 
 ```text
-/ian:give-me-five blind Explore ways to set a reminder on a task. Keep the current task list layout.
+/ian:give-me-five Explore five ways to set a task reminder. Keep the layout and hide your pick until I ask.
 ```
 
 Open the resulting HTML file in a browser. Switch between A–E, try the same task in each, or compare two side by side. Choose a direction and copy your feedback into chat before closing the page. In blind mode, the recommendation stays folded away until you open it.
 
-- Use `interview` for a short creative brief, or `concepts` for ideas in chat without building prototypes.
-- Try `refine C` or `combine A D` in the same conversation to explore another round.
-- For motion, games, identity or writing, the skill adapts the comparison to the medium.
+Invoke the skill explicitly. Ask in plain language for a short interview, concepts only, or a closer look at your favourite. The test brief records assumptions, a difficult case and ordered criteria. Use Expand for tall pages. Phone mode fits laptop screens.
+
+The skill checks the finished designs for duplicates. When you ask to implement a pick, it checks the result against the preview before offering cleanup.
 
 The bundled viewer builder uses Python 3 and its standard library. It runs locally when building previews. No APIs or extra packages are required by the builder. The skill can also assemble the page directly. clear-copy is Markdown only.
 
@@ -97,6 +97,8 @@ The skill looks for a file named `copy-facts.md` in the folder you're working in
 Their advice is paraphrased and credited. None of them had any part in this project or endorses it.
 
 ## Install
+
+**Codex.** Copy [codex/give-me-five](codex/give-me-five) into `~/.agents/skills/` and invoke it with `$give-me-five`. This explicit-only version includes the same offline viewer as the Claude plugin.
 
 Not yet tested on a second machine or in Cowork.
 

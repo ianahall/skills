@@ -1,0 +1,6 @@
+interface:
+  display_name: "Give Me Five"
+  short_description: "Compare five creative directions in a live preview"
+  default_prompt: "Use $give-me-five to prototype five ways to improve this interaction and recommend one."
+policy:
+  allow_implicit_invocation: false
