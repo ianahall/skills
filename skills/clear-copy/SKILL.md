@@ -1,5 +1,5 @@
 ---
-name: copy
+name: clear-copy
 description: Plan, draft or review marketing and outreach copy so it fits its purpose before it is polished. Use when someone wants to write or improve a landing page, service page, website section, outreach or sales email, LinkedIn post, case study, proposal or campaign message; asks "is this copy right?", "does this page work?", "help me figure out what to say"; shares a draft or a Figma frame of copy for feedback; or is about to design a page around copy. Reads the company's own files for background, always asks what this particular piece is meant to accomplish, then applies Steven Pinker's and William Zinsser's advice on clear writing. Not for UI microcopy, documentation or long-form editorial.
 ---
 

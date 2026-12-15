@@ -9,7 +9,7 @@ Help the user make one design decision. Default to five options. Honor an explic
 
 ## Interpret the request
 
-Accept /clear:give-me-five through the plugin or /give-me-five as a standalone skill. Resolve bundled resources from `${CLAUDE_SKILL_DIR}` or the folder containing this SKILL.md. Use the subject following the command or the active design discussion. If neither identifies a target, ask what to explore. Interpret modifiers conversationally and allow combinations.
+Accept /ian:give-me-five through the plugin or /give-me-five as a standalone skill. Resolve bundled resources from `${CLAUDE_SKILL_DIR}` or the folder containing this SKILL.md. Use the subject following the command or the active design discussion. If neither identifies a target, ask what to explore. Interpret modifiers conversationally and allow combinations.
 
 - **interview** asks the short questions below. **surprise** skips optional questions. **wild** tests unconventional but viable approaches. **conservative** works inside existing conventions.
 - **concepts** gives comparable short sketches, benefits and risks in chat without building. **blind** hides all rankings and hints in chat, filenames and labels. Keep the independent verdict in the closed viewer, or withhold it until requested in chat-only work.

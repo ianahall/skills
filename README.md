@@ -1,18 +1,18 @@
-# Clear
+# Skills
 
-A set of skills for Claude that settle what a piece of work is for before polishing it. They install together as one plugin named `clear`, and each skill shows up as `clear:<name>`.
+Skills I've built for Claude and use at work. They install together as one plugin named `ian`, so each skill shows up as `ian:<name>`.
 
 | Skill | What it's for |
 |---|---|
-| [clear:copy](#clearcopy) | Plan, write and review marketing copy that fits its purpose, using writing advice from Steven Pinker and William Zinsser |
-| [clear:give-me-five](#cleargive-me-five) | Try five ways to solve one design problem, compare two finalists and see which one Claude recommends |
+| [clear-copy](#clear-copy) | Plan, write and review marketing copy that fits its purpose, using writing advice from Steven Pinker and William Zinsser |
+| [give-me-five](#give-me-five) | Try five ways to solve one design problem, compare two finalists and see which one Claude recommends |
 
-## clear:give-me-five
+## give-me-five
 
-Try this in Claude Code after [installing Clear](#install).
+Try this in Claude Code after [installing](#install).
 
 ```text
-/clear:give-me-five blind Explore ways to set a reminder on a task. Keep the current task list layout.
+/ian:give-me-five blind Explore ways to set a reminder on a task. Keep the current task list layout.
 ```
 
 Open the resulting HTML file in a browser. Switch between A–E, try the same task in each, or compare two side by side. Choose a direction and copy your feedback into chat before closing the page. In blind mode, the recommendation stays folded away until you open it.
@@ -21,15 +21,15 @@ Open the resulting HTML file in a browser. Switch between A–E, try the same ta
 - Try `refine C` or `combine A D` in the same conversation to explore another round.
 - For motion, games, identity or writing, the skill adapts the comparison to the medium.
 
-The bundled viewer builder uses Python 3 and its standard library. It runs locally when building previews. No APIs or extra packages are required by the builder. The skill can also assemble the page directly. The existing copy skill remains Markdown only.
+The bundled viewer builder uses Python 3 and its standard library. It runs locally when building previews. No APIs or extra packages are required by the builder. The skill can also assemble the page directly. clear-copy is Markdown only.
 
-## clear:copy
+## clear-copy
 
 Ask an AI for landing page copy and you get tidy sentences that could be about any company. The grammar is fine. The page is aimed at nobody in particular, promises what every competitor promises, and makes up for missing proof with adjectives.
 
 The model isn't the problem. It doesn't know who your reader is, what you want them to do, or what you actually did for your last client. You know all of that, and you know it so well that you can't see what a stranger is missing.
 
-clear:copy closes that gap by asking before it writes.
+clear-copy closes that gap by asking before it writes.
 
 ### What it does
 
@@ -85,7 +85,7 @@ Where these disagree, the skill says so and picks a side. Pinker would stop Zins
 
 ### Your company's facts
 
-The skill looks for a file named `copy-facts.md` in the folder you're working in: your audiences, offers and real results. There's a template in `skills/copy/references/facts-template.md`. Keep yours private. This repo holds none.
+The skill looks for a file named `copy-facts.md` in the folder you're working in: your audiences, offers and real results. There's a template in `skills/clear-copy/references/facts-template.md`. Keep yours private. This repo holds none.
 
 ### Sources
 
@@ -103,23 +103,23 @@ Not yet tested on a second machine or in Cowork.
 **Claude Code, or the Code tab of the Claude desktop app.** In a terminal:
 
 ```
-claude plugin marketplace add ianahall/clear-skills
-claude plugin install clear@clear-skills
+claude plugin marketplace add ianahall/skills
+claude plugin install ian@ianahall-skills
 ```
 
 Restart the app or start a new session.
 
-**Cowork.** In Customize, open Plugins, add a marketplace, enter `ianahall/clear-skills` and install clear.
+**Cowork.** In Customize, open Plugins, add a marketplace, enter `ianahall/skills` and install ian.
 
-**By hand.** To install only Give Me Five, copy the entire `skills/give-me-five` directory to `~/.claude/skills/give-me-five` and use `/give-me-five`. For Copy alone, copy `skills/copy` into `~/.claude/skills/` as `clear-copy`.
+**By hand.** To install only Give Me Five, copy the entire `skills/give-me-five` directory to `~/.claude/skills/give-me-five` and use `/give-me-five`. For clear-copy alone, copy `skills/clear-copy` into `~/.claude/skills/`.
 
 ## Updates
 
 Claude doesn't update third-party plugins by itself unless you turn auto-update on for this marketplace. By hand:
 
 ```
-claude plugin marketplace update clear-skills
-claude plugin update clear@clear-skills
+claude plugin marketplace update ianahall-skills
+claude plugin update ian@ianahall-skills
 ```
 
 ## License
