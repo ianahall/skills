@@ -24,6 +24,6 @@ Try the task and difficult case in each built option. Check keyboard and narrow 
 
 ## Decide and hand off
 
-Apply the original criteria. Fix or exclude broken candidates. Independently name a winner, strongest rival, decisive observation, cost and condition that would reverse the choice. Distinguish observations from predictions. Link the preview first, keep its verdict folded and omit spoilers in chat for blind review. Keep timing and actual usage when available for benchmarks. Never estimate missing token counts as measurements.
+Apply the original criteria. Fix or exclude broken candidates. Independently name a winner, strongest rival, decisive observation, cost and condition that would reverse the choice. Distinguish observations from predictions. Link the preview first, keep its verdict folded and omit spoilers in chat for blind review.
 
 For another round preserve the prior page and narrow around the chosen traits. Check hybrid interactions together. A preference alone selects a direction. When implementation is requested, translate it into the real components using project conventions, replace simulations, run project tests and compare the result to the chosen preview on both cases. Report deviations. Keep the preview until verification and offer to remove only generated temporary files unless cleanup was already requested.
