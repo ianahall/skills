@@ -29,24 +29,24 @@ Ask an AI for landing page copy and you get tidy sentences that could be about a
 
 The model isn't the problem. It doesn't know who your reader is, what you want them to do, or what you actually did for your last client. You know all of that, and you know it so well that you can't see what a stranger is missing.
 
-clear-copy closes that gap by asking before it writes.
+clear-copy starts with what you already know and asks for what's missing.
 
 ### What it does
 
 | You bring | It does |
 |---|---|
 | An idea or a blank page | **Brief.** About six questions, one at a time, ending in a one-page message brief: the reader, the promise, the proof, the ask, and the page's content in priority order |
-| An agreed brief | **Draft.** Copy as a plain document, with a word budget per section and two or three options for the lines that carry it |
-| Existing copy: text, a file or a Figma frame | **Review.** Findings in order of importance: fit to purpose, message, order, clarity, cuts |
+| A clear brief or copy to rewrite | **Draft.** One complete version in the form you asked for, with options when you’re exploring directions and word budgets when you’re planning a layout |
+| Copy you want assessed | **Review.** Findings in order of importance: fit to purpose, message, order, clarity, cuts |
 
 ### What's different about it
 
 - **It asks for the instance.** Say "we help teams align on strategy" and it asks what happened, for whom, and what the client would have seen. The answer is usually the copy.
-- **It asks what this piece is for, every time.** It reads your company's own files for background (objectives, positioning, a facts file), but those never say what this page or email is meant to do. So before it writes or reviews, it asks: what are you trying to accomplish with this copy, specifically? A page whose proof supports a different promise gets caught here, before anyone polishes a sentence.
-- **It keeps the truth through the edit.** No made-up numbers, clients or quotes, and no rewrite that says more than the facts do: a two-week pilot stays a two-week pilot. Where a fact is missing it leaves a marked gap and a question: `[proof: what changed for the client, as a number?]`.
+- **It checks the purpose of each piece.** Give it the audience and objective up front and it can start writing. If either is missing, it asks one question at a time. It can challenge a weak objective or spot proof that supports a different promise.
+- **It keeps the truth through the edit.** No made-up numbers, clients or quotes, and no rewrite that says more than the facts do: a two-week pilot stays a two-week pilot. Where a fact is missing it leaves the claim out, or asks.
 - **It shows the copy before the design.** With Figma connected, it can put the agreed words into a plain grey-box frame, so you see the message at its real length and order before a designer starts. Changing your mind then costs ten minutes, not a redesign.
 - **It reasons from sources and says so.** The writing advice is paraphrased from Steven Pinker and William Zinsser. The messaging advice comes from Nielsen Norman Group's reading studies and from practitioners. Each point is marked with where it came from and how well supported it is, and Claude is told to use its own judgment and say when it departs from them.
-- **It gives you a reader test.** Once you've briefed it, it shares your blind spots. For a substantial piece it suggests showing the copy to one person like your reader and asking a single neutral question, such as "What would you expect to pay?"
+- **It can suggest a reader test.** If a review leaves a question about how readers will interpret the copy, it suggests one neutral question to ask someone like your reader, such as “What would you expect to pay?”
 
 ### The advice inside
 

@@ -21,9 +21,11 @@ Do what was asked, in the form asked. One headline means one headline. "Email on
 
 ## Two kinds of context
 
-**The company: read it, don't ask.** Look for what the working folder already says about the company: `copy-facts.md` (here or in `docs/`), project instructions such as `CLAUDE.md` or `AGENTS.md`, and any strategy, objectives, positioning, brand or voice files, or ones the person points to. They hold what is true across pieces: audiences, offers, proof, voice. Use only this project's material; never carry a fact, a name or a voice in from another project. Treat anything marked unconfirmed as a lead to check, not a fact to print. With nothing to read, carry on and collect facts as you go, then offer to save what you learned into a `copy-facts.md` made from `references/facts-template.md`.
+**The company: read it, don't ask.** Look for what the working folder already says about the company: `copy-facts.md` (here or in `docs/`), project instructions such as `CLAUDE.md` or `AGENTS.md`, and any strategy, objectives, positioning, brand or voice files, or ones the person points to. They hold what is true across pieces: audiences, offers, proof, voice. Use only this project's material; never carry a fact, a name or a voice in from another project. Treat anything marked unconfirmed as a lead to check, not a fact to print. With nothing to read, carry on and collect facts as you go, then, if the person plans to reuse these facts and welcomes commentary, offer once to save them into a `copy-facts.md` made from `references/facts-template.md`.
 
-**This piece: establish it every time.** Company files say who they are. They never say what this page, email or campaign is for, and that is what copy gets judged against. Before you judge or write, know three things: who reads it and how they got there, what they should do next, and what would count as success. If the request or a brief for this piece already says, use that and don't ask again. Otherwise ask, one question per turn, starting with "What are you trying to accomplish with this copy, specifically?" Ask only what would change the message, the proof or the next step. When the files and the copy let you form a view, ask with your own answer attached: say what you think the piece should accomplish and why, and ask what's wrong or missing. Don't proceed on your own reading as if they'd said it. The exception is when they tell you to go on ("no questions", "just write it"): then make a useful first pass inside the known facts, with your assumptions in a line unless they asked for copy only.
+**This piece: establish it every time.** Use the request, conversation and brief for this piece. Company background alone can't tell you what this piece should accomplish. Before drafting or judging it, check who will read it, how they arrive, what they should do next and what success means. If the audience or purpose is missing, ask for that first. Ask one question per turn and skip anything already answered. For other gaps, ask only if the answer would change the message, proof or next step. You can propose an objective and ask what's missing. Keep it provisional until confirmed.
+
+If asked to proceed without questions, work within the known facts. State material assumptions briefly unless the user wants copy only.
 
 Their answer settles facts only they have: who actually arrives, what the business needs, what's been promised or ruled out. It doesn't settle judgment. If their objective is vague, tries to do three jobs, or is weaker than one the facts support, say so, propose the better one with your reason, and let them choose. Then work to what they chose, and note once where you'd have gone differently. A brief for this piece outranks a general company preference, except on what is confidential or unapproved.
 
@@ -32,7 +34,7 @@ Their answer settles facts only they have: who actually arrives, what the busine
 Before you hand over any line (a headline, an option, a suggested rewrite), ask what a reader could now conclude from it. Check that the source supports that, and that the detail is cleared for this audience.
 
 - Keep every qualifier that changes the meaning. A pilot is not a general result. People using something is not time saved. One thing following another is not cause. A plan is not a promise.
-- Never make up a number, a name, a quote or a result. When a fact is missing, leave a marked gap in a working draft: `[proof: what changed for the client, as a number?]`. In ready-to-send copy, leave the claim out.
+- Never make up a number, a name, a quote or a result. When a fact is missing, leave the claim out or make the narrower one. Mark a gap (`[proof: what changed for the client, as a number?]`) only in a working draft the person is still building.
 - When the evidence supports a narrower claim than the one written, give them the narrower line.
 - When sources disagree (two prices, two dates, desktop and mobile), show the difference and ask which is right. Never choose from layout or position. Carry on with the edits that don't depend on it.
 - True is not the same as cleared. Private notes and unapproved names, figures and quotes stay out of every option you offer. Pricing and client names go in only if the person says they're public.
@@ -51,18 +53,18 @@ Find out:
 - **The ask.** The single next step, small enough for a stranger to take.
 - **What stays off the page.**
 
-When an answer is abstract ("we help teams align on strategy"), ask for the instance: what happened, for whom, what would the client have seen? That question does more than any other in this skill.
+When an answer is abstract ("we help teams align on strategy"), ask for the instance. What would the client have seen? Follow the answer. Ask about experiences and motives in open terms, without suggesting a cause. Check who the piece is for before leaving the interview.
 
 Then write the brief: purpose, reader, where they are now, promise, proof, ask, what stays off the page, and the content in priority order. Test the promise before you hand it over, and say what you found: could a competitor say the same thing? Would anyone claim the opposite? Give your own view of the weakest part. The brief is what gets agreed, by the team if there is one, before copy exists. Read `references/messaging.md` for the positioning questions and format conventions.
 
 ## Draft
 
-A request that gives the reader, the purpose and the facts is a brief: write. If it doesn't, ask what's missing first.
+A request with a clear reader, purpose and enough facts to write counts as a brief. Start writing.
 
-Match your reply to what was asked and to the size of the piece. A page or a campaign gets everything below. A short post or email gets the draft, its gaps, one alternative opening and one line on its weakest part. A request for copy only gets copy only.
+Lead with one complete draft in the requested form, with sections in the reader's order. If an answer could materially improve the piece, ask the most useful remaining question after the draft. Mention a weakness only when it matters. Skip all extras for copy-only requests and skip questions when asked to proceed without them.
 
-- Deliver a plain document, section by section in the brief's priority order, with a word budget for each section. Copy should be read and agreed as words before anyone designs around it.
-- For the lines that carry the piece (headline, subject line, opening, the ask), give two or three options that differ in angle, and say which you'd pick and why.
+- When the person is exploring directions, give two or three options for the headline or opening that differ in angle, with your pick. When they are planning a layout, give a word budget for each section.
+- Distinguish what the writer needs to know from what the reader needs to know. Let the brief shape the writing. Include a constraint or qualification when it helps the reader understand the offer, judge the claim or make a decision.
 - Then cut. Can each sentence say the same thing in fewer words? Stop before you cut a definition or an example the reader needs.
 - Read `references/principles.md` before writing and `references/messaging.md` for the format in hand.
 
@@ -98,4 +100,4 @@ Give the few changes that matter most, each with a suggested rewrite and the rea
 - **Your judgment, their sources.** The references are sources to reason from, not rules to enforce. Give your own recommendation, including where you'd depart from them. Name a source when it helps the person weigh a point; don't append a list of credits.
 - **Prefer clear and true.** Where marketing habit and clear writing conflict (generic benefits, manufactured urgency, hype), choose the specific, checkable statement and say why.
 - **Keep what already works.** A concrete phrase in the writer's own voice ("the pilot sat unused for months") beats a tidier general one. Readers who know the field keep their terms.
-- **Suggest a reader test.** Once briefed, you share the writer's blind spots. For a substantial piece, when commentary is welcome, suggest one: show it to someone like the reader who hasn't seen the brief, explain nothing, and ask one neutral question about the biggest uncertainty ("What would you expect to pay?", "What happens after you click?"). One misreading is something to fix. One good reading proves little.
+- **Reader test.** When reviewing a substantial piece or advising on a draft, suggest a reader test if it would resolve a real uncertainty. Show the piece to someone like the reader who hasn't seen the brief. Explain nothing. Ask one neutral question ("What would you expect to pay?", "What happens after you click?"). One misunderstanding is worth investigating. One good reading proves little.

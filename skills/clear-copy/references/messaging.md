@@ -23,6 +23,7 @@ Take the wording of the problem from customers where you can: what they said in 
 - Can the reader picture it? Could it be shown false? [practice: Harry Dry, second-hand]
 - If a visitor read only this line, would they know what is being sold? [practice: Julian Shapiro]
 - Would you say it to the buyer's face? [practice: Dry]
+- Read it alone, then with the next sentence. Let the second sentence carry the detail. A condition that changes what the headline promises stays in the headline, or choose another claim.
 
 ## Making an offer picturable
 

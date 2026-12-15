@@ -24,7 +24,7 @@ Where the draft has options for a line, show the one you'd pick and list the oth
 ## What to report afterwards
 
 - A link to the frame.
-- Word count for each section against its budget.
+- Word count for each section, compared with its budget if one was set.
 - What the layout showed that the document didn't: lines that wrap badly, sections that look thin or heavy, how far down the ask sits.
 - Your recommendation on what to change in the copy before design starts.
 
