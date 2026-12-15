@@ -1,0 +1,14 @@
+{
+  "name": "ianahall-skills",
+  "description": "Ian Hall's skills for Claude.",
+  "owner": {
+    "name": "Ian Hall"
+  },
+  "plugins": [
+    {
+      "name": "clear-copy",
+      "source": "./",
+      "description": "Plan, draft and review marketing and outreach copy so it fits its purpose before it is polished."
+    }
+  ]
+}
