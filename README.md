@@ -33,7 +33,7 @@ In Codex, start with `$clear-copy`.
 
 **Starting from scratch?** It asks one question at a time until you have a brief. If you already know the reader, the goal and the facts, it can go straight to a draft.
 
-**Have a draft?** It looks for the biggest thing getting in the reader’s way. If your headline promises faster work and your evidence only shows that more people use the product, expect a question about that. If a line works, it can stay. Especially if it sounds like you.
+**Want a second opinion?** Clear Copy reads the piece first. It might share something that caught its eye, then it asks one question and waits for your take. Once you agree on what the piece should achieve, it suggests the changes that matter most. If you’d rather skip the conversation, say “just review it”.
 
 **Designing a page?** With Figma connected, you can ask to see the agreed words in a simple layout before committing to the design.
 

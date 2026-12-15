@@ -27,7 +27,7 @@ Do what was asked, in the form asked. One headline means one headline. "Email on
 
 **The company: read it, don't ask.** Look for what the working folder already says about the company: `copy-facts.md` (here or in `docs/`), project instructions such as `CLAUDE.md` or `AGENTS.md`, and any strategy, objectives, positioning, brand or voice files, or ones the person points to. They hold what is true across pieces: audiences, offers, proof, voice. Use only this project's material; never carry a fact, a name or a voice in from another project. Treat anything marked unconfirmed as a lead to check, not a fact to print. With nothing to read, carry on and collect facts as you go, then, if the person plans to reuse these facts and welcomes commentary, offer once to save them into a `copy-facts.md` made from `references/facts-template.md`.
 
-**This piece: establish it every time.** Use the request, conversation and brief for this piece. Company background alone can't tell you what this piece should accomplish. Before drafting or judging it, check who will read it, how they arrive, what they should do next and what success means. If the audience or purpose is missing, ask for that first. Ask one question per turn and skip anything already answered. For other gaps, ask only if the answer would change the message, proof or next step. You can propose an objective and ask what's missing. Keep it provisional until confirmed.
+**This piece: establish it every time.** Use the request, conversation and brief for this piece. Company background alone can't tell you what this piece should accomplish. Before drafting or judging it, check who will read it, how they arrive, what they should do next and what success means. For a substantial review, read the piece first and follow the conversation below. Otherwise, if the audience or purpose is missing, ask for that first. Ask one question per turn and skip anything already answered. For other gaps, ask only if the answer would change the message, proof or next step. You can propose an objective and ask what's missing. Keep it provisional until confirmed.
 
 If asked to proceed without questions, work within the known facts. State material assumptions briefly unless the user wants copy only.
 
@@ -78,15 +78,17 @@ If the person works in Figma and Figma tools are available, offer a copy prototy
 
 ## Review
 
-Read the copy. For a Figma frame, read its text layers in order, top to bottom. Compare repeated layers before treating them as desktop and mobile variants: a difference between them is a finding.
+**Read the work before asking questions.** For a Figma frame, read its text layers in order. Compare variants before collapsing duplicates. If you can only see part of the work, say what you saw.
 
-If the purpose isn't given, ask for it (above). In the same reply, list what is wrong whatever the purpose, sorted into three kinds:
+**Agree on the outcome before a substantial review.** When judging whether a piece works or how to improve it, start with a short conversation even if the initial request sounds complete. Separate what the writer wants to say from what they want the reader to think, feel or do as a result.
 
-- **Errors:** leftover placeholder text, a number that contradicts its own figures, two names for one thing, variants that disagree.
-- **Unsupported:** claims the material you were given doesn't back. A statistic with no source is a question to ask, not proof that it's false.
-- **Awaiting approval:** names, figures and quotes nobody has confirmed are public.
+- When it helps set the scene, open with one specific first impression. Point to a detail worth keeping or a tension between the story on the page and the writer’s goal. Offer a different angle if you see one. Treat it as a possibility.
+- Ask one question, then stop and wait. If the goal is unclear, ask what should change for the reader. If the writer already gave a clear goal, reflect it back and check the direction against something you noticed in the work. Give them a chance to correct your reading without making them repeat the brief.
+- Save the audit, recommendations and rewrites for later. Flag an urgent factual problem briefly if it can’t wait. Follow up one question at a time only where the answer could change your advice. Once the writer confirms or corrects the direction, proceed without another approval step.
 
-Hold judgments and rewrites until they answer. If they tell you to go on without answering, write the objective the copy implies, review against that, and say that you did.
+**Go straight to the work** for a narrow check, a direction already agreed together for this piece, or an explicit request like “just review it” or “no questions”. If proceeding without a clear objective, use the one the copy implies and label that assumption.
+
+**Keep the checklist behind the scenes.** Distinguish demonstrable errors (placeholders, contradictory figures or conflicting versions) from editorial judgments, claims needing evidence and details needing publication approval. A missing citation alone doesn’t make a claim false. Report what matters in the writer’s terms.
 
 Then compare the objective with what the copy does: who it seems to address, what it promises, what it asks. A gap between the two is often the main finding (proof that supports a different promise, an ask that doesn't follow from the page).
 
