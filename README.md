@@ -62,6 +62,10 @@ Hide your pick until I ask.
 
 In Codex, start with `$give-me-five`.
 
+First, decide how much can change. For a focused edit, you can also ask for design or copy notes on surrounding sections. They stay untouched. For a bigger rethink, the skill asks about the goal and what to preserve.
+
+Each round answers one question. You'll see what stays fixed and how the options differ before trying them. The five might range from subtle to prominent, or show five ways to address the same hesitation.
+
 Use the in-app preview when available, or open the HTML file in a browser. Try each approach on the same task. Put your two favourites side by side, then see whether the recommendation changes your mind.
 
 Paste your feedback into the chat. You can keep the best part of one option, borrow something from another or ask for a closer look at a single direction.

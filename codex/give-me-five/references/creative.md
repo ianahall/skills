@@ -1,6 +1,6 @@
 # Creative comparisons
 
-Match fidelity to the decision. Keep the audience, goal and explicit constraints consistent. The examples below suggest starting points. Vary any dimension the brief leaves open. Use the requested medium and available local tools. Avoid paid generation and external handoffs without explicit authorization. Do not substitute five descriptions for requested working artifacts. If a medium cannot be rendered, label any studies as preliminary and explain what remains unverified.
+Match fidelity to the decision. Keep the audience, goal and explicit constraints consistent. The examples below suggest starting points. Choose one primary dimension per round from the agreed scope. Keep unrelated choices steady. Use the requested medium and available local tools. Avoid paid generation and external handoffs without explicit authorization. Do not substitute five descriptions for requested working artifacts. If a medium cannot be rendered, label any studies as preliminary and explain what remains unverified.
 
 | Medium | Hold steady | Explore | Check |
 |---|---|---|---|

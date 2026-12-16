@@ -19,8 +19,9 @@ for key in ("assumptions", "criteria", "constraints"):
         parser.error(key+" must be an array of nonempty strings")
 if "criteria" in data and len(data["criteria"]) not in (2,3):
     parser.error("Provide two or three criteria in priority order")
-if "difficultCase" in data:
-    require(data,"difficultCase")
+for key in ("difficultCase", "fixed"):
+    if key in data:
+        require(data, key)
 items = data.get("options")
 if not isinstance(items, list) or not 2 <= len(items) <= 26:
     parser.error("Expected 2–26 options")
