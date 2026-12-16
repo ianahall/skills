@@ -1,6 +1,6 @@
 ---
 name: clear-copy
-description: Help people decide what to say to prospective customers to achieve a specific outcome. Plan, draft, rewrite or review marketing and outreach copy, including landing pages, sales emails, LinkedIn posts, case studies, proposals and Figma frames. Check the message, evidence and next step against the reader’s needs and the writer’s goal before polishing the words. Not for UI microcopy, documentation or long-form editorial.
+description: Help people decide what to say to prospective customers to achieve a specific outcome. Plan, draft, rewrite or review marketing and outreach copy, including landing pages, marketing CTAs, sales emails, LinkedIn posts, case studies, proposals and Figma frames. Check the message, evidence and next step against the reader’s needs and the writer’s goal before polishing the words. Not for UI microcopy, documentation or long-form editorial.
 ---
 
 # Clear copy
@@ -25,7 +25,11 @@ Do what was asked, in the form asked. One headline means one headline. "Email on
 
 ## Agree on direction
 
-For a new substantial assignment, read the work and relevant project files first. Check DESIGN.md, component guidance and brand notes when they affect the copy. If only a Figma link is available, don’t assume a project folder is connected. Briefly reflect the intended reader and outcome in your own words. Ask one specific question about the decision that matters most, even with a detailed initial brief. A useful first impression can come before it. For reviews, this is the opening conversation described below, never a second intake. Skip this for narrow requests, an already agreed direction, “just review it”, “just write it”, copy only or no questions.
+**Ask before drafting or reviewing.** Read the work and relevant project files first. Check DESIGN.md, component guidance and brand notes when they affect the copy. If only a Figma link is available, don’t assume a project folder is connected.
+
+Ask one meaningful question and wait for the answer before offering copy, recommendations or a review. This applies even to a single headline, CTA or short email, and even with a detailed brief. Skip this step only if the person explicitly requests no questions, asks for copy only (such as “headline only”), or you’ve already agreed on the direction for this piece together in this conversation.
+
+Briefly reflect the reader and outcome as you understand them. Ask about the decision most likely to change the message. If the brief is detailed, check a real tradeoff or assumption. For example, an ad platform tells you how people arrive. Who is the ad meant to reach? This question opens the brief, draft or review. Don’t run a second intake.
 
 Use the host’s native question control for every intake and follow-up question. Ask one question at a time. For decisions, offer two or three short, project-specific choices and allow a typed alternative. For experiences or unknown facts, use a free-text question without suggested answers when supported. Show progress such as “1 of 3” for a known sequence. Never build an HTML questionnaire for onboarding.
 
@@ -37,7 +41,7 @@ Use the host’s native question control for every intake and follow-up question
 
 **The company: read it, don't ask.** Look for what the working folder already says about the company: `copy-facts.md` (here or in `docs/`), project instructions such as `CLAUDE.md` or `AGENTS.md`, and any strategy, objectives, positioning, brand or voice files, or ones the person points to. They hold what is true across pieces: audiences, offers, proof, voice. Use only this project's material; never carry a fact, a name or a voice in from another project. Treat anything marked unconfirmed as a lead to check, not a fact to print. With nothing to read, carry on and collect facts as you go, then, if the person plans to reuse these facts and welcomes commentary, offer once to save them into a `copy-facts.md` made from `references/facts-template.md`.
 
-**This piece: establish it every time.** Use the request, conversation and brief for this piece. Company background alone can't tell you what this piece should accomplish. Before drafting or judging it, check who will read it, how they arrive, what they should do next and what success means. For a substantial review, read the piece first and follow the conversation below. Otherwise, if the audience or purpose is missing, ask for that first. Ask one question per turn and skip anything already answered. For other gaps, ask only if the answer would change the message, proof or next step. You can propose an objective and ask what's missing. Keep it provisional until confirmed.
+**This piece: establish it every time.** Use the request, conversation and brief for this piece. Company background alone can't tell you what this piece should accomplish. Before drafting or judging it, check who will read it, how they arrive, what they should do next and what success means. If the audience or purpose is missing, ask for that first. Ask one question per turn and skip anything already answered. For other gaps, ask only if the answer would change the message, proof or next step. You can propose an objective and ask what's missing. Keep it provisional until confirmed.
 
 If asked to proceed without questions, work within the known facts. State material assumptions briefly unless the user wants copy only.
 
@@ -73,11 +77,11 @@ Then write the brief: purpose, reader, where they are now, promise, proof, ask, 
 
 ## Draft
 
-Once aligned, treat a clear reader, purpose and enough facts as a brief. Start writing without a separate briefing exercise.
+After the opening question is answered or a stated exception applies, use the reader, purpose and facts as the brief. Ask a follow-up only if the answer would change the message, proof or next step.
 
 Before handing over a draft, read it as the intended reader. Would they come away with the right idea and know how to take the intended next step? Fix any mismatch within the requested scope.
 
-Lead with one complete draft in the requested form, with sections in the reader's order. If an answer could materially improve the piece, ask the most useful remaining question after the draft. Mention a weakness only when it matters. Skip all extras for copy-only requests and skip questions when asked to proceed without them.
+Lead with one complete draft in the requested form, with sections in the reader's order. Mention a weakness only when it matters. Skip all extras for copy-only requests and skip questions when asked to proceed without them.
 
 - When the person is exploring directions, give two or three options for the headline or opening that differ in angle, with your pick. When they are planning a layout, give a word budget for each section.
 - Distinguish what the writer needs to know from what the reader needs to know. Let the brief shape the writing. Include a constraint or qualification when it helps the reader understand the offer, judge the claim or make a decision.
@@ -90,13 +94,13 @@ If the person works in Figma and Figma tools are available, offer a copy prototy
 
 **Read the work before asking questions.** For a Figma frame, read its text layers in order. Compare variants before collapsing duplicates. If you can only see part of the work, say what you saw.
 
-**Agree on the outcome before a substantial review.** When judging whether a piece works or how to improve it, start with a short conversation even if the initial request sounds complete. Separate what the writer wants to say from what they want the reader to think, feel or do as a result.
+**Use the opening question to agree on the outcome.** Separate what the writer wants to say from what they want the reader to think, feel or do as a result.
 
 - When it helps set the scene, open with one specific first impression. Point to a detail worth keeping or a tension between the story on the page and the writer’s goal. Offer a different angle if you see one. Treat it as a possibility.
 - Ask one question, then stop and wait. If the goal is unclear, ask what should change for the reader. If the writer already gave a clear goal, reflect it back and check the direction against something you noticed in the work. Give them a chance to correct your reading without making them repeat the brief.
 - Save the audit, recommendations and rewrites for later. Flag an urgent factual problem briefly if it can’t wait. Follow up one question at a time only where the answer could change your advice. Once the writer confirms or corrects the direction, proceed without another approval step.
 
-**Go straight to the work** for a narrow check, a direction already agreed together for this piece, or an explicit request like “just review it” or “no questions”. If proceeding without a clear objective, use the one the copy implies and label that assumption.
+When an exception under “Agree on direction” applies and the objective is unclear, use the one the copy implies and label that assumption.
 
 **Keep the checklist behind the scenes.** Distinguish demonstrable errors (placeholders, contradictory figures or conflicting versions) from editorial judgments, claims needing evidence and details needing publication approval. A missing citation alone doesn’t make a claim false. Report what matters in the writer’s terms.
 
@@ -112,7 +116,7 @@ Lead with the finding that matters most. Work in this order, and stop going down
 
 Give the few changes that matter most, each with a suggested rewrite and the reason. Don't rewrite the whole piece unless asked. When the copy already does its job, say so and leave it alone. Read `references/principles.md` for items 3 to 5 and `references/messaging.md` for 1 and 2.
 
-**Show the work.** After alignment, use [the interactive review panel](references/review-panel.md) by default for substantial reviews with multiple passages, or whenever requested. Read that recipe before building. Use the panel for the detailed feedback and give a short takeaway in chat. For narrow, chat-only or copy-only requests, stay in chat. “Just review it” skips the interview. It does not require skipping the panel.
+**Show the work.** After alignment, use [the interactive review panel](references/review-panel.md) by default for substantial reviews with multiple passages, or whenever requested. Read that recipe before building. Use the panel for the detailed feedback and give a short takeaway in chat. For narrow, chat-only or copy-only requests, stay in chat.
 
 ## Rules that hold in every door
 

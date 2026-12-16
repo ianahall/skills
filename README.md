@@ -33,9 +33,9 @@ and what would you change first?
 
 In Codex, start with `$clear-copy`.
 
-**Starting from scratch?** It asks one question at a time until you have a brief. If you already know the reader, the goal and the facts, it can go straight to a draft.
+**Even for one headline?** Yes. Clear Copy asks one question and waits before drafting or reviewing, even with a detailed brief. If you’re starting from scratch, it helps you build the brief one answer at a time. If you’ve already agreed on a direction in this conversation, it gets to work. You can also say “no questions” or ask for “copy only”.
 
-**Want a second opinion?** Clear Copy reads the piece first. It might share something that caught its eye, then it asks one question and waits for your take. Once you agree on what the piece should achieve, it suggests the changes that matter most. If you’d rather skip the conversation, say “just review it”.
+**Want a second opinion?** Clear Copy reads the piece first. It might share something that caught its eye, then it asks one question and waits for your take. Once you agree on what the piece should achieve, it suggests the changes that matter most.
 
 **Reviewing a whole page?** You’ll get a local review panel. Start with the questions your reader needs answered in **Strategy**, work through suggestions in **Review**, then read your choices together in **Preview**. Flag anything that needs checking. Copy your decisions back into chat before closing. Your source file stays untouched.
 
