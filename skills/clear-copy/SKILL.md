@@ -27,7 +27,11 @@ Do what was asked, in the form asked. One headline means one headline. "Email on
 
 For a new substantial assignment, read the work and relevant project files first. Check DESIGN.md, component guidance and brand notes when they affect the copy. If only a Figma link is available, don’t assume a project folder is connected. Briefly reflect the intended reader and outcome in your own words. Ask one specific question about the decision that matters most, even with a detailed initial brief. A useful first impression can come before it. For reviews, this is the opening conversation described below, never a second intake. Skip this for narrow requests, an already agreed direction, “just review it”, “just write it”, copy only or no questions.
 
-Use the host’s native question UI for decisions. In Claude Code use AskUserQuestion. In Codex use request_user_input_async or request_user_input when available. Send one question per call with two or three concrete, plausible choices drawn from this project. Use the built-in free-text option for other answers. If the tool is unavailable, ask the same question in chat. For a known sequence, include progress in the question title (such as “1 of 3”). Never build an HTML onboarding questionnaire. Wait for the reply before proceeding, even if the tool returns immediately. A highlighted default is not consent. For stories or unknown facts, ask openly in chat without suggesting answers.
+For a decision, use the host’s native question control. Ask one question with two or three short project-specific choices and allow a free-text answer. For a known sequence, include progress such as “1 of 3”. Ask about experiences and unknown facts openly in chat. Never build an HTML questionnaire for onboarding.
+
+- Claude Code: use AskUserQuestion. Codex: prefer the blocking request_user_input when the current mode supports it. Otherwise use request_user_input_async if available.
+- An async acknowledgement only means the question was submitted. Keep the turn open while waiting for an actual answer. Use an interruptible wait when available. Accept either a native selection or a typed response. Never treat a default, timeout or tool acknowledgement as an answer.
+- If the control is unavailable, the user can’t see it, or the turn must end before they reply, include the full question and the same short lettered options in chat. Don’t refer to a question “above” or send another modal. Pause until they answer. Resume from the answer without asking again.
 
 ## Two kinds of context
 
