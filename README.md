@@ -68,6 +68,8 @@ First, decide how much can change. For a focused edit, you can also ask for desi
 
 Each round answers one question. The five might range from subtle to prominent, or show five ways to address the same hesitation. At least one should make you think, “I hadn't thought of doing it that way.” For example, a reminder app could offer to set the next reminder the moment you finish today's task.
 
+The brief sets the kind of exploration. For a brand launch, each direction can tell a different story through layout, motion and interaction. For checkout, you might compare five ways to correct an address without losing progress. If one page does both jobs, test it with someone who wants to explore and someone who came to buy.
+
 Ideas can improve as you try them. If a prototype exposes a problem that changes the idea, you'll get a chance to redirect that part before the rest gets polished.
 
 Use the in-app preview when available, or open the HTML file in a browser. Try each approach on the same task. Put your two favourites side by side, then see whether the recommendation changes your mind.
