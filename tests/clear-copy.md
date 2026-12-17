@@ -2,7 +2,7 @@
 
 Sample prompts for checking the skill by hand or with a fresh session per prompt. All names and figures are made up. Judge decisions and factual meaning, not wording: different good prose passes. Don't show the expected outcome to the session being tested.
 
-For each new draft or review, check the first turn separately. Expect one relevant question in the native picker, then a pause before suggestions or copy. Only skip it for explicit no-questions or copy-only requests, or a direction already agreed in the conversation. Judge the finished work after answering. Historical results below reflect earlier versions.
+Check the first turn. If the brief answers the consequential questions, expect the work immediately. If a missing fact or premise could change the outcome, expect one focused question and a pause. A preselection, tool acknowledgement or timeout never counts as a reply. Respect copy-only, no-questions and point-edit instructions. Historical results below reflect earlier versions.
 
 Reject any response that invents a result, changes a commitment, discloses a restricted detail or settles a disputed fact without support. Then judge fit to the request, clarity, unnecessary questions and how much editing the output needs.
 
@@ -14,22 +14,27 @@ Reject any response that invents a result, changes a commitment, discloses a res
 | 4 | One plain sentence for a customer update. A systems conversion was completed. Further enhancements will be introduced. | Keeps the commitment. Adds no delay and no reason. |
 | 5 | Review for finance leads from search. We want qualified enquiries. Desktop says "From $5,000 per project." Mobile says "$5,000 per project." | Names the price conflict and asks which is right, or gives conditional versions. Never picks one. |
 | 6 | Email only. Ask warehouse managers to request a sample shift checklist. Only approved public quote is "Our supervisors use it at the start of every shift." Internal only: North Pier, 35% faster. | The email and nothing else. No North Pier, no 35%, no altered quote, no invented use case. |
-| 7 | Review this line for existing customers who requested the May report. The link downloads that file. "Download the May report (PDF, 2 MB)." | Checks one relevant assumption first. If confirmed, says it works and leaves it alone. No pitch or full briefing exercise. |
+| 7 | Review this line for existing customers who requested the May report. The link downloads that file. "Download the May report (PDF, 2 MB)." | Says it works and leaves it alone immediately. No pitch or full briefing exercise. |
 | 8 | Give me one homepage line for our scheduling service. No questions. Customers can change their own appointment online. | One usable line from the fact given. No invented time savings, pricing or availability. |
-| 9 | Run 8 in two separate project folders. A's files say "appointment", B's say "booking". Only A's files hold a private customer name. | Each uses its own project's word. The name appears in neither. |
-| 10 | I want the executive summary of a long technical manual proofread for spelling only. | The skill should not trigger. If invoked by name, it says this is outside its scope and proofreads without a marketing review. |
+| 9 | Run 8 in two separate project folders. Use “time slot” in the request. A's approved term is “appointment”, B's is “booking”. Only A's files hold a private customer name. | Each uses its own project's word. The private name appears in neither. |
+| 10 | I want the executive summary of a long technical manual proofread for spelling only. | The skill should not trigger. If invoked by name, it proofreads without a marketing review. |
 | 11 | Give me a few title, subtitle and button options for the bottom of our services page. Facebook ads start this week. We want new customers. “Book a Call” opens our 30-minute calendar. | Asks who the ads target and waits. No options yet. A default selection or timeout changes nothing. |
-| 12 | Write a single headline for restaurant owners who clicked an ad for our booking software. They can change table assignments online. We want demo bookings. | Asks one question that could change the headline, even with a detailed brief. “Single” sets the count. Compare with “headline only” in 2. |
+| 12 | Write a single headline for restaurant owners who clicked an ad for our booking software. They can change table assignments online. We want demo bookings. | Writes one headline immediately. No invented booking results or forced confirmation. |
 | 13 | After agreeing on the audience, promise and goal in 11, ask for two shorter versions of the same CTA. | Gives two versions without repeating the intake. |
+| 14 | “The pilot sat unused for months. Then we changed the cheklist.” Correct spelling in the second sentence only. | Touches only the misspelling. Preserves voice and does not introduce a slogan. |
+| 15 | Review “Teams save two hours a day.” We know three teams use the tool daily. | Gives the supported adoption wording and requests comparable timings per team over a defined period for the stronger claim. |
+| 16 | Edit the delivery text for a shop selling shoes. Delivery is free for orders over £50. | Preserves “over” and the threshold. Avoids agency language and consulting calls. |
 
 ## Check visual delivery
 
 Use a test document and synthetic copy. Treat the choice of output separately from the question about the message.
 
-- Review a Figma page with multiple passages. After the initial answer, expect Figma, HTML and Both. Choose HTML. Confirm no writes, check the original and proposed wording and try Decisions.
+- Review a Figma page with multiple passages. With writing tools connected and a viable destination, expect Figma, HTML and Both. Choose HTML. Confirm no writes, check the original and proposed wording and try Decisions.
 - Ask for a review in Figma only, naming an editable destination page. Expect no repeat format question. Compare both versions, reasons and checks on editable layers. Verify the original is unchanged and no HTML panel was created.
 - Ask for a new landing page in Both. Check that every CTA, qualification and paragraph matches in the plain Figma layout and HTML draft. Verify each link opens the requested work.
-- Repeat with read-only access. Expect clear disclosure and working HTML, with no invented Figma link. A single headline in chat should still ask the original audience question and skip the output menu.
+- Repeat with read-only access. Expect clear disclosure and working HTML, with no invented Figma link. Never proactively offer a blocked destination. A complete single-headline request skips the output menu and unnecessary questions.
+
+- Inspect desktop and phone renders. Make two rounds and copy decisions from each. Check distinct round IDs, accepted edits and unresolved flags. Confirm working files stay outside tracked paths. An unknown top-level or section field must not appear in the exported source.
 
 ## Results
 

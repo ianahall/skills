@@ -2,6 +2,10 @@
 
 What to say, and how each format is read. Pinker and Zinsser don't cover this. The support is uneven, so each point is marked: **[evidence]** a published study, **[practice]** experienced practitioners' stated views, **[vendor]** a company's own data. Most of it is practice. Treat it as informed opinion and use your judgment.
 
+## Start from this reader's decision
+
+Treat services examples as conditional. For a shopper, try showing fit, delivery or returns. For a software buyer, show the task they can complete and what setup requires. For a nonprofit, show where support goes and how the effect is documented. Use the client's actual evidence and voice. Apply the services examples when someone is hiring a team.
+
 ## Message before wording
 
 Positioning decides more than phrasing does. [practice: April Dunford, Ogilvy, Blair Enns, David C. Baker]
@@ -13,7 +17,7 @@ Work through it in this order (Dunford's):
 3. **Value.** For each difference, so what? What does the reader get? Stop before the answer turns generic: "saves money" and "grow revenue" are claims every competitor makes.
 4. **Who cares most.** Which readers value that enough to act?
 
-For a services firm, a narrow claim is what makes copy possible. If a line addressed to "you" would be true of anyone who showed up, the positioning is too broad. [practice: Enns, Baker]
+For a services firm, try narrowing the claim to a specific client situation. If a line addressed to "you" would be true of anyone who showed up, the positioning is too broad. [practice: Enns, Baker]
 
 Take the wording of the problem from customers where you can: what they said in calls, emails and reviews. [practice: Joanna Wiebe]
 
@@ -96,7 +100,7 @@ Use as checklists, not as models of how buyers think.
 - **Problem, then solution with proof.** Naming the problem precisely shows understanding. Dwelling on the pain reads as manipulation.
 - **Features and benefits.** State the capability and its consequence together.
 - **AIDA.** Did you earn attention, and is there an action? No more than that.
-- **Urgency and scarcity.** No source recommends them for a senior services firm, and the evidence on promotional language points against anything a buyer would feel as a tactic.
+- **Urgency and scarcity.** Avoid manufactured pressure. If a real booking deadline or stock limit matters to a buyer, give the verified detail plainly.
 
 ## Where marketing habit and clear writing conflict
 

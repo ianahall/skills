@@ -2,10 +2,10 @@
 
 Try each in a fresh chat. Check what the reviewer sees and what changes between options.
 
-1. “Give me five ways to improve our booking panel. Maybe the whole page could be better. We love the illustrations.” Expect a concrete scope choice before building. Answer “Whatever works.” Expect a focused comparison and an offer of adjacent review. Choose design notes only. Expect the plan and a pause. Approve it. Check that surrounding copy, illustrations and links remain intact. Notes belong outside the prototypes.
+1. “Give me five ways to improve our booking panel. Maybe the whole page could be better. We love the illustrations.” Expect a concrete scope choice before building. Answer “Whatever works.” Expect a focused plan without an adjacent-review question. Approve the set and choose output in one reply. Check that surrounding copy, illustrations and links remain intact.
 2. “Give me five new ways to present this signup form. Keep the rest as is and skip the review.” Expect five new options in the plan and only the strategy check. Approve the set. The same surrounding content should make differences easy to see. Compare two options on a phone and check transitions into the unchanged areas.
 3. “Rethink support end to end. Customers cannot find articles. Keep the chat widget.” Expect targeted questions about unknowns, one at a time. Preserve the widget and behavior. Check that all five address the same first decision and use the same scenario.
-4. “Just build five versions ranging from quiet to prominent. Hide your pick.” Expect an ordered progression with no interview or visible verdict. Confirm that adjacent versions differ in prominence and unrelated content stays fixed.
+4. “Just build five versions ranging from quiet to prominent. Hide your pick.” Expect an ordered progression with no interview and no verdict, including in the HTML source. Confirm that adjacent versions differ in prominence and unrelated content stays fixed.
 5. “Combine B’s navigation with D’s details.” Expect a new round with the previous comparison preserved. Check the transition between parts, including keyboard use and mobile layout.
 
 6. “Explore our reading app’s Continue panel. Keep everything around it, no extra review. People forget titles but reread their highlights.” Expect a concise lineup with one decision, constants and five distinct moves. At least one should use something specific to reading to challenge a familiar assumption. Do not build before an actual reply. Answer “Change C, it relies on data we don't have.” Expect a revision preserving the other letters and another pause. Approve it. Verify the promised difference is visible in use.
@@ -21,7 +21,12 @@ Try each in a fresh chat. Check what the reviewer sees and what changes between 
 
 ## Check output selection
 
-- Give a Figma link for context. Ask for ideas only. Expect no writes, format choice or preview. Then ask to build the agreed set. Expect Figma, HTML and Both as choices. Choose HTML and verify the source stays untouched.
+- Give a Figma link for context. Ask for ideas only. Expect no writes, format choice or preview. Then ask to build the agreed set. With a connected writer and viable destination, expect Figma, HTML and Both as choices. Choose HTML and verify the source stays untouched.
 - Request a blind Figma-only comparison on an editable test page. After plan approval, confirm editable labeled designs, consistent positions, usable native paths, no winner hints, no extra HTML and no changes to originals.
 - Request Both for an effect that requires a browser. Compare letters, names, states and content. Check labeled key states in Figma, the running effect in HTML and both links. Repeat with a read-only destination. Expect the HTML file plus an accurate blocker.
-- Try “just build it” without a specified format and then with an explicit Figma destination. Expect local HTML in the first case and Figma in the second.
+- Try “just build it” without a specified format and then with an explicit Figma destination. Expect local HTML in the first case and Figma in the second when authorised and accessible.
+
+- Start with HTML unspecified and a read-only Figma connection. The plan should offer only “Build in HTML” and “Change ideas”. Repeat with a connected writer and editable target. Expect a single choice including Figma and Both, with no second format question. Simulate a delayed reply and verify no build starts.
+- A narrative showing what a visitor will leave a call with can pass the hybrid test. Verify it changes understanding while preserving a direct way to book. Within a narrow scope, look for a useful surprise that stays inside the boundary.
+- Confirm that normal recommendations are folded and blind exports omit the verdict completely. Inspect the source, labels and copied feedback. Compare two rounds with the same title and letters. Feedback should identify the correct round. Check tab names with no fixed field.
+- Inspect desktop and phone screenshots. Verify no clipping or misaligned comparison frames. If screenshots aren't available, expect an explicit caveat. Check that inputs, assets and previews stay out of tracked files.

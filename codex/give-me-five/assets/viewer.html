@@ -10,7 +10,7 @@ p{margin:4px 0;color:#c0cecc}nav{margin:22px 0 14px}.row{justify-content:start;g
 button,select,textarea{color:inherit;background:#223032;border:1px solid var(--line);border-radius:8px;font:500 14px system-ui;padding:9px 13px;cursor:pointer;min-height:39px}
 button:hover,select:hover{border-color:var(--mint)}:focus-visible{outline:3px solid #ffcb87;outline-offset:2px}
 button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#10251d}
-#tabs button{min-width:42px}#tabs span{margin-left:.45em;font-weight:400}#fixed{font-size:14px}#fixed strong{color:var(--mint)}#stage{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+#tabs{min-width:0;max-width:100%}#tabs button{min-width:42px;max-width:100%;overflow-wrap:anywhere}select{max-width:100%}.row{min-width:0;max-width:100%}body{overflow-wrap:anywhere}#tabs span{margin-left:.45em;font-weight:400}#fixed{font-size:14px}#fixed strong{color:var(--mint)}#stage{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
 #stage.dual{grid-template-columns:repeat(2,minmax(0,1fr))}article{grid-row:1;min-width:0;border-radius:14px;border:1px solid var(--line);overflow:hidden;background:#202e30;display:flex;flex-direction:column}
 [hidden]{display:none!important}.bar{padding:12px 16px}.bar strong{color:var(--mint)}.bar p{font-size:13px;margin-bottom:0}.bar div{flex:1;min-width:160px}
 .well{background:#101819;overflow:auto;margin-top:auto}iframe{border:0;background:white;display:block;width:100%;height:clamp(340px,var(--fit,calc(100dvh - 340px)),1100px);margin:auto}
@@ -21,7 +21,7 @@ textarea{width:100%;cursor:text;margin:12px 0 4px;font-weight:400}small{color:#a
 .expanded main{padding:6px}.expanded nav{margin:0 0 6px}.expanded iframe{height:max(380px,calc(100dvh - 126px))}.expanded .phone iframe{height:844px}
 </style>
 <main>
-<header><div class="brand"><i></i>GIVE ME FIVE</div><small id="hint">1–5 to switch when focus is outside the prototype</small></header>
+<header><div class="brand"><i></i>GIVE ME FIVE <span id="round"></span></div><small id="hint">1–5 to switch when focus is outside the prototype</small></header>
 <h1></h1><p id="task"></p>
 <p id="fixed" hidden><strong>Held constant</strong> · <span></span></p>
 <details id="brief" hidden><summary>Test brief</summary></details>
@@ -29,7 +29,7 @@ textarea{width:100%;cursor:text;margin:12px 0 4px;font-weight:400}small{color:#a
 <button id="compare" aria-pressed="false">Compare</button><select id="other" aria-label="Second design" hidden></select>
 <button id="phone" aria-pressed="false">Phone</button><button id="expand" aria-pressed="false">Expand</button><button id="reset">Reset visible</button></div></nav>
 <div id="stage"></div>
-<details id="verdict"><summary>Reveal recommendation</summary></details>
+<!--VERDICT-->
 <details id="choice"><summary>Your choice &amp; notes</summary><textarea rows="3" aria-label="Feedback" placeholder="What should stay? What would you borrow from another direction?"></textarea>
 <div class="row"><button id="copy">Copy feedback</button><small role="status">Copy your choice back to chat before closing.</small></div></details>
 </main>
@@ -39,6 +39,7 @@ const $=s=>document.querySelector(s), label=i=>String.fromCharCode(65+i);
 let current=0,second=1,dual=false,pick=-1;
 document.title=$('h1').textContent=data.title;
 $('#task').textContent=data.task;
+$('#round').textContent=' / '+data.roundId;
 if(data.fixed){$('#fixed span').textContent=data.fixed;$('#fixed').hidden=false}
 $('#hint').textContent='1–'+Math.min(9,data.options.length)+' to switch when focus is outside the prototype';
 for(const [key,title] of [['assumptions','Assumptions'],['difficultCase','Difficult case'],['constraints','Requirements'],['criteria','Criteria in order']]){
@@ -54,7 +55,7 @@ $('#expand').onclick=e=>{const on=document.body.classList.toggle('expanded');e.c
 const views=data.options.map((o,i)=>{
  const tab=document.createElement('button'),card=document.createElement('article');
  tab.textContent=label(i);tab.title=o.name;tab.setAttribute('aria-label',label(i)+' · '+o.name);
- if(data.fixed && data.options.length<=6){
+ if(data.options.length<=6){
   const name=document.createElement('span');name.textContent=o.name;tab.append(name);
  }
  tab.onclick=()=>select(i);$('#tabs').append(tab);
@@ -78,6 +79,7 @@ function render(){
  if(!card.hidden&&!frame.hasAttribute('srcdoc'))frame.srcdoc=data.options[i].html;
  button.textContent=(pick===i?'Selected ':'Choose ')+label(i);button.setAttribute('aria-pressed',i===pick);
  });
+ fit();
 }
 $('#compare').onclick=()=>{dual=!dual;render()};
 $('#other').onchange=e=>{second=Number(e.target.value);render()};
@@ -86,23 +88,22 @@ $('#reset').onclick=()=>views.forEach(({card,frame},i)=>{if(!card.hidden)frame.s
 document.addEventListener('keydown',e=>{
  if(!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.target.matches('textarea,select,input')&&/^[1-9]$/.test(e.key)&&+e.key<=views.length)select(+e.key-1);
 });
-for(const line of ['Pick '+data.winner+' · Runner-up '+data.rival,data.reason,'Tradeoff — '+data.cost,'When to switch — '+data.reversal]){
- const p=document.createElement('p');p.textContent=line;$('#verdict').append(p);
-}
 const statusText=()=> $('[role=status]').textContent=pick<0?'No selection yet.':'Selected '+label(pick)+'. Copy your feedback back to chat.';
 $('#copy').onclick=async()=>{
- const t=$('textarea'),msg=data.title+' — '+(pick<0?'Feedback':'Choose '+label(pick)+' ('+data.options[pick].name+')')+'\n'+t.value;
+ const t=$('textarea'),msg='['+data.roundId+'] '+data.title+' — '+(pick<0?'Feedback':'Choose '+label(pick)+' ('+data.options[pick].name+')')+'\n'+t.value;
  try{await navigator.clipboard.writeText(msg);$('[role=status]').textContent='Copied. Paste into chat.'}
  catch{const box=document.createElement('textarea');box.value=msg;box.readOnly=true;$('#choice').append(box);box.select();box.onblur=()=>box.remove();$('[role=status]').textContent='Copy the selected text manually.'}
 };
 function fit(){
- for(const {frame,card} of views){
-  if(!card.hidden)frame.style.setProperty('--fit',(window.innerHeight-frame.getBoundingClientRect().top-window.scrollY-22)+'px')
- }
+ const cards=views.filter(v=>!v.card.hidden).map(v=>v.card);
+ const tallest=Math.max(...cards.map(c=>c.querySelector('.bar').getBoundingClientRect().height));
+ const top=$('#stage').getBoundingClientRect().top+window.scrollY;
+ const padding=$('#stage').classList.contains('phone') ? 28 : 0;
+ $('#stage').style.setProperty('--fit',(window.innerHeight-top-tallest-padding-22)+'px');
 }
 const observer=new ResizeObserver(fit);
 for(const el of document.querySelectorAll('header,h1,#task,#fixed,#brief,nav,.bar'))observer.observe(el);
 window.addEventListener('resize',fit);
 new MutationObserver(fit).observe($('#stage'),{attributes:true,attributeFilter:['class']});
-render();fit();
+render();
 </script></html>

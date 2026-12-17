@@ -102,3 +102,9 @@ Pinker's account: LLM prose is clear, orderly and free of jargon, and generic, b
 ## Where both run out
 
 Neither wrote about subject lines, calls to action, proof or readers who didn't choose to read. Their reader picked up the book. For those, see `messaging.md`.
+
+## A final voice check
+
+Read the draft aloud. Watch for repeated contrast reveals, stacks of three negatives, questions answered immediately for drama, dangling explanations and a string of em-dash punchlines. When every line sounds like a tagline, let ordinary sentences carry the information and save emphasis for the thought that earns it.
+
+These are clues, not forbidden constructions. Keep a turn of phrase when it belongs to the writer and improves the piece. If replacing it could make the same copy fit ten unrelated brands, restore it. On a point edit, leave the rest alone.

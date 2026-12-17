@@ -1,27 +1,29 @@
 # Clear Copy and Give Me Five
 
-Two skills for Claude Code and Codex. I made them for the moments when it’s easy to start polishing too soon.
+Two skills for Claude and Codex. I made them for the moments when it’s easy to start polishing too soon.
 
-- **[Clear Copy](#clear-copy)** helps you decide what to say to prospective customers and how to say it.
+- **[Clear Copy](#clear-copy)** checks the promise, the proof and what you ask the reader to do next.
 - **[Give Me Five](#give-me-five)** lets you try five ways to solve the same design problem before you commit to one.
 
 [Install the skills](#install) · [Choose Figma, HTML or both](#choose-your-output) · [How I built them](#how-i-built-them)
 
 ## Clear Copy
 
-You want someone to reply and ask for a sample report. You ask AI for a punchier subject line. But the email ends with “Book a call.”
+You want someone to reply and ask for a sample checklist. You ask AI for a punchier subject line. But the email ends with “Book a call.”
 
 Clear Copy looks for that kind of mismatch. It might suggest changing the last line first.
 
-> Want to see a sample report? I can send one over.
+> Want to see a sample checklist? I can send one over.
 
-Use it to plan, draft or review a landing page, sales email, proposal or case study. It asks about the reader and the goal, checks which claims you can support and suggests what to change or keep.
+Use it to plan, draft or review a landing page, sales email, proposal or case study. It asks a question only when the answer could change the work. If a claim is too strong, it suggests wording you can support and tells you what evidence would justify saying more.
+
+![Clear Copy shows the original meeting request alongside a suggested invitation to reply for a sample.](docs/images/clear-copy.png)
 
 **Try it** with a draft, URL or Figma frame.
 
-> Review this page for someone who clicked our ad. We want them to book a call. Can they tell what they’ll get out of those 30 minutes?
+> `/ian:clear-copy` Review this page for someone who clicked our ad. We want them to book a call. Can they tell what they’ll get out of those 30 minutes?
 
-> Review this case study frame in Figma. We want a small-business owner to picture what they could build. Does the page show that, or mostly how we work?
+> `/ian:clear-copy` Review this case study frame in Figma. We want a small-business owner to picture what they could build. Does the page show that, or mostly how we work?
 
 ## Give Me Five
 
@@ -29,21 +31,23 @@ I asked for five ideas for our services page. So much changed between versions t
 
 Now each round focuses on one decision. You agree on what can change. Give Me Five can use your design system and code to keep everything else consistent.
 
-**You see the five ideas before it builds anything.** You can swap an idea or change the whole approach. At least one idea should challenge an assumption. If you’re designing a daily reminder, the assumption might be that someone has to set it. Could finishing today’s task set up tomorrow’s automatically?
+**By default, you see the five ideas before anything gets built.** You can swap an idea or change the whole approach. At least one idea must challenge an assumption. If you’re designing a daily reminder, the assumption might be that someone has to set it. Could finishing today’s task set up tomorrow’s automatically?
 
-For tasks like booking a call, it checks what makes each idea useful. Take away the animation and the artwork. Can you still tell how each option helps someone decide or act?
+For tasks like booking a call, it checks what makes each idea useful. Take away the animation and the artwork. Can you still tell how each option helps someone understand, decide or act?
 
-Once you approve the set, try the prototypes side by side. Ask the AI to hide its recommendation until you’ve made your own pick. Then compare the trade-offs, borrow an idea from another option or refine the one you like.
+Once you approve the set, try the prototypes side by side. Open the folded recommendation when you’re ready, or ask for a blind review to leave the answer out of the file entirely. Then compare the trade-offs, borrow an idea from another option or refine the one you like.
+
+![Give Me Five compares two ways to recognise a book, by its cover or the last passage you read.](docs/images/give-me-five.png)
 
 **Try it** on a single interaction or a whole experience.
 
-> Show me five ways to help someone fix a mistyped postcode at checkout. Keep the rest of the form as it is.
+> `/ian:give-me-five` Show me five ways to help someone fix a mistyped postcode at checkout. Keep the rest of the form as it is.
 
-> We make variable fonts. How could visitors discover what our typeface can do by playing with the homepage? Keep the download button easy to find.
+> `/ian:give-me-five` We make variable fonts. How could visitors discover what our typeface can do by playing with the homepage? Keep the download button easy to find.
 
 ## Choose your output
 
-For visual work, both skills ask where you want to review it. You can also say up front.
+Say where you want to review the work, or choose from the available formats. Give Me Five combines that choice with approving the ideas.
 
 | | Clear Copy | Give Me Five |
 |---|---|---|
@@ -51,7 +55,9 @@ For visual work, both skills ask where you want to review it. You can also say u
 | **HTML** | A responsive draft or a review panel where you can accept, edit or flag suggestions | A browser preview to try the interactions and compare two favourites |
 | **Both** | The same copy in each, with the same questions still to answer | Matching design options, including key frames for browser-only effects |
 
-To create frames, connect Figma with write access. Pick a file and page or request a new draft. New frames go in a separate section. HTML previews run locally. Edits don’t sync between formats.
+Creating editable frames requires a connected Figma tool that can write native layers and edit access to the destination. A link or read-only connection lets you supply context. Pick a file and page or request a new draft. New frames go in a separate section. Edits don’t sync between formats.
+
+**Working with client material?** The skills keep drafts in private folders outside source control by default. The HTML builders run locally. Each file contains the supplied review text or full prototype code and embedded assets. Check what’s inside before forwarding it. Use Copy decisions or Copy feedback before reloading to bring your choices back to chat.
 
 Ask for “copy only” or “ideas only” to stay in chat. Say “no questions” to skip the interview.
 
@@ -65,12 +71,20 @@ Each skill is a set of instructions for the AI, with examples, test prompts and 
 
 ## Install
 
-| Skill | Claude Code | Codex |
+| Skill | Claude plugin | Codex |
 |---|---|---|
 | Clear Copy | `/ian:clear-copy` | `$clear-copy` |
 | Give Me Five | `/ian:give-me-five` | `$give-me-five` |
 
-Once installed, type the command followed by your request. The HTML review and comparison tools use Python 3.
+Once installed, type the command followed by your request. The HTML review and comparison tools use Python 3. The screenshots above use fictional examples.
+
+### Claude Cowork
+
+1. If you see separate Chat and Cowork tabs, select Cowork first. Open **Customize → Plugins**.
+2. Choose **Add → Add marketplace → Add from a repository** and enter `ianahall/skills`.
+3. In **Discover**, select **ian** and click **Add**. This installs both skills.
+
+These steps follow [Anthropic’s plugin guide](https://support.claude.com/en/articles/13837440-use-plugins-in-claude). Your organisation may restrict marketplaces. I haven’t verified a fresh install in Cowork or on a second machine.
 
 ### Claude Code
 
@@ -99,8 +113,6 @@ Restart Codex if the skills don’t appear.
 
 For a manual Claude Code install, copy [skills/clear-copy](skills/clear-copy) or [skills/give-me-five](skills/give-me-five) into `~/.claude/skills/`. Use `/clear-copy` or `/give-me-five` for these standalone copies.
 
-I haven’t tested Cowork or installation on a second machine.
-
 </details>
 
 ## Updates
@@ -111,6 +123,10 @@ For Codex, replace the installed folders with the latest copies. For Claude Code
 claude plugin marketplace update ianahall-skills
 claude plugin update ian@ianahall-skills
 ```
+
+### Maintaining the two versions
+
+Edit `skills/give-me-five` first. Clear Copy uses one folder for both hosts. Its `scripts/_preview.py` is the source for the shared export helper. From the repository root run `python3 scripts/sync_skills.py --write` to regenerate copies, then `python3 scripts/sync_skills.py` to check parity. Codex keeps its own invocation metadata. Run `python3 -m unittest discover -s tests` for automated checks. The Markdown walkthroughs are manual tests.
 
 Shared as is. Open an issue for bugs or ideas. I don’t take sales or partnership enquiries about these.
 

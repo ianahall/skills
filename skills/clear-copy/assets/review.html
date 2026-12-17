@@ -1,4 +1,4 @@
-<!doctype html>
+<!doctype html><!-- clear-copy review -->
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -81,7 +81,7 @@ function metadata(j){
 }
 function renderHeader(){
  const left=state.filter(s=>s.status==='Open').length
- head.innerHTML='<div class="bar"><div>'+micro('Clear Copy')+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','↶ Undo'):'')+'<span class="muted" role="status">'+left+' open</span></div></div>'+
+ head.innerHTML='<div class="bar"><div>'+micro('Clear Copy · '+data.roundId)+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','↶ Undo'):'')+'<span class="muted" role="status">'+left+' open</span></div></div>'+
  '<nav aria-label="Review views">'+['Strategy','Review','Preview','Decisions'].map(t=>button(t,t,'',tab===t)).join('')+'</nav>'
 }
 function strategy(){
@@ -111,7 +111,7 @@ function preview(){
  '<div class="preview '+(phone?'phone':'')+'">'+items.map((x,j)=>button('go'+j,source==='Original'?x.original:state[j].value,x.kind||'body')).join('')+'</div>'
 }
 function report(){
- return [data.title,data.scope||'',data.outcome,...items.map((x,j)=>{
+ return ['['+data.roundId+'] '+data.title,data.scope||'',data.outcome,...items.map((x,j)=>{
  const s=state[j]
  return [(j+1)+'. '+x.name+' — '+s.status,s.value,x.verify?'Verify: '+x.verify:'',s.comment?'Note: '+s.comment:''].filter(Boolean).join('\n')
  })].filter(Boolean).join('\n\n')

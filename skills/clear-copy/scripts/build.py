@@ -4,54 +4,46 @@ import json
 import re
 from pathlib import Path
 
+from _preview import fields, payload, write_page
 
-def require_text(obj, keys):
-    if not isinstance(obj, dict):
-        raise ValueError("Expected an object")
-    for key in keys:
-        if not isinstance(obj.get(key), str) or not obj[key].strip():
-            raise ValueError("Missing text for " + key)
+MARKER = "<!doctype html><!-- clear-copy review -->"
 
 
 def build(data):
-    require_text(data, ["title", "reader", "outcome", "takeaway"])
+    public = fields(data, "title reader outcome takeaway", "scope roundId")
     sections = data.get("sections")
     if not isinstance(sections, list) or not sections:
         raise ValueError("Expected at least one section")
-    for n, s in enumerate(sections, 1):
+    public["sections"] = []
+    for n, section in enumerate(sections, 1):
         try:
-            require_text(s, ["name", "question", "original", "reason"])
-            if "proposal" in s:
-                require_text(s, ["proposal"])
-            if "verify" in s:
-                require_text(s, ["verify"])
-            if s.get("kind", "body") not in ("hero", "heading", "body", "cta", "quote"):
+            item = fields(section, "name question original reason", "proposal verify kind")
+            if item.get("kind", "body") not in ("hero", "heading", "body", "quote", "cta"):
                 raise ValueError("Unknown kind")
-        except ValueError as exc:
-            raise ValueError(f"Section {n}: {exc}") from exc
-    theme = data.get("theme", {})
-    if not isinstance(theme, dict):
-        raise ValueError("Expected theme object")
-    for k in ("ink", "paper", "accent"):
-        if k in theme and not re.fullmatch(r"#[0-9a-fA-F]{6}", str(theme[k])):
-            raise ValueError("Use six-digit hex colours")
+            public["sections"].append(item)
+        except ValueError as error:
+            raise ValueError(f"Section {n}: {error}") from error
+    if "theme" in data:
+        theme = fields(data["theme"], "", "ink paper accent type")
+        for key in ("ink", "paper", "accent"):
+            if key in theme and not re.fullmatch(r"#[0-9a-fA-F]{6}", theme[key]):
+                raise ValueError("Use six-digit hex colours")
+        if theme.get("type", "serif") not in ("serif", "sans"):
+            raise ValueError("Use serif or sans for theme.type")
+        public["theme"] = theme
     template = Path(__file__).resolve().parents[1] / "assets" / "review.html"
-    payload = json.dumps(data, ensure_ascii=True, allow_nan=False).replace("<", r"\u003c")
-    return template.read_text(encoding="utf-8").replace("/*REVIEW_DATA*/", payload, 1)
+    return template.read_text(encoding="utf-8").replace("/*REVIEW_DATA*/", payload(public), 1)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--replace", action="store_true", help="Rebuild a generated working review")
     args = parser.parse_args()
     try:
         page = build(json.loads(args.source.read_text(encoding="utf-8")))
-        if args.output.suffix.lower() != ".html":
-            raise ValueError("Choose an .html output")
-        args.output.parent.mkdir(parents=True, exist_ok=True)
-        with args.output.open("x", encoding="utf-8") as out:
-            out.write(page)
+        write_page(args.output, page, MARKER, args.replace)
         print(args.output.resolve())
     except (ValueError, OSError) as error:
         parser.error(str(error))
