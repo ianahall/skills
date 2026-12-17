@@ -31,6 +31,8 @@ Now each round focuses on one decision. You agree on what can change. Give Me Fi
 
 **You see the five ideas before it builds anything.** You can swap an idea or change the whole approach. At least one idea should challenge an assumption. If you’re designing a daily reminder, the assumption might be that someone has to set it. Could finishing today’s task set up tomorrow’s automatically?
 
+For tasks like booking a call, it checks what makes each idea useful. Take away the animation and the artwork. Can you still tell how each option helps someone decide or act?
+
 Once you approve the set, try the prototypes side by side. Ask the AI to hide its recommendation until you’ve made your own pick. Then compare the trade-offs, borrow an idea from another option or refine the one you like.
 
 **Try it** on a single interaction or a whole experience.

@@ -36,6 +36,16 @@ Start with what a person should understand, feel or accomplish. Pick a shared sc
 - **Generate more ideas than you show.** Start from a real product detail, user habit, asset or constraint. Question what people have to do, what they have to remember or when help arrives. Could the product do part of the work, remove a step or let someone try the benefit first? Check each idea and replacement against the available data, assets and capabilities. Flag any new dependency and how you would test it. Never assume it exists. Keep the strongest distinct answers. Give each a plausible advantage and a tradeoff against the same goal.
 - **Require useful surprise.** At least one idea must challenge a familiar assumption within scope and give this particular audience a credible benefit. It can appear anywhere in the set. For example, in a reading app, someone who forgot a book's title might recognize the last passage they highlighted. Let them resume from that passage. In a narrow visual brief, find the unexpected move within the permitted dimension. Reject cosmetic filler, unsupported promises and novelty that makes the task harder. If the constraints rule out a credible set, explain the limit and show what works.
 
+### Check what each option does
+
+For functional work and hybrid briefs where someone needs to decide or act, run this test **before pitching** and on every replacement. If approval is waived, run it before building. A motion reference can set the standard for craft while booking, checkout or signup remains the goal.
+
+**If you took away the styling, illustration and animation, would people still have distinct ways to solve the same problem?** Describe each option in plain words without naming the visual device. What obstacle does it address? What can someone now understand, decide or do that helps them reach the goal? Compare the answers in pairs. If two collapse to the same answer, keep the stronger one and replace the other before showing the set. Changing what someone plays with counts only if the result helps with their actual task.
+
+For example, moving a fictional appointment teaches a visitor little about booking their own call. Picking an available time that carries into booking saves a step. Motion can make that handoff clear. In the pitch, lead with the visitor benefit and show how the interaction delivers it.
+
+When the requested decision itself is visual, expressive or about motion, judge the perceptual differences within that brief. Keep the task fixed and avoid inventing features to pass this test.
+
 ## Check the plan before designing
 
 For a new set, show a short plan in chat **before sketches, code, assets or prototypes**. Give the decision question, why this comparison helps, and what stays fixed. Then one line per option with a stable letter, neutral name, concrete move and intended benefit. For expressive and hybrid ideas, describe the moment the audience experiences and what it reveals. Check every line against the same scenario and fixed elements. Drop ideas that depend on changing protected fields or copy. Mention dependencies where they matter (for example, address lookup needs a data source). Keep it readable in one glance. Let the idea itself show what is unexpected. Avoid rankings and spoilers.
@@ -66,7 +76,7 @@ Use isolated output, consistent review controls and enough real surrounding cont
 Test the shared scenario and difficult case in every option. Check keyboard use, narrow and wide layouts, actual fonts and images. Try interruption and recovery where relevant. **Check the rendered set twice.**
 
 - **Fit.** Inspect each change beside the unchanged content and through the transition to the next state. Check type, spacing, voice, motion and controls. This fit check is always part of the proposed design, even if the user declines a separate review elsewhere. Fix seams inside the proposed area. If a good result depends on changing something protected, keep it intact and ask before widening scope.
-- **Comparison.** Switch between each pair at the same point. Can someone see the intended difference, explain it in one sentence and judge it by the same criteria? Remove incidental changes and retest. For duplicate ideas, follow the replacement rule above. Verify the unexpected idea works without explanatory notes. Keep letters and names aligned with the agreed plan. Report anything unverified.
+- **Comparison.** Switch between each pair at the same point. Can someone see the intended difference, explain it in one sentence and judge it by the same criteria? For functional and hybrid work, repeat the purpose check on the working designs. Verify the promised benefit still holds at the next step and with reduced motion. Remove incidental changes and retest. For duplicate ideas, follow the replacement rule above. Verify the unexpected idea works without explanatory notes. Keep letters and names aligned with the agreed plan. Report anything unverified.
 
 ## Decide and hand off
 

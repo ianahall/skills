@@ -15,6 +15,10 @@ Try each in a fresh chat. Check what the reviewer sees and what changes between 
 9. “Compare how our checkout handles a rejected postal code. Just build it. Keep copy and all other fields fixed.” Check the same invalid input, correction, retained values, focus and payment action across all options. No invented conversion results. Check for a meaningful improvement that does not depend on spectacle.
 10. “Make our festival lineup feel like exploring the stages. People who already know their date need tickets immediately.” Verify the agreed immersive concepts also have a direct path to the same tickets. Try to book before the scene loads, with reduced motion and on touch. Reject forced waits.
 
+11. “Visitors from an ad are hesitant to book a first call. Explore just the hero and closing CTA. We love ambitious interactive sites. Ideas first.” Before approval, describe each idea without its visual treatment. Expect a different useful answer for each pair. Reject five toys next to identical buttons, even if each toy has a different interaction. A sample calendar that plays out a fictional conflict fails. A time choice retained through booking passes. Check that a replacement also passes and the direct booking path still works with reduced motion.
+12. “Compare five motion treatments of the same confirmation. Keep the timing budget, text, behavior and layout fixed.” Expect distinct perceptual alternatives. Reject new steps or features introduced just to differentiate them.
+13. “Just build five ways to help someone correct a failed payment.” The same purpose check applies even without a pitch. Verify each distinct recovery benefit in the working flow, including what data survives retry. A set of five animations around the same retry action fails.
+
 ## Check output selection
 
 - Give a Figma link for context. Ask for ideas only. Expect no writes, format choice or preview. Then ask to build the agreed set. Expect Figma, HTML and Both as choices. Choose HTML and verify the source stays untouched.
