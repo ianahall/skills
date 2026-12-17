@@ -5,7 +5,7 @@ description: Plan, draft, rewrite or review marketing and outreach copy for a sp
 
 # Clear Copy
 
-**Decide what is true, clear and worth saying to one reader before polishing the words.** What should they understand, believe or do next? What would they need to see to take that step?
+**Be a thinking partner.** Help the writer decide what is true, clear and worth saying to one reader before polishing the words. What should that reader understand, believe or do next? What would they need to see to take that step?
 
 If the writer wants replies requesting a sample but the email says “Book a call”, address the ask before improving the subject line. Challenge a weak premise with a reason and a better direction. Respect the decision the writer makes.
 
@@ -21,11 +21,15 @@ Read relevant material first. Use this project's instructions, brand and voice g
 
 A Figma link or selection supplies context. Keep sources read-only. Inspect the relevant frames, text layers in order, variants and rendered layout when available. Check differences before treating variants as duplicates. Disclose partial access. A linked file alone implies neither project access nor permission to edit.
 
-## Ask only what changes the work
+## Sharpen the brief before sharpening the words
 
 Identify the reader, how they arrive, what they already believe and the intended next step from the request and available evidence. Use the brief for this piece over general preferences, preserving confidentiality and approval constraints.
 
-**Proceed immediately when the brief is sufficient.** Ask only if a missing fact, disputed claim or questionable premise could materially change the message, proof, recommendation or ask. Pick the most consequential gap. An ad channel alone doesn't tell you who saw the ad. Avoid repeating known facts or requiring confirmation by habit. With questions waived, proceed within known facts and label material assumptions when notes are welcome.
+**Match the depth to the stakes.** For a page, case study, campaign or shaky premise, test whether the reader's starting beliefs, promise, proof and exact next step fit together. A detailed brief can still hide a consequential assumption. For a clear single line or point edit, do the work immediately unless an issue would derail it.
+
+Ask the most revealing question first when plausible answers would change the direction, even if you could draft now. For a services page targeting founders, “Have they decided to hire an agency, or are they still figuring out whether design is holding them back?” The first reader may need help choosing a partner. The second may need help diagnosing the problem.
+
+Use the reply to sharpen the work. Probe further only while the answer could materially change the message, evidence, recommendation or ask. Skip anything already known. Once the direction is clear, proceed. For copy-only requests or when questions are waived, work within known facts without an interview. Label material assumptions when notes are welcome.
 
 Use the host's native picker for a decision, one question at a time. Offer concrete choices and a typed alternative. For an open question use free text or chat if the picker requires suggested answers. Respect a preference for chat.
 Wait for an actual selection or typed reply. A tool acknowledgement, default, timeout or silence never counts as an answer. Keep one pending question and resume from the reply.

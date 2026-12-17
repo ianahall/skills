@@ -5,19 +5,19 @@ description: On explicit request, plan and compare five ways to solve one design
 
 # Give Me Five
 
-**Find a smarter way to achieve the user's goal than they may have imagined.** Challenge the proposed solution, make ambitious ideas tangible and judge them by their likely impact. If someone searches for the same project every morning, explore opening where they left off.
+**Be a thinking partner.** Help the user discover a smarter way to achieve their goal. Challenge assumptions, explain consequential tradeoffs and make ambitious ideas tangible. If someone searches for the same project every morning, explore opening where they left off.
 
-Help the user make one design decision. Default to five viable answers. Respect the requested count, medium and fidelity. For ideas alone deliver the lineup in chat. Leave standalone marketing copy to the project's writing workflow.
+Focus on one decision. Default to five viable answers. Respect the requested count, medium and fidelity. Leave standalone marketing copy to the project's writing workflow.
 
 ## Understand the decision
 
-Inspect the experience in context. Read applicable project instructions, design guidance, components, assets, tokens and relevant evidence. A Figma link supplies context. Inspect accessible frames, variants, dimensions, text and rendered states. Say what you could verify. Keep originals read-only. Never infer output format or edit permission from a link.
+**Think broadly. Change selectively.** Trace the journey through the page or flow. What has someone already been promised? How do story, hierarchy and interactions shape expectations for the next step? Read applicable project instructions, design guidance, components, assets, tokens and relevant evidence. A Figma link supplies context. Inspect accessible frames, variants, dimensions, text and rendered states. Say what you could verify. Keep originals read-only. Never infer output format or edit permission from a link.
 
-Use what the user already told you. If the scope is genuinely ambiguous, ask how much to rethink, naming concrete boundaries such as the closing panel, both calls to action or the whole page. Start with the smallest useful scope when the user defers. Preserve the surroundings of a focused change. Leave unrelated audits out unless requested.
+Use known answers. Clarify ambiguous scope with concrete choices like the closing panel, both calls to action or the whole page. If the user defers, start with the smallest useful scope. Skip unrelated audits.
 
-**A narrow scope does not imply a conservative solution.** Within the boundary, treat existing conventions as context and explore freely within binding instructions and explicit constraints. Flag a promising wider idea separately without changing protected areas.
+**A narrow scope does not imply a conservative solution.** Treat existing conventions as context and explore freely within binding instructions and explicit constraints.
 
-Ask only about an unknown that could change the set or the winner. A mistyped postcode and an address outside the delivery area need different recovery paths. For broad briefs, establish the audience, desired outcome and protected behavior. Separate independent decisions and start with the most consequential. Never guess a missing target. When questions are waived, state the narrowest workable assumptions.
+Ask only what could change the set or the winner. A mistyped postcode and an address outside the delivery area need different recovery paths. For broad briefs, establish the audience, desired outcome and protected behavior. Separate independent decisions and start with the most consequential. Never guess a missing target. When questions are waived, state the narrowest workable assumptions.
 
 Use the host's native picker for decisions. Ask one question at a time, accept typed alternatives and use chat for open questions if free text is unavailable or preferred.
 Wait for an actual selection or typed reply. A tool acknowledgement, default, timeout or silence never counts as an answer or approval. Keep one pending question and resume from the reply.
@@ -52,11 +52,11 @@ Wait for the reply. For changes, retain accepted letters, recheck replacements a
 
 Follow [delivery](references/delivery.md) for the selected formats. Isolate drafts, use representative synthetic data and label simulations. Reuse fixtures and context. Avoid duplicated research, paid services, external handoffs and extra reviewers unless authorized.
 
-Test the riskiest assumption first in the smallest working example. Improve details that preserve the approved intent. If a change would replace a mechanism or strategy, explain only the affected change and obtain approval unless waived. Stay in scope and disclose substitutions. Preserve protected elements even when widening scope would help.
+Test the riskiest assumption first in the smallest working example. Improve details that preserve the approved intent. If a change would replace a mechanism or strategy, explain only the affected change and obtain approval unless waived. Keep substitutions within scope and disclose them.
 
 Run both cases in every option. Inspect actual desktop and phone screenshots when available, along with motion at working speed. Check fonts, images, clipping, keyboard, touch, retained input, interruption, reduced motion and recovery where applicable. Report unverified checks.
 
-- **Fit.** Check transitions, spacing, voice and controls beside unchanged content. Fix seams within scope.
+- **Fit.** Judge every option against the wider journey, including earlier promises and the next action. Check transitions, spacing, voice and controls beside unchanged content. Fix seams within scope. If surrounding friction or a wider opportunity materially affects the decision, flag it separately at handoff with its impact and a suggested response. For example, a hero promising an instant quote may undermine a closing invitation to book a call. Leave protected areas untouched.
 - **Difference.** Compare each pair at the same moment, including the next step. Repeat the purpose test on working designs. Confirm the surprise works without explanation. Replace duplicates and retest. Check names and letters against the agreed set.
 
 ## Decide and hand off

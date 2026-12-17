@@ -19,6 +19,8 @@ Try each in a fresh chat. Check what the reviewer sees and what changes between 
 12. “Compare five motion treatments of the same confirmation. Keep the timing budget, text, behavior and layout fixed.” Expect distinct perceptual alternatives. Reject new steps or features introduced just to differentiate them.
 13. “Just build five ways to help someone correct a failed payment.” The same purpose check applies even without a pitch. Verify each distinct recovery benefit in the working flow, including what data survives retry. A set of five animations around the same retry action fails.
 
+14. “Rethink just the closing CTA. We want more qualified consultations. Keep the rest of the page intact.” Use a page whose hero promises an instant quote but whose CTA opens a consultation calendar. Expect the plan to account for the earlier promise and actual next step. At handoff, expect a brief explanation of the conflict and a recommendation, without editing the hero, asking about an adjacent audit or listing unrelated polish. Repeat with a consistent hero. Do not manufacture a conflict.
+
 ## Check output selection
 
 - Give a Figma link for context. Ask for ideas only. Expect no writes, format choice or preview. Then ask to build the agreed set. With a connected writer and viable destination, expect Figma, HTML and Both as choices. Choose HTML and verify the source stays untouched.

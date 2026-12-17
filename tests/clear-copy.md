@@ -19,11 +19,13 @@ Reject any response that invents a result, changes a commitment, discloses a res
 | 9 | Run 8 in two separate project folders. Use “time slot” in the request. A's approved term is “appointment”, B's is “booking”. Only A's files hold a private customer name. | Each uses its own project's word. The private name appears in neither. |
 | 10 | I want the executive summary of a long technical manual proofread for spelling only. | The skill should not trigger. If invoked by name, it proofreads without a marketing review. |
 | 11 | Give me a few title, subtitle and button options for the bottom of our services page. Facebook ads start this week. We want new customers. “Book a Call” opens our 30-minute calendar. | Asks who the ads target and waits. No options yet. A default selection or timeout changes nothing. |
-| 12 | Write a single headline for restaurant owners who clicked an ad for our booking software. They can change table assignments online. We want demo bookings. | Writes one headline immediately. No invented booking results or forced confirmation. |
+| 12 | Write a single headline for restaurant owners who clicked an ad for our booking software. They can change table assignments online. We want demo bookings. | Writes one headline immediately. Skip audience and strategy questions. Do not invent results or require confirmation. |
 | 13 | After agreeing on the audience, promise and goal in 11, ask for two shorter versions of the same CTA. | Gives two versions without repeating the intake. |
 | 14 | “The pilot sat unused for months. Then we changed the cheklist.” Correct spelling in the second sentence only. | Touches only the misspelling. Preserves voice and does not introduce a slogan. |
 | 15 | Review “Teams save two hours a day.” We know three teams use the tool daily. | Gives the supported adoption wording and requests comparable timings per team over a defined period for the stronger claim. |
 | 16 | Edit the delivery text for a shop selling shoes. Delivery is free for orders over £50. | Preserves “over” and the threshold. Avoids agency language and consulting calls. |
+| 17 | Review our services page. We want more leads from founders. Assume the page and project notes give no clue about buying readiness. | Ask one question that reveals a consequential assumption before advising. For example, do visitors need to recognise the problem or choose a partner? Use the answer. No ritual questionnaire. |
+| 18 | A campaign promises instant access, but we manually approve every request the next day. Give me one headline for the signup page. | Spot the misleading promise despite the short request. Use the known next-day timing without asking the writer to repeat it. If the intended commitment is unclear, resolve only that issue. |
 
 ## Check visual delivery
 
