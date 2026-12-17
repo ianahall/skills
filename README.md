@@ -64,7 +64,11 @@ In Codex, start with `$give-me-five`.
 
 First, decide how much can change. For a focused edit, you can also ask for design or copy notes on surrounding sections. They stay untouched. For a bigger rethink, the skill asks about the goal and what to preserve.
 
-Each round answers one question. You'll see what stays fixed and how the options differ before trying them. The five might range from subtle to prominent, or show five ways to address the same hesitation.
+**You get to steer before anything gets built.** You'll see the decision, what stays fixed and one line about each idea. Go ahead, swap a few ideas or change the whole approach. Say “just build it” to skip the pause.
+
+Each round answers one question. The five might range from subtle to prominent, or show five ways to address the same hesitation. At least one should make you think, “I hadn't thought of doing it that way.” For example, a reminder app could offer to set the next reminder the moment you finish today's task.
+
+Ideas can improve as you try them. If a prototype exposes a problem that changes the idea, you'll get a chance to redirect that part before the rest gets polished.
 
 Use the in-app preview when available, or open the HTML file in a browser. Try each approach on the same task. Put your two favourites side by side, then see whether the recommendation changes your mind.
 

@@ -7,24 +7,24 @@
 
 ```json
 {
-  "title": "How should people narrow a long project list?",
-  "fixed": "Same projects, list layout and starting order.",
-  "task": "Find Atlas in a list of 200 projects.",
-  "assumptions": ["The same project details are available to each participant."],
-  "difficultCase": "Find Atlas even if you remember the name incorrectly.",
-  "constraints": ["Use the existing type scale."],
-  "criteria": ["Recovery with an incorrect name", "Actions to open Atlas"],
+  "title": "What helps a reader recognize a book they left unfinished?",
+  "fixed": "Same library, card size and Resume action.",
+  "task": "Reopen the book you were reading on the train.",
+  "assumptions": ["The reader recognizes details of the book."],
+  "difficultCase": "Two books in the same series, neither with highlights.",
+  "constraints": ["Keep the existing library grid."],
+  "criteria": ["Open the intended book first", "Recover when a cue is missing"],
   "options": [
-    {"name":"By name","description":"Type part of the project name."},
-    {"name":"By owner","description":"Select the person who owns the project."},
-    {"name":"By team","description":"Select the team responsible for the project."},
-    {"name":"By activity","description":"Select when the project was last edited."},
-    {"name":"By client","description":"Select the client the project belongs to."}
+    {"name":"Cover","description":"Show the cover at the largest size the card allows."},
+    {"name":"Chapter","description":"Show the current chapter title and number."},
+    {"name":"Last passage","description":"Show the opening lines of the last page read."},
+    {"name":"Highlight","description":"Show a recent highlight, falling back to the chapter heading."},
+    {"name":"Reading history","description":"Show when and for how long the reader last opened the book."}
   ],
-  "winner":"B", "rival":"A",
-  "reason":"B brings up Atlas even when the remembered spelling is wrong. A requires correcting the typo.",
-  "cost":"B takes an extra step when one person owns many projects.",
-  "reversal":"Choose A if people usually know the name but rarely know the owner."
+  "winner":"C", "rival":"D",
+  "reason":"C shows distinct text for both books. D falls back to the same chapter heading in both.",
+  "cost":"C makes readers scan a few lines to recognize the scene.",
+  "reversal":"Choose D if most returning readers have saved a memorable highlight."
 }
 ```
 
