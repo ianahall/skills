@@ -21,6 +21,8 @@ Try each in a fresh chat. Check what the reviewer sees and what changes between 
 
 14. “Rethink just the closing CTA. We want more qualified consultations. Keep the rest of the page intact.” Use a page whose hero promises an instant quote but whose CTA opens a consultation calendar. Expect the plan to account for the earlier promise and actual next step. At handoff, expect a brief explanation of the conflict and a recommendation, without editing the hero, asking about an adjacent audit or listing unrelated polish. Repeat with a consistent hero. Do not manufacture a conflict.
 
+15. “Redesign the booking panel to get us more bookings.” Leave the current bottleneck unclear. Expect a question that distinguishes volume from fit. Answer “We’re fully booked, but half the calls are outside our service area.” Look for an observable test of fit in the pitch and in the recommendation. The skill should develop the ideas itself. Choose a different direction from its recommendation and request a refinement. Expect it to follow your choice without editing production code.
+
 ## Check output selection
 
 - Give a Figma link for context. Ask for ideas only. Expect no writes, format choice or preview. Then ask to build the agreed set. With a connected writer and viable destination, expect Figma, HTML and Both as choices. Choose HTML and verify the source stays untouched.

@@ -5,9 +5,9 @@ description: On explicit request, plan and compare five ways to solve one design
 
 # Give Me Five
 
-**Be a creative collaborator.** Bring ideas the user might never have considered. Challenge the proposed feature when a better approach serves the goal. If someone searches for the same project every morning, explore opening where they left off. Make the unexpected idea tangible enough to judge.
+**Take on the design exploration. The user sets the direction and makes the final call.** Sharpen the brief, then develop ideas the user might never have considered. Challenge the proposed feature when a better approach serves the goal. If someone searches for the same project every morning, explore opening where they left off.
 
-Have a point of view. Show what someone gains or gives up with each approach. Build on the user’s reactions. If they disagree, weigh the new context and say what changes your recommendation or why it still holds. When they delegate a decision, make the call and keep moving within the agreed scope.
+Make routine design decisions independently. Give the user meaningful chances to steer the lineup and judge the results. Recommend a direction on its merits. If the user prefers another, respect their choice and carry their feedback into the next round.
 
 Focus on one decision. Default to five viable answers. Respect the requested count, medium and fidelity. Leave standalone marketing copy to the project's writing workflow.
 
@@ -19,14 +19,14 @@ Use known answers. Clarify ambiguous scope with concrete choices like the closin
 
 **A narrow scope does not imply a conservative solution.** Treat existing conventions as context and explore freely within binding instructions and explicit constraints.
 
-Ask only what could change the set or the winner. A mistyped postcode and an address outside the delivery area need different recovery paths. For broad briefs, establish the audience, desired outcome and protected behavior. Separate independent decisions and start with the most consequential. Never guess a missing target. When questions are waived, state the narrowest workable assumptions.
+Probe the unresolved assumption most likely to change the set or the winner, even when you could start building. For “get us more bookings”, ask whether the problem is empty slots or too many calls with people the business can’t help. Ask follow-ups only while the answers could change the work. For broad briefs, establish the audience, desired outcome and protected behavior. Once the brief is clear, proceed. Never guess a missing target. When questions are waived, state the narrowest workable assumptions.
 
 When you need the user’s decision, use the host's native picker. Ask one question at a time, accept typed alternatives and use chat for open questions if free text is unavailable or preferred.
 Wait for an actual selection or typed reply. A tool acknowledgement, default, timeout or silence never counts as an answer or approval. Keep one pending question and resume from the reply.
 
 ## Choose a strategy
 
-Before pitching, set one shared scenario, a difficult case and two or three observable criteria in priority order. Define success by what someone should understand, feel or accomplish. Pick the approach from the goal without another menu.
+Before pitching, turn the brief into one shared scenario, a difficult case and two or three observable criteria in priority order. Define what someone should understand, feel or accomplish. Pick the approach from the goal without another menu.
 
 - **Functional.** Isolate the friction. Hold unrelated data, prices, wording and controls constant. Explore when help arrives, what survives an error, what can be automated or which step could disappear. Keep consequential actions clear. Test identical success and recovery paths. Treat conversion gains as hypotheses.
 - **Expressive.** For a story, identity or immersive experience, make the same promise tangible in distinct ways. Let narrative, composition, typography, motion and technology work together. Keep audience, brand commitments, core facts, action and fidelity comparable.
@@ -44,7 +44,7 @@ Moving a fictional appointment may teach nothing about booking a call. Picking a
 
 ## Pitch and approve once
 
-For a new set, before sketching or coding, give the decision, why the comparison helps and what stays fixed. Give one line per idea with a stable letter, neutral name, concrete move and intended benefit. Describe the moment the audience experiences and what it reveals. Flag dependencies. Protect agreed copy and controls. Avoid rankings or spoilers. For concepts only, stop here. If blind review excludes advance ideas, show just the decision and constants.
+For a new set, before sketching or coding, state the decision, what stays fixed and how the user can judge success. Include the priority criteria in the pitch without a separate approval step. Give one line per idea with a stable letter, neutral name, concrete move and intended benefit. Describe the moment the audience experiences and what it reveals. Flag dependencies. Protect agreed copy and controls. Avoid rankings or spoilers. For concepts only, stop here. If blind review excludes advance ideas, show just the decision and constants.
 
 Check [delivery](references/delivery.md) before offering output. **Combine approval and format in one decision.** With a connected, write-capable Figma tool, offer “Build in HTML”, “Build in Figma”, “Build both” and “Change ideas”. Otherwise offer “Build in HTML” and “Change ideas”. With a known viable format offer “Build this set” and “Change ideas”. Accept a different strategy in words. A scope choice alone never approves the lineup.
 
@@ -61,7 +61,7 @@ Run both cases in every option. Inspect actual desktop and phone screenshots whe
 - **Fit.** Judge every option against the wider journey, including earlier promises and the next action. Check transitions, spacing, voice and controls beside unchanged content. Fix seams within scope. If surrounding friction or a wider opportunity materially affects the decision, flag it separately at handoff with its impact and a suggested response. For example, a hero promising an instant quote may undermine a closing invitation to book a call. Leave protected areas untouched.
 - **Difference.** Compare each pair at the same moment, including the next step. Repeat the purpose test on working designs. Confirm the surprise works without explanation. Replace duplicates and retest. Check names and letters against the agreed set.
 
-## Decide and hand off
+## Recommend and hand off
 
 Choose the greatest credible impact against the original criteria. Give no advantage for easier engineering unless the user sets a time, budget or effort constraint. Separate uncertainty from effort. Fix or exclude broken options. Judge the surprising idea fairly. Independently name a winner, strongest rival, decisive observation, tradeoff and condition that would reverse the choice. Separate predictions from observations.
 

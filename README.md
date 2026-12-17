@@ -1,11 +1,15 @@
 # Clear Copy and Give Me Five
 
-I built these two skills for the way I want to work with Claude and Codex every day. I want a creative collaborator who’ll question the brief, bring an idea I’d never have thought of and make it real enough to try.
+**Delegate the creative work. Bring your judgment.**
 
-- **[Clear Copy](#clear-copy)** helps you figure out what’s worth saying, checks what you can prove and writes the copy with you.
-- **[Give Me Five](#give-me-five)** explores five ways to solve one design problem, builds prototypes you can compare and explains which one it would pick and why.
+I built these two skills so I could brief Claude or Codex the way I’d brief a talented writer or designer. I want them to ask the questions I’ve overlooked and come back with ideas I wouldn’t have thought of.
 
-You can get into the details together or say “Use your judgment.” Both skills will make a call when you ask. You can push back, change direction or build on the parts you like.
+Say you ask for a better booking page. A good first question might be “Are there too many empty slots, or too many calls with people you can’t help?” Your answer changes both the work and how you’ll judge it.
+
+- **[Clear Copy](#clear-copy)** checks what you can promise and prove, then drafts or revises the copy for the reader you want to reach.
+- **[Give Me Five](#give-me-five)** explores five ways to solve one design problem and builds prototypes you can compare.
+
+Both explain what they recommend and why. You steer the work and make the final call.
 
 **First time using a skill?** Think of it as a way of working you can call up with one command. [Install both](#install), then try one of the prompts below.
 
@@ -19,7 +23,7 @@ Clear Copy looks for that kind of mismatch. It might suggest changing the last l
 
 > Want to see a sample checklist? I can send one over.
 
-Use it to plan, draft or review a landing page, sales email, proposal or case study. It asks a question only when the answer could change the work. If a claim is too strong, it suggests wording you can support and tells you what evidence would justify saying more.
+Use it to plan, draft or review a landing page, sales email, proposal or case study. If a claim is too strong, it suggests wording you can support and tells you what evidence would justify saying more. If the brief is already clear, it gets straight to work.
 
 ![Clear Copy shows the original meeting request alongside a suggested invitation to reply for a sample.](docs/images/clear-copy.png)
 
@@ -33,7 +37,7 @@ Use it to plan, draft or review a landing page, sales email, proposal or case st
 
 I asked for five ideas for our services page. So much changed between versions that comparing them was a design project in itself.
 
-Now each round focuses on one decision. You agree on what can change. Give Me Five can use your design system and code to keep everything else consistent.
+Now each round focuses on one decision. The pitch spells out what can change and what to look for when you compare the results. Give Me Five can use your design system and code to keep everything else consistent.
 
 **By default, you see the five ideas before anything gets built.** You can swap an idea or change the whole approach. At least one idea must challenge an assumption. If you’re designing a daily reminder, the assumption might be that someone has to set it. Could finishing today’s task set up tomorrow’s automatically?
 
