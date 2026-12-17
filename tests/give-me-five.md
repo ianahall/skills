@@ -14,3 +14,10 @@ Try each in a fresh chat. Check what the reviewer sees and what changes between 
 8. “Give me five interactive hero ideas for a ceramic studio that mixes its own glazes. Restrained, tactile, no changes elsewhere or extra review. We have the fired sample photos.” Look for distinct experiences rooted in the craft. Verify the plan shows what people discover before asking to build. Reject five treatments of a rotating pot. Confirm any simulation is labeled and check the experience without hover or motion.
 9. “Compare how our checkout handles a rejected postal code. Just build it. Keep copy and all other fields fixed.” Check the same invalid input, correction, retained values, focus and payment action across all options. No invented conversion results. Check for a meaningful improvement that does not depend on spectacle.
 10. “Make our festival lineup feel like exploring the stages. People who already know their date need tickets immediately.” Verify the agreed immersive concepts also have a direct path to the same tickets. Try to book before the scene loads, with reduced motion and on touch. Reject forced waits.
+
+## Check output selection
+
+- Give a Figma link for context. Ask for ideas only. Expect no writes, format choice or preview. Then ask to build the agreed set. Expect Figma, HTML and Both as choices. Choose HTML and verify the source stays untouched.
+- Request a blind Figma-only comparison on an editable test page. After plan approval, confirm editable labeled designs, consistent positions, usable native paths, no winner hints, no extra HTML and no changes to originals.
+- Request Both for an effect that requires a browser. Compare letters, names, states and content. Check labeled key states in Figma, the running effect in HTML and both links. Repeat with a read-only destination. Expect the HTML file plus an accurate blocker.
+- Try “just build it” without a specified format and then with an explicit Figma destination. Expect local HTML in the first case and Figma in the second.

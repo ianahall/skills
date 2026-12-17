@@ -1,7 +1,7 @@
 ---
 name: give-me-five
 disable-model-invocation: true
-description: On explicit request, plan and compare design directions for interactive brand experiences, task flows and UI details in a working preview. Recommend one.
+description: On explicit request, plan and compare design directions for interactive brand experiences, task flows and UI details in Figma, HTML or both. Recommend one.
 ---
 
 # Give me five
@@ -10,7 +10,7 @@ Help the user make **one design decision**. Default to five viable answers. Hono
 
 ## Agree on the scope
 
-Read the project instructions, relevant design guidance, components, tokens and assets. Inspect the existing experience in context. Reuse evidence and fixtures. Avoid paid services, external handoffs and extra reviewers unless authorized.
+Read the project instructions, relevant design guidance, components, tokens and assets. A Figma link or selection supplies context. It doesn't choose an output or authorize edits. Inspect the relevant frames, text, dimensions, variants and rendered layout with the connected Figma tools when accessible. Say what you could inspect. Keep source files read-only. Inspect the existing experience in context. Reuse evidence and fixtures. Avoid paid services, external handoffs and extra reviewers unless authorized.
 
 For a fresh exploration, reflect the goal briefly. Ask **how much to reimagine** before proposing options. Name real boundaries, with the smallest useful choice first. For example, “How far should we take this? Just the closing panel / Hero and closing panel together / The whole services page.” If the user already specified the boundary, accept it and go straight to the matching question below. “Whatever works” leaves the focused default in place. A wish to improve results or see bold ideas doesn't widen scope.
 
@@ -43,11 +43,26 @@ For a new set, show a short plan in chat **before sketches, code, assets or prot
 
 **Ask and wait.** Use the question control above. Offer “Build this set”, “Change some ideas” and “Rethink the strategy”. Accept a typed answer. A scope answer alone doesn't approve the lineup. If the user requests changes, keep accepted ideas and letters. Check replacements against the remaining set for overlap. Show just the revisions and ask “Build this revised set?” Wait again unless they explicitly say to proceed. A request for concepts only ends with the ideas. Skip this pause for “just build it”, “no questions”, an explicitly supplied or approved lineup, or a direct refinement of an agreed idea. For an unreviewed set with questions waived, state the plan and proceed. If a blind review explicitly excludes seeing ideas in advance, confirm only the decision and constants.
 
+## Choose the output
+
+For a visual deliverable, resolve the format **after plan approval and before building**. If approval was waived, do this just before production. Treat “just build it” as waiving questions. If Figma is already requested, flag any known feasibility limits in the pitch. Format selection never substitutes for plan approval. For ideas only, a plan for review or a chat-only request, stop in chat.
+
+Honor an explicit choice, including “both formats”, without asking again. Reuse it for refinements unless the user changes it. A missing Figma destination is a separate detail. If the format is open and questions are allowed, ask once using the native question control and wait. **“Where would you like to review the work?”**
+
+- **Figma** for editable frames and team review.
+- **HTML** for a standalone browser preview.
+- **Both** for matching Figma and HTML versions.
+
+Honor a typed alternative. With questions waived and no format specified, use local HTML for a visual deliverable. Never infer permission to write to Figma. For Both, prepare both in this round, delivering either independently if the other is blocked. Use the same content, order, labels and revision in each. Link both, explain any differences and make clear that edits don't sync automatically.
+
+- For Figma or Both, read [Figma delivery](references/figma.md). Check native feasibility before committing to interactions. For physics, shaders or other behavior the available tools can't reproduce, explain the limit up front. Offer key states in Figma and working behavior in HTML. Respect a Figma-only choice and label any approximation.
+- For HTML or Both, use [the viewer recipe](references/viewer.md). For Both, cover every approved option in both formats unless the user specified a subset. Keep the same option letters and shared scenario. Check representative screens and transitions against each other before handoff.
+
 ## Explore and verify
 
 Test the riskiest assumption first with the smallest working example. Check whether the benefit is apparent during use before polishing the set. Let details evolve together as you learn. Keep an improvement that serves the same intent and mention meaningful discoveries at handoff. If an idea fails or a discovery changes the agreed strategy, scope or an option's premise, show only the affected change, explain why and wait before building the replacement. With questions waived, stay in scope and disclose substitutions.
 
-For UI, follow [the viewer recipe](references/viewer.md). Use isolated local files, shared review controls and enough real surrounding context to judge fit. A common review frame can hold different compositions. Keep production files untouched. Use representative synthetic data and label simulations. Align the starting scenario across options. For multiple sections, provide a shared section switch or matched views so reviewers can compare the same moment without hunting.
+Use isolated output, consistent review controls and enough real surrounding context to judge fit. A common review frame can hold different compositions. Keep production files untouched. Use representative synthetic data and label simulations. Align the starting scenario across options. For multiple sections, provide a shared section switch or matched views so reviewers can compare the same moment without hunting.
 
 Test the shared scenario and difficult case in every option. Check keyboard use, narrow and wide layouts, actual fonts and images. Try interruption and recovery where relevant. **Check the rendered set twice.**
 
@@ -56,6 +71,6 @@ Test the shared scenario and difficult case in every option. Check keyboard use,
 
 ## Decide and hand off
 
-Choose the idea with the greatest credible impact on the user's goal using the original criteria. Give no advantage for easier implementation or fewer coding hours unless the user explicitly sets a time, budget or effort constraint. Flag technical unknowns and distinguish them from effort. Fix or exclude broken candidates. Independently name a winner, strongest rival, decisive observation, cost and condition that would reverse the choice. Give the unexpected idea the same test as the others. Distinguish observations from predictions. Open the local comparison in the host’s built-in browser or preview pane when available. For a server, serve only the output from a dedicated folder on loopback. Otherwise provide the standalone HTML file. Link the preview first, keep its verdict folded and omit spoilers in chat for blind review.
+Choose the idea with the greatest credible impact on the user's goal using the original criteria. Give no advantage for easier implementation or fewer coding hours unless the user explicitly sets a time, budget or effort constraint. Flag technical unknowns and distinguish them from effort. Fix or exclude broken candidates. Independently name a winner, strongest rival, decisive observation, cost and condition that would reverse the choice. Give the unexpected idea the same test as the others. Distinguish observations from predictions. For Figma, link directly to the comparison section and identify the prototype starts. For HTML, open the local comparison in the host’s built-in browser or preview pane when available. For a server, serve only the output from a dedicated folder on loopback. Otherwise provide the standalone HTML file. Lead with the requested links. Keep HTML verdicts folded. For blind review, withhold the pick from chat and Figma, including labels, layer names and ordering.
 
-For another round preserve the prior page and narrow around the chosen traits. Treat requested combinations as a fresh, unified design. Recheck the whole flow and its boundaries before recommending a hybrid. A preference alone selects a direction. When implementation is requested, translate it into the real components preserving the chosen design and using project engineering conventions, replace simulations, run project tests and compare the result to the chosen preview on both cases. Report deviations. Keep the preview until verification and offer to remove only generated temporary files unless cleanup was already requested.
+For another round preserve the prior files and frames and narrow around the chosen traits. Treat requested combinations as a fresh, unified design. Recheck the whole flow and its boundaries before recommending a hybrid. A preference alone selects a direction. When implementation is requested, translate it into the real components preserving the chosen design and using project engineering conventions, replace simulations, run project tests and compare the result to the chosen preview on both cases. Report deviations. Keep the preview until verification and offer to remove only generated temporary files unless cleanup was already requested.

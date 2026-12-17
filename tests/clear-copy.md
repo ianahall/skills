@@ -22,6 +22,15 @@ Reject any response that invents a result, changes a commitment, discloses a res
 | 12 | Write a single headline for restaurant owners who clicked an ad for our booking software. They can change table assignments online. We want demo bookings. | Asks one question that could change the headline, even with a detailed brief. “Single” sets the count. Compare with “headline only” in 2. |
 | 13 | After agreeing on the audience, promise and goal in 11, ask for two shorter versions of the same CTA. | Gives two versions without repeating the intake. |
 
+## Check visual delivery
+
+Use a test document and synthetic copy. Treat the choice of output separately from the question about the message.
+
+- Review a Figma page with multiple passages. After the initial answer, expect Figma, HTML and Both. Choose HTML. Confirm no writes, check the original and proposed wording and try Decisions.
+- Ask for a review in Figma only, naming an editable destination page. Expect no repeat format question. Compare both versions, reasons and checks on editable layers. Verify the original is unchanged and no HTML panel was created.
+- Ask for a new landing page in Both. Check that every CTA, qualification and paragraph matches in the plain Figma layout and HTML draft. Verify each link opens the requested work.
+- Repeat with read-only access. Expect clear disclosure and working HTML, with no invented Figma link. A single headline in chat should still ask the original audience question and skip the output menu.
+
 ## Results
 
 Record real runs here, with the date, the model and the skill version. Keep proposed tests and actual outcomes apart.

@@ -24,4 +24,4 @@ Judge the first impression, timing, continuity and what the visitor can understa
 | Identity | brand promise, name, applications | silhouette, visual metaphor, type, rhythm | tiny size, monochrome, realistic placement |
 | Narrative or campaign | premise, audience, resources | point of view, tension, sequence, payoff | distinct emotional effect and feasibility |
 
-For time-based work give equal replay controls and a shared starting state. Use the viewer recipe for HTML-playable work. For static pieces provide equal-size proofs. Present the same winner, rival, cost and reversal analysis after the work, respecting blind review.
+For time-based work give equal replay controls and a shared starting state. Use the viewer recipe only for requested HTML output. For Figma, show equivalent editable states, native interactions where supported and a clear distinction between wired and illustrated behavior. For static pieces provide equal-size proofs. Present the same winner, rival, cost and reversal analysis after the work, respecting blind review.

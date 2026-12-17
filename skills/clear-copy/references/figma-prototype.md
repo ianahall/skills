@@ -1,31 +1,29 @@
-# Copy prototype in Figma
+# Clear Copy in Figma
 
-Read this only when the person has accepted the offer to see the draft in a layout and Figma write tools are available. Follow those tools' own instructions for how to write to a file; this page says what to make.
+Use for Figma or Both after alignment. Reading a linked frame for review alone never requires writing.
 
-## Why
+## Prepare the destination
 
-A page designed around copy looks finished, and people then argue about the layout instead of the words. A plain prototype shows the message at its real length, in its agreed order, in about ten minutes. Problems that are invisible in a document show up: a headline that wraps to three lines, a proof section with one thin item, an ask that arrives after four screens of scrolling.
+Use the connected Figma tools and follow the host's required Figma guidance. Check for native writing capability and edit access. Reading a file, exporting an image or having a link alone doesn't establish either.
 
-## What to make
+Use the requested destination file and page. If only the page is missing, ask only for the page. If the file is missing, ask where the new work should go, offering a new draft if supported. Do not ask about format again. Create a new file only when requested or chosen. With questions waived, don't guess a destination. Respect workspace boundaries and keep private notes and unapproved material off shared canvases.
 
-One new frame. Nothing else in the file changes.
+If writing is unavailable, name the specific blocker. For Both, deliver the HTML independently, identify the missing access or destination and offer to finish the same revision once available. Resume only the missing part when resolved. For Figma alone, offer HTML or a way to supply access and wait for the user's choice. Never silently switch formats or describe an unwritten frame as delivered. If a write partially succeeds, inspect what exists and resume only inside your new work.
 
-- **Where.** Ask which file and page. Put the frame in empty space beside existing work. Never edit, move or restyle an existing frame, and never place it inside one.
-- **Name.** `Copy prototype · <page name> · <date>`.
-- **Size.** The width the page will be designed at; ask, or use 1440 for desktop. If most readers will be on phones, make a 390-wide version instead of, or as well as, the desktop one.
-- **Structure.** A single column, stacked top to bottom in the brief's priority order. One block per section, each labelled with its job ("Promise", "Proof", "The ask") in small grey text above it.
-- **Text.** The real copy, every word, in one plain system font and black. Use only enough size difference to tell a headline from body text. Keep line lengths readable (about 60 to 75 characters for body text).
-- **Images and media.** A grey rectangle with a label saying what would go there. Don't choose or generate images.
-- **Buttons.** A plain outlined box with the real label.
-- **No design.** No brand colours, no brand fonts, no icons, no decoration, no multi-column grids. If it starts to look designed, people will react to the design.
+## Protect the original
 
-Where the draft has options for a line, show the one you'd pick and list the others in a note beside the frame.
+Create a clearly labeled section in empty space on the target page, outside the source and earlier rounds. Use a labeled group of new frames if sections aren't available. Record the new node IDs. Never change, relocate, reparent or restyle existing work, main components, libraries, shared styles or variables. Work from copies when appropriate, keeping linked instances and text overrides intact. Check copies for hidden sensitive layers and unintended links. Use editable text, meaningful layer names and auto layout where useful. Load the right fonts and disclose any substitution. A flattened capture alone isn't an editable delivery.
 
-## What to report afterwards
+## Choose a layout that serves the writing
 
-- A link to the frame.
-- Word count for each section, compared with its budget if one was set.
-- What the layout showed that the document didn't: lines that wrap badly, sections that look thin or heavy, how far down the ask sits.
-- Your recommendation on what to change in the copy before design starts.
+Name the section “Clear Copy · [piece] · [round]”. Keep the reader's order and use the requested size or the source dimensions. For a new page default to 1440 wide on desktop or 390 for a phone audience. Show both sizes when relevant.
 
-Then remind them this is for judging the message. The designer starts from the agreed words and order, not from this frame.
+- **Copy in an existing design.** Duplicate the requested frames into the new section. Edit only the relevant text on the copies. Preserve typography, component structure, layout and unchanged sections. Where the copy doesn't fit, flag or improve the words before changing the design. Keep supplied variants distinct. Label options outside the frames.
+- **New page draft.** Make a plain, editable, single-column copy prototype. Show every word in reading order with restrained type hierarchy, gray media placeholders and actual button labels. Put section purpose and optional word budgets outside the content. Avoid adding unrequested visual design.
+- **Review.** Show original and proposed wording side by side with matching section names, reader questions, short reasons and unresolved facts to check. Keep good passages unchanged. For an existing layout, pair matching copies of the relevant frames and keep feedback outside them. When a duplicate would expose private material, use only permitted excerpts in a clean review layout. Never present a suggested revision as approved. If a separate working preview helps, label it as a draft.
+
+## Verify and hand off
+
+Inspect created text layers against the agreed wording. Check punctuation, line breaks, qualifiers, reading order, clipping, overflow, CTA placement, separation from originals and any requested word budgets. Inspect rendered previews at the target widths. For Both, compare the same draft or proposed revision, section by section, with the HTML. Use the same labels for unresolved items.
+
+Link the new section or frames using returned URLs or a verified file key and node IDs. Report any discrepancies, inaccessible fonts, wrapping issues and checks you could not perform. Ask for feedback by section or option when useful. Preserve previous rounds. A choice never authorizes applying changes to the original or publishing.

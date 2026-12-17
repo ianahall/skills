@@ -1,6 +1,6 @@
 ---
 name: clear-copy
-description: Help people decide what to say to prospective customers to achieve a specific outcome. Plan, draft, rewrite or review marketing and outreach copy, including landing pages, marketing CTAs, sales emails, LinkedIn posts, case studies, proposals and Figma frames. Check the message, evidence and next step against the reader’s needs and the writer’s goal before polishing the words. Not for UI microcopy, documentation or long-form editorial.
+description: Help people decide what to say to prospective customers to achieve a specific outcome. Plan, draft, rewrite or review marketing and outreach copy, including landing pages, marketing CTAs, sales emails, LinkedIn posts, case studies, proposals and Figma frames. Offer visual reviews and copy prototypes in Figma, HTML or both. Check the message, evidence and next step against the reader’s needs and the writer’s goal before polishing the words. Not for UI microcopy, documentation or long-form editorial.
 ---
 
 # Clear copy
@@ -25,7 +25,7 @@ Do what was asked, in the form asked. One headline means one headline. "Email on
 
 ## Agree on direction
 
-**Ask before drafting or reviewing.** Read the work and relevant project files first. Check DESIGN.md, component guidance and brand notes when they affect the copy. If only a Figma link is available, don’t assume a project folder is connected.
+**Ask before drafting or reviewing.** Read the work and relevant project files first. Check DESIGN.md, component guidance and brand notes when they affect the copy. If only a Figma link is available, don’t assume a project folder is connected. A Figma link or selection supplies context. It doesn't choose an output or authorize edits. Inspect the relevant frames, text, dimensions, variants and rendered layout with the connected Figma tools when accessible. Say what you could inspect. Keep source files read-only.
 
 Ask one meaningful question and wait for the answer before offering copy, recommendations or a review. This applies even to a single headline, CTA or short email, and even with a detailed brief. Skip this step only if the person explicitly requests no questions, asks for copy only (such as “headline only”), or you’ve already agreed on the direction for this piece together in this conversation.
 
@@ -36,6 +36,22 @@ Use the host’s native question control for every intake and follow-up question
 - In Codex, use the native choice picker. Use `request_user_input` when available, otherwise `request_user_input_async`. In Claude Code, use AskUserQuestion.
 - After submitting an async question, keep it pending and wait for a selection or typed reply. Use an interruptible wait such as `clock.sleep` when available. If the wait expires, wait again. An acknowledgement, preselected option or elapsed time never counts as an answer. Do not proceed on an assumption, repeat the choices in chat or open a second picker.
 - If the turn must end with a picker pending, leave the question there. Resume from the answer without asking again. Only fall back to asking in chat if the control is unavailable, submission fails, the user says they cannot see it or they prefer chat.
+
+## Choose the output
+
+Follow the opening question rule and its exceptions first. For a page draft, layout, visual comparison, copy prototype or substantial multi-passage review, resolve delivery after alignment and before creating the output. Do this for any length when visual output is requested. A format choice never replaces the opening question. For ordinary short edits, briefs, emails, single lines or chat-only and copy-only requests, stay in chat unless a format was explicitly requested.
+
+Honor an explicit choice, including “both formats”, without asking again. Reuse it for refinements unless the user changes it. A missing Figma destination is a separate detail. If the format is open and questions are allowed, ask once using the native question control and wait. **“Where would you like to review the work?”**
+
+- **Figma** for editable frames and team review.
+- **HTML** for a standalone browser preview.
+- **Both** for matching Figma and HTML versions.
+
+Honor a typed alternative. With questions waived and no format specified, use local HTML for a visual deliverable. Never infer permission to write to Figma. For Both, prepare both in this round, delivering either independently if the other is blocked. Use the same content, order, labels and revision in each. Link both, explain any differences and make clear that edits don't sync automatically.
+
+- **Figma or Both.** Read [Figma delivery](references/figma-prototype.md). Provide editable copy in context, a simple copy layout for a new draft or a side-by-side review.
+- **HTML or Both.** For reviews, follow [the review panel recipe](references/review-panel.md). For drafts, use [the HTML copy preview](references/html-preview.md).
+- **Both.** Use one version of the material cleared for both destinations. Match section names, options, exact wording, qualifications and outstanding checks. For reviews, label proposals as suggestions in both outputs. Verify the two versions agree.
 
 ## Two kinds of context
 
@@ -77,7 +93,7 @@ Then write the brief: purpose, reader, where they are now, promise, proof, ask, 
 
 ## Draft
 
-After the opening question is answered or a stated exception applies, use the reader, purpose and facts as the brief. Ask a follow-up only if the answer would change the message, proof or next step.
+After the opening question is answered or a stated exception applies, use the reader, purpose and facts as the brief. Ask a content follow-up only if the answer would change the message, proof or next step. Resolve any outstanding delivery choice separately.
 
 Before handing over a draft, read it as the intended reader. Would they come away with the right idea and know how to take the intended next step? Fix any mismatch within the requested scope.
 
@@ -88,7 +104,7 @@ Lead with one complete draft in the requested form, with sections in the reader'
 - Then cut. Can each sentence say the same thing in fewer words? Stop before you cut a definition or an example the reader needs.
 - Read `references/principles.md` before writing and `references/messaging.md` for the format in hand.
 
-If the person works in Figma and Figma tools are available, offer a copy prototype once a page draft is agreed: the real words in a plain grey-box frame, so the team sees the message at its true length and order before anyone designs. Offer it; don't make it unasked. If they say yes, read `references/figma-prototype.md`.
+Deliver the draft in the chosen medium. Keep the copy editable in Figma and the HTML preview local.
 
 ## Review
 
@@ -98,7 +114,7 @@ If the person works in Figma and Figma tools are available, offer a copy prototy
 
 - When it helps set the scene, open with one specific first impression. Point to a detail worth keeping or a tension between the story on the page and the writer’s goal. Offer a different angle if you see one. Treat it as a possibility.
 - Ask one question, then stop and wait. If the goal is unclear, ask what should change for the reader. If the writer already gave a clear goal, reflect it back and check the direction against something you noticed in the work. Give them a chance to correct your reading without making them repeat the brief.
-- Save the audit, recommendations and rewrites for later. Flag an urgent factual problem briefly if it can’t wait. Follow up one question at a time only where the answer could change your advice. Once the writer confirms or corrects the direction, proceed without another approval step.
+- Save the audit, recommendations and rewrites for later. Flag an urgent factual problem briefly if it can’t wait. Follow up one question at a time only where the answer could change your advice. Once the writer confirms or corrects the direction, resolve any open output choice and proceed without another content approval.
 
 When an exception under “Agree on direction” applies and the objective is unclear, use the one the copy implies and label that assumption.
 
@@ -116,7 +132,7 @@ Lead with the finding that matters most. Work in this order, and stop going down
 
 Give the few changes that matter most, each with a suggested rewrite and the reason. Don't rewrite the whole piece unless asked. When the copy already does its job, say so and leave it alone. Read `references/principles.md` for items 3 to 5 and `references/messaging.md` for 1 and 2.
 
-**Show the work.** After alignment, use [the interactive review panel](references/review-panel.md) by default for substantial reviews with multiple passages, or whenever requested. Read that recipe before building. Use the panel for the detailed feedback and give a short takeaway in chat. For narrow, chat-only or copy-only requests, stay in chat.
+**Show the work.** Deliver the detailed feedback in the selected format and give a short takeaway in chat. For chat-only requests give the review directly. Don’t create a separate panel for Figma-only reviews.
 
 ## Rules that hold in every door
 

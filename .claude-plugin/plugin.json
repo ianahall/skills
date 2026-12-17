@@ -1,7 +1,7 @@
 {
   "name": "ian",
-  "version": "0.9.5",
-  "description": "Ian Hall's skills for Claude. Match marketing copy to the outcome you want with ian:clear-copy, or compare five interactive design directions with ian:give-me-five.",
+  "version": "0.9.6",
+  "description": "Ian Hall's skills for Claude. Review marketing copy with ian:clear-copy or explore design directions with ian:give-me-five. Choose Figma, HTML or both.",
   "author": {
     "name": "Ian Hall"
   },
