@@ -21,13 +21,15 @@ Use it to plan, draft or review a landing page, sales email, proposal or case st
 
 > Review this page for someone who clicked our ad. We want them to book a call. Can they tell what they’ll get out of those 30 minutes?
 
+> Review this case study frame in Figma. We want a small-business owner to picture what they could build. Does the page show that, or mostly how we work?
+
 ## Give Me Five
 
 I asked for five ideas for our services page. So much changed between versions that comparing them was a design project in itself.
 
 Now each round focuses on one decision. You agree on what can change. Give Me Five can use your design system and code to keep everything else consistent.
 
-**You see the five ideas before it builds anything.** You can swap an idea or change the whole approach. At least one idea should challenge an assumption. If you’re designing a daily reminder, could finishing today’s task set up tomorrow’s automatically?
+**You see the five ideas before it builds anything.** You can swap an idea or change the whole approach. At least one idea should challenge an assumption. If you’re designing a daily reminder, the assumption might be that someone has to set it. Could finishing today’s task set up tomorrow’s automatically?
 
 Once you approve the set, try the prototypes side by side. Ask the AI to hide its recommendation until you’ve made your own pick. Then compare the trade-offs, borrow an idea from another option or refine the one you like.
 
@@ -45,7 +47,7 @@ For visual work, both skills ask where you want to review it. You can also say u
 |---|---|---|
 | **Figma** | Editable drafts or original and proposed copy side by side | Editable designs with prototype links where supported |
 | **HTML** | A responsive draft or a review panel where you can accept, edit or flag suggestions | A browser preview to try the interactions and compare two favourites |
-| **Both** | Matching copy and open questions | Matching design options, including key frames for browser-only effects |
+| **Both** | The same copy in each, with the same questions still to answer | Matching design options, including key frames for browser-only effects |
 
 To create frames, connect Figma with write access. Pick a file and page or request a new draft. New frames go in a separate section. HTML previews run locally. Edits don’t sync between formats.
 
@@ -55,7 +57,7 @@ Ask for “copy only” or “ideas only” to stay in chat. Say “no questions
 
 Each skill is a set of instructions for the AI, with examples, test prompts and a small tool for building HTML previews.
 
-**Clear Copy** draws on [Steven Pinker and William Zinsser](skills/clear-copy/references/principles.md), [reading research and advice on positioning](skills/clear-copy/references/messaging.md). One [test](tests/clear-copy.md) checks whether a shorter headline still makes it clear that a result came from a pilot.
+**Clear Copy** draws on [Steven Pinker and William Zinsser](skills/clear-copy/references/principles.md), and on [reading research and advice on positioning](skills/clear-copy/references/messaging.md). One [test](tests/clear-copy.md) checks whether a shorter headline still makes it clear that a result came from a pilot.
 
 **Give Me Five** takes inspiration from [gstack’s Design Shotgun](https://github.com/garrytan/gstack). I turned the problems I ran into on the services page into [tests for keeping the ideas focused and easy to compare](tests/give-me-five.md).
 
@@ -79,7 +81,7 @@ claude plugin install ian@ianahall-skills
 
 ### Codex
 
-[Download the ZIP](https://github.com/ianahall/skills/archive/refs/heads/main.zip) and unzip it. Copy either or both of these folders into `~/.agents/skills/`. Keep everything inside each folder.
+[Download the ZIP](https://github.com/ianahall/skills/archive/refs/heads/main.zip) and unzip it. Copy either or both of these folders into `~/.agents/skills/`. Keep everything inside each folder. Give Me Five has its own Codex version, so its folder is under `codex/`.
 
 - [skills/clear-copy](skills/clear-copy)
 - [codex/give-me-five](codex/give-me-five)
@@ -107,5 +109,7 @@ For Codex, replace the installed folders with the latest copies. For Claude Code
 claude plugin marketplace update ianahall-skills
 claude plugin update ian@ianahall-skills
 ```
+
+Shared as is. Open an issue for bugs or ideas. I don’t take sales or partnership enquiries about these.
 
 [MIT license](LICENSE)
