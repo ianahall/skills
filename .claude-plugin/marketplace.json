@@ -1,6 +1,6 @@
 {
   "name": "ianahall-skills",
-  "description": "Clear Copy and Give Me Five for marketing and design teams.",
+  "description": "Two skills for creative collaboration with Claude on copy and design.",
   "owner": {
     "name": "Ian Hall"
   },
@@ -8,7 +8,7 @@
     {
       "name": "ian",
       "source": "./",
-      "description": "Check what your copy promises and whether the proof holds up with /ian:clear-copy. Try five ways to solve one design problem with /ian:give-me-five. Review in Figma, HTML or both."
+      "description": "Work with Claude on copy and design. Challenge the pitch and draft stronger copy with /ian:clear-copy. Try five approaches to a design problem and get a recommendation with /ian:give-me-five."
     }
   ]
 }

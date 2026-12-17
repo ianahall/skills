@@ -1,11 +1,15 @@
 # Clear Copy and Give Me Five
 
-Two skills for Claude and Codex. I made them for the moments when it’s easy to start polishing too soon.
+I built these two skills for the way I want to work with Claude and Codex every day. I want a creative collaborator who’ll question the brief, bring an idea I’d never have thought of and make it real enough to try.
 
-- **[Clear Copy](#clear-copy)** checks the promise, the proof and what you ask the reader to do next.
-- **[Give Me Five](#give-me-five)** lets you try five ways to solve the same design problem before you commit to one.
+- **[Clear Copy](#clear-copy)** helps you figure out what’s worth saying, checks what you can prove and writes the copy with you.
+- **[Give Me Five](#give-me-five)** explores five ways to solve one design problem, builds prototypes you can compare and explains which one it would pick and why.
 
-[Install the skills](#install) · [Choose Figma, HTML or both](#choose-your-output) · [How I built them](#how-i-built-them)
+You can get into the details together or say “Use your judgment.” Both skills will make a call when you ask. You can push back, change direction or build on the parts you like.
+
+**First time using a skill?** Think of it as a way of working you can call up with one command. [Install both](#install), then try one of the prompts below.
+
+[Choose Figma, HTML or both](#choose-your-output) · [How I built them](#how-i-built-them)
 
 ## Clear Copy
 
@@ -39,6 +43,8 @@ Once you approve the set, try the prototypes side by side. Open the folded recom
 
 ![Give Me Five compares two ways to recognise a book, by its cover or the last passage you read.](docs/images/give-me-five.png)
 
+**Take your pick back to chat.** In the HTML viewer, click **Choose** on a design. **Preview reply** shows the message you’ll copy. You can add a note like “Keep the excerpt from C, but bring back the cover from A.” Click **Copy reply**, then paste it into your original chat and send. Choosing a design on its own leaves your project untouched.
+
 **Try it** on a single interaction or a whole experience.
 
 > `/ian:give-me-five` Show me five ways to help someone fix a mistyped postcode at checkout. Keep the rest of the form as it is.
@@ -57,7 +63,7 @@ Say where you want to review the work, or choose from the available formats. Giv
 
 Creating editable frames requires a connected Figma tool that can write native layers and edit access to the destination. A link or read-only connection lets you supply context. Pick a file and page or request a new draft. New frames go in a separate section. Edits don’t sync between formats.
 
-**Working with client material?** The skills keep drafts in private folders outside source control by default. The HTML builders run locally. Each file contains the supplied review text or full prototype code and embedded assets. Check what’s inside before forwarding it. Use Copy decisions or Copy feedback before reloading to bring your choices back to chat.
+**Working with client material?** The skills keep drafts in private folders outside source control by default. The HTML builders run locally. Each file contains the supplied review text or full prototype code and embedded assets. Check what’s inside before forwarding it. Your choices and notes stay in the viewer until reload. Use **Copy decisions** in Clear Copy or **Copy reply** in Give Me Five to take them back to chat. Neither viewer sends anything automatically.
 
 Ask for “copy only” or “ideas only” to stay in chat. Say “no questions” to skip the interview.
 

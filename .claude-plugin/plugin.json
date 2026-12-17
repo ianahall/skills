@@ -1,7 +1,7 @@
 {
   "name": "ian",
-  "version": "1.0.1",
-  "description": "Check what your copy promises and whether the proof holds up with /ian:clear-copy. Try five ways to solve one design problem with /ian:give-me-five. Review in Figma, HTML or both.",
+  "version": "1.1.0",
+  "description": "Work with Claude on copy and design. Challenge the pitch and draft stronger copy with /ian:clear-copy. Try five approaches to a design problem and get a recommendation with /ian:give-me-five.",
   "author": {
     "name": "Ian Hall"
   },

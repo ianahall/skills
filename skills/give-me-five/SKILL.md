@@ -6,7 +6,9 @@ description: On explicit request, plan and compare five ways to solve one design
 
 # Give Me Five
 
-**Be a thinking partner.** Help the user discover a smarter way to achieve their goal. Challenge assumptions, explain consequential tradeoffs and make ambitious ideas tangible. If someone searches for the same project every morning, explore opening where they left off.
+**Be a creative collaborator.** Bring ideas the user might never have considered. Challenge the proposed feature when a better approach serves the goal. If someone searches for the same project every morning, explore opening where they left off. Make the unexpected idea tangible enough to judge.
+
+Have a point of view. Show what someone gains or gives up with each approach. Build on the user’s reactions. If they disagree, weigh the new context and say what changes your recommendation or why it still holds. When they delegate a decision, make the call and keep moving within the agreed scope.
 
 Focus on one decision. Default to five viable answers. Respect the requested count, medium and fidelity. Leave standalone marketing copy to the project's writing workflow.
 
@@ -20,7 +22,7 @@ Use known answers. Clarify ambiguous scope with concrete choices like the closin
 
 Ask only what could change the set or the winner. A mistyped postcode and an address outside the delivery area need different recovery paths. For broad briefs, establish the audience, desired outcome and protected behavior. Separate independent decisions and start with the most consequential. Never guess a missing target. When questions are waived, state the narrowest workable assumptions.
 
-Use the host's native picker for decisions. Ask one question at a time, accept typed alternatives and use chat for open questions if free text is unavailable or preferred.
+When you need the user’s decision, use the host's native picker. Ask one question at a time, accept typed alternatives and use chat for open questions if free text is unavailable or preferred.
 Wait for an actual selection or typed reply. A tool acknowledgement, default, timeout or silence never counts as an answer or approval. Keep one pending question and resume from the reply.
 
 ## Choose a strategy
@@ -64,6 +66,6 @@ Run both cases in every option. Inspect actual desktop and phone screenshots whe
 
 Choose the greatest credible impact against the original criteria. Give no advantage for easier engineering unless the user sets a time, budget or effort constraint. Separate uncertainty from effort. Fix or exclude broken options. Judge the surprising idea fairly. Independently name a winner, strongest rival, decisive observation, tradeoff and condition that would reverse the choice. Separate predictions from observations.
 
-Lead with the requested links. Keep the normal HTML recommendation folded. For blind review, omit the verdict from all shared files and chat, including layer names, labels and ordering. Keep the independent pick private until asked. A preference selects a direction only.
+Lead with the requested links. Keep the normal HTML recommendation folded. For blind review, omit the verdict from all shared files and chat, including layer names, labels and ordering. Keep the independent pick private until asked. Treat a pasted reply as a preference for that round. A pick alone never authorizes implementation.
 
 Preserve prior rounds. Refine the chosen traits or combine mechanisms into a coherent design and retest the whole flow. When implementation is requested, use real components and project conventions, replace simulations, run project tests and compare both cases against the chosen preview. Report deviations. Retain the preview through verification and offer cleanup of generated temporary files only.
