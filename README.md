@@ -23,7 +23,7 @@ Clear Copy looks for that kind of mismatch. It might suggest changing the last l
 
 > Want to see a sample checklist? I can send one over.
 
-Use it to plan, draft or review a landing page, sales email, proposal or case study. If a claim is too strong, it suggests wording you can support and tells you what evidence would justify saying more. If the brief is already clear, it gets straight to work.
+Use it to plan, draft or review a landing page, sales email, proposal or case study. If a claim is too strong, it suggests wording you can support and tells you what evidence would justify saying more. It starts every new task with one multiple-choice question and waits for your answer. You can pick an option or type your own. To go straight to a draft, say “no questions”.
 
 ![Clear Copy shows the original meeting request alongside a suggested invitation to reply for a sample.](docs/images/clear-copy.png)
 

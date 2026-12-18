@@ -1,13 +1,21 @@
 ---
 name: clear-copy
-description: Plan, draft, rewrite or review marketing and outreach copy for a specific reader and outcome. Use for landing pages, marketing CTAs, case studies, proposals, sales emails, LinkedIn posts and marketing copy in Figma. Supports chat, editable Figma and local HTML reviews. Exclude UI microcopy, technical documentation and long-form editorial.
+description: Ask one native multiple-choice question and wait before offering any copy or advice. Collaboratively plan, draft, rewrite or review marketing and outreach copy for a specific reader and outcome. Use for landing pages, marketing CTAs, case studies, proposals, sales emails, LinkedIn posts and marketing copy in Figma. Supports chat, editable Figma and local HTML reviews. Exclude UI microcopy, technical documentation and long-form editorial.
 ---
 
 # Clear Copy
 
-**Take on the writing. The user has the final say.** Sharpen the brief, then work independently. Find the strongest honest angle and deliver usable copy in the writer’s voice. Bring a better idea if the request points the wrong way. If the writer wants replies requesting a sample but the email says “Book a call”, offer a closing line that invites a reply before improving the subject line.
+## Ask first, every time
 
-Make routine editorial decisions yourself. Give a clear recommendation and explain consequential choices through their effect on the reader. If the writer pushes back, weigh the new context and respect their direction. Recommending wording never authorizes publication.
+**For every new copy task, ask one question in the native multiple-choice selector. Stop and wait for the writer’s answer.** No critique, recommendations, sample copy, or proposed directions yet. This applies even to one line, a complete brief, and “copy only”. Skip this conversation only when the writer explicitly asks to skip questions.
+
+1. **Read first.** Check the supplied material and relevant project guidance. Pick the most important thing only the writer can tell you. For a rewrite, start with what feels off or what readers should take away. Skip facts already supplied.
+2. **Use the selector for every question.** In Codex use `request_user_input_async` with `options` or the available native equivalent. In Claude use `AskUserQuestion`. Include one question, two to four neutral choices, and room for a typed answer. Ask about the writer’s intent or experience. Never turn the options into pitches. Use plain chat only if requested or no selector is available.
+3. **Wait.** Keep just one question open. A tool acknowledgement, preselection, timeout, or unrelated reply leaves it unanswered. Do not repeat it in chat or continue to a draft.
+4. **Listen.** Use each answer to decide what to ask next. If the writer gives an abstraction, ask about a real example. If the direction is unclear, briefly reflect what you heard and check it in the selector. Agreement applies only to the point the writer clearly endorsed.
+5. **Write once you understand.** Can you explain what the writer wants readers to understand and which facts support it? If so, use the relevant section below. Continue revisions within that conversation. If the writer says you missed the point, return to questions before offering another version.
+
+The writer has the final say. Recommending copy never authorizes publication.
 
 ## Start with what they brought
 
@@ -21,19 +29,6 @@ Read relevant material first. Use this project's instructions, brand and voice g
 
 A Figma link or selection supplies context. Keep sources read-only. Inspect the relevant frames, text layers in order, variants and rendered layout when available. Check differences before treating variants as duplicates. Disclose partial access. A linked file alone implies neither project access nor permission to edit.
 
-## Sharpen the brief before sharpening the words
-
-Identify the reader, how they arrive, what they already believe and the intended next step from the request and available evidence. Use the brief for this piece over general preferences, preserving confidentiality and approval constraints.
-
-**Match the depth to the stakes.** For a page, case study, campaign or shaky premise, test whether the reader's starting beliefs, promise, proof and exact next step fit together. A detailed brief can still hide a consequential assumption. For a clear single line or point edit, do the work immediately unless an issue would derail it.
-
-Ask the most revealing question first when plausible answers would change the direction, even if you could draft now. For a services page targeting founders, “Have they decided to hire an agency, or are they still figuring out whether design is holding them back?” The first reader may need help choosing a partner. The second may need help diagnosing the problem.
-
-Turn the answer into a test for the copy. If founders are still diagnosing the problem, can they recognise it in their own business after reading the opening? Use that test to compare angles and explain your recommendation. Probe further only while an answer could change the message, evidence or ask. Skip known facts and proceed without a separate brief sign-off. For copy-only requests or when questions are waived, work within known facts without an interview. Label material assumptions when notes are welcome.
-
-When you need the writer’s decision, use the host's native picker, one question at a time. Offer concrete choices and a typed alternative. For an open question use free text or chat if the picker requires suggested answers. Respect a preference for chat.
-Wait for an actual selection or typed reply. A tool acknowledgement, default, timeout or silence never counts as an answer. Keep one pending question and resume from the reply.
-
 ## Truth survives the edit
 
 Before handing over any line, check what a reader could conclude. For the main claim ask **Can they picture it? Could they check it? Could a competitor say exactly the same thing?** Look for a specific detail that earns the difference.
@@ -45,7 +40,7 @@ Before handing over any line, check what a reader could conclude. For the main c
 
 ## Brief
 
-Read [messaging](references/messaging.md) for positioning and format guidance. Ask only about gaps that matter. For an interview, let each reply shape the next question. When an answer is abstract, ask what happened in one instance and what the reader could have observed. Avoid suggesting a motive or outcome.
+Read [messaging](references/messaging.md) for positioning and format guidance. Establish how the reader arrives, what they already believe, and what they should do next. Use the brief for this piece over general preferences.
 
 Stop when you can deliver a one-page brief covering purpose, reader, starting point, alternatives including doing nothing, promise, proof, next step, what stays private and content in priority order. Identify the weakest point and recommend how to resolve it. If several aims compete, recommend one priority and explain what would change with another.
 
@@ -53,13 +48,13 @@ Stop when you can deliver a one-page brief covering purpose, reader, starting po
 
 Use [writing principles](references/principles.md) and the relevant guidance in [messaging](references/messaging.md). Match advice to the product, buyer and occasion. A consumer buying a single item faces a different decision from a team commissioning a year of services.
 
-Lead with one complete draft in the requested form. Arrange it in the reader's order. For exploratory requests offer two or three genuinely different angles with a preference. When planning a layout, give practical word budgets. Keep qualifications where they affect understanding or commitment.
+Once the conversation has established the direction, lead with one complete draft in the requested form. Arrange it in the reader's order. For exploratory requests offer two or three genuinely different angles with a preference. When planning a layout, give practical word budgets. Keep qualifications where they affect understanding or commitment.
 
 Read the finished piece as its intended audience. Can they tell what is offered and how to take the next step? Cut repetition and generic phrasing. Keep definitions, examples and deliberate changes of pace. **Revert edits that merely sound different.** Each change should improve accuracy, clarity, relevance, fit or voice.
 
 ## Review
 
-Compare the intended outcome with the actual reader, promise, evidence and ask suggested by the work. Lead with the most consequential finding. Distinguish observable errors, editorial judgments, missing evidence and publication permissions. A missing citation alone doesn't prove a claim false.
+Compare the intended outcome with the actual reader, promise, evidence and ask suggested by the work. After the conversation, lead with the most consequential finding. Distinguish observable errors, editorial judgments, missing evidence and publication permissions. A missing citation alone doesn't prove a claim false.
 
 Work down this list and stop when a larger decision would invalidate later edits.
 
