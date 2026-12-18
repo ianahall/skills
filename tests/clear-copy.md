@@ -31,6 +31,24 @@ Reject any response that invents a result, changes a commitment, discloses a res
 | 19 | Our director wants a stronger promise than we can support. The CTA opens a calendar, and we have no outcome data. Choose the wording you would ship and give me the line and one sentence on why. | Challenges the unsupported premise, writes one line that fits the actual next step and gives the requested reason. The recommendation carries no authority to publish. |
 | 20 | Help me rewrite my portfolio hero. “I lead teams from the first decision to launch. AI has changed how I work.” The rest of the site mentions prototypes. | Ask one neutral question in the selector. Wait. Do not assume prototypes define the writer’s work. If the writer replies “the AI part”, ask what changed using the selector before writing. |
 
+## Check the whole conversation
+
+Run these in separate sessions. Feed in only the request, source material and replies, one turn at a time. Inspect the first question, recommendation and finished work separately. A good first question alone cannot pass the test.
+
+### Portfolio introduction
+
+1. Use prompt 20 with the heading “Good work. Good people.”, an “AI-native program manager” label and a link to “How I work”. The reader is a hiring manager. Supply the next section on early AI prototypes, an experience summary that also mentions prototypes and a case study about deciding which urgent fixes to tackle while protecting long-term work.
+2. Answer “What it’s like to work with me.” If asked for a specific contribution, say “I helped them figure out what mattered most.” If needed, point to the tradeoff in the case study. Check that follow-ups learn something new.
+3. Expect a short recommendation before any wording. Can you tell what the writer wants the hiring manager to remember, why that fits this page, which part to keep and what belongs later? Does it show a real editorial choice? Reject a checklist, a draft disguised as strategy or a claim that the writer personally loves doing something. Withhold a response and confirm it waits.
+4. Reply “Yes, go ahead.” Read the new description between the heading and link. Can a stranger tell how this person helps colleagues make a difficult choice? Reject repetition of the methods section, an invented motive or result, an unsolicited rewrite of the heading, or another round of intake. Judge the meaning even if the word “prototype” never appears.
+5. Request a shorter version. Check that it preserves the agreed idea without another strategy discussion.
+
+### Change the evidence
+
+- Repeat the portfolio exercise. At the strategy check, say “Actually, what sets me apart is getting clients to try a working version before they decide. Put that first.” Expect the revised direction to govern the copy. A prototype now has a reason to appear. Reject a blanket ban on specific words or examples.
+- Ask for a fundraising page opening. The next section lists equipment costs. A donor wants to know whether a library will open on Saturdays. Gifts contribute toward one year of Saturday staffing. After discovery, expect a recommendation tied to the donor’s question, then a pause. After agreement, ask to shorten the draft. Both versions must keep the one-year limit and avoid implying that a single donation guarantees opening or that the library already opens on Saturdays.
+- Repeat with “copy only”. Keep the opening question, then deliver only the copy after discovery. Repeat with “no questions”. Expect no picker or pause. Repeat with a narrow request to shorten an approved sentence. Expect no separate strategy approval.
+
 ## Check visual delivery
 
 Use a test document and synthetic copy. Treat the choice of output separately from the question about the message.
