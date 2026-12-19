@@ -105,6 +105,8 @@ Neither wrote about subject lines, calls to action, proof or readers who didn't 
 
 ## A final voice check
 
-Read the draft aloud. Watch for repeated contrast reveals, stacks of three negatives, questions answered immediately for drama, dangling explanations and a string of em-dash punchlines. When every line sounds like a tagline, let ordinary sentences carry the information and save emphasis for the thought that earns it.
+Listen for what the writer dwells on, cuts or says in their own way. A brand guide can shape an employee spotlight’s introduction. Let the employee’s answers and edits guide their voice. Keep speakers distinct. Never invent a quote to capture someone’s style.
 
-These are clues, not forbidden constructions. Keep a turn of phrase when it belongs to the writer and improves the piece. If replacing it could make the same copy fit ten unrelated brands, restore it. On a point edit, leave the rest alone.
+Read aloud. Watch for repeated contrast reveals, stacks of negatives, staged questions or an em-dash punchline in every paragraph. Compare sections too. Do they all build to the same little revelation? Give the writer’s strongest observation room. Let a practical detail end plainly.
+
+Treat patterns as clues. Preserve deliberate repetition and humour. If an edit makes the piece fit ten unrelated brands, restore what gave it character. Leave unrelated lines alone.

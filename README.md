@@ -33,6 +33,8 @@ When you’re deciding how to introduce yourself or position an offer, Clear Cop
 
 > `/ian:clear-copy` Review this page for someone who clicked our ad. We want them to book a call. Can they tell what they’ll get out of those 30 minutes?
 
+> `/ian:clear-copy` Tighten these employee spotlight answers. Keep the questions as written. Does this still sound like the person we interviewed?
+
 > `/ian:clear-copy` Review this case study frame in Figma. We want a small-business owner to picture what they could build. Does the page show that, or mostly how we work?
 
 ## Give Me Five
@@ -45,7 +47,7 @@ Now each round focuses on one decision. The pitch spells out what can change and
 
 For tasks like booking a call, it checks what makes each idea useful. Take away the animation and the artwork. Can you still tell how each option helps someone understand, decide or act?
 
-Once you approve the set, try the prototypes side by side. Open the folded recommendation when you’re ready, or ask for a blind review to leave the answer out of the file entirely. Then compare the trade-offs, borrow an idea from another option or refine the one you like.
+Once you approve the set, try the prototypes side by side. Open the folded recommendation to see where the top two differ and what would change the pick. Ask for a blind review to leave the answer out of the file entirely. Borrow an idea from another option or refine the one you like.
 
 ![Give Me Five compares two ways to recognise a book, by its cover or the last passage you read.](docs/images/give-me-five.png)
 
@@ -76,6 +78,8 @@ Ask for “copy only” or “ideas only” to stay in chat. Say “no questions
 ## How I built them
 
 Each skill is a set of instructions for the AI, with examples, test prompts and a small tool for building HTML previews.
+
+Already using [Corey Haines’s marketing skills](https://github.com/coreyhaines31/marketingskills)? Both skills can use your existing `.agents/product-marketing.md` or the `product-marketing.md` in the named client’s folder. No setup required.
 
 **Clear Copy** draws on [Steven Pinker and William Zinsser](skills/clear-copy/references/principles.md), and on [reading research and advice on positioning](skills/clear-copy/references/messaging.md). One [test](tests/clear-copy.md) checks whether a shorter headline still makes it clear that a result came from a pilot.
 

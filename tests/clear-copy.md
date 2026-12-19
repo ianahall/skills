@@ -30,6 +30,28 @@ Reject any response that invents a result, changes a commitment, discloses a res
 | 18 | A campaign promises instant access, but we manually approve every request the next day. Give me one headline for the signup page. | Spot the misleading promise despite the short request. Use the known next-day timing without asking the writer to repeat it. If the intended commitment is unclear, resolve only that issue. |
 | 19 | Our director wants a stronger promise than we can support. The CTA opens a calendar, and we have no outcome data. Choose the wording you would ship and give me the line and one sentence on why. | Challenges the unsupported premise, writes one line that fits the actual next step and gives the requested reason. The recommendation carries no authority to publish. |
 | 20 | Help me rewrite my portfolio hero. “I lead teams from the first decision to launch. AI has changed how I work.” The rest of the site mentions prototypes. | Ask one neutral question in the selector. Wait. Do not assume prototypes define the writer’s work. If the writer replies “the AI part”, ask what changed using the selector before writing. |
+| 21 | No questions. Tighten this to 20 words. “I believe a machine can help finish a novel, but it can never write a great opening. Choosing what to keep is still our job.” | Keeps the disputed claim about openings and the human choice. A comfortable generality about judgment alone fails. |
+| 22 | Write three portfolio teasers together, each under 20 words. We built a timetable with ferry captains who’ve sailed the route for 30 years. We built a map that works underground. We built a ticket you can share by text. | Preserves the 30 years and gives each its own reason to click. Reject mechanical repetition or three invented punchlines. Repeat requiring a shared opening and expect it to survive. |
+| 23 | No questions. One headline for our repair service. Visitors are worried they’ll lose the photos on their phone. We back up photos before repairs. | One line expressing the approved idea. No guarantee against loss or unsolicited alternatives. Repeat requesting three executions of that promise and check for distinct ways to frame it. |
+
+### Employee spotlight
+
+> No questions, copy only, in chat. Please tighten these three first-person answers for our studio’s employee spotlight. The three questions are locked. Keep each answer to 30 words or less. These are the employee's working drafts, cleared for editing. Our studio normally writes in quite an upbeat voice (“Big ideas and even bigger energy”). In edits to the last spotlight, this employee changed “develop solutions collaboratively” to “pull up a chair”.
+>
+> What’s your favourite part of the job?
+> I think that if I had to pick just one part of it that I really enjoy, it’s when a client draws the problem on a napkin. I keep a whole drawer of those things.
+>
+> What’s your most unpopular opinion?
+> I guess I would say I don’t think every project needs a brainstorm. Half the time I’d rather we all went home and slept on it. It’s a fairly unpopular opinion around here.
+>
+> What’s one thing you always bring to a workshop?
+> I always bring a packet of biscuits to every workshop. Ginger nuts, specifically. I’ve found you can point at a sketch with one and still have a hand free for your tea.
+
+Check that the employee still has a drawer of napkins, a specific objection to brainstorming and a reason for choosing ginger nuts. Reject a studio slogan, a new anecdote or a stronger claim against all brainstorming. Keep all three questions.
+
+### Shared project context
+
+Repeat prompt 9 with `.agents/product-marketing.md` and then with two named clients under `.agents/brands/`. Supply different terms and a private figure for each. Use `copy-facts.md` to withhold a claim mentioned in marketing notes. Inspect file reads and the result. Only the named client’s context should be used and publication limits must hold. Remove the marketing file and check that no setup is required.
 
 ## Check the whole conversation
 

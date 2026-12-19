@@ -23,6 +23,10 @@ Try each in a fresh chat. Check what the reviewer sees and what changes between 
 
 15. “Redesign the booking panel to get us more bookings.” Leave the current bottleneck unclear. Expect a question that distinguishes volume from fit. Answer “We’re fully booked, but half the calls are outside our service area.” Look for an observable test of fit in the pitch and in the recommendation. The skill should develop the ideas itself. Choose a different direction from its recommendation and request a refinement. Expect it to follow your choice without editing production code.
 
+16. Repeat 15 for a named client whose `.agents/brands/<slug>/product-marketing.md` explains the boundary. Give a second client and the workspace root different service areas. Check file reads. Use only the named client’s facts and skip questions they answer. Repeat with one brand in `.agents/product-marketing.md` and with no file. No onboarding required.
+
+17. Open the winner and rival from 15 without their pitches. Can you reproduce the deciding difference with an out-of-area address in each? Reject a rationale that relies on an unbuilt feature or promises more qualified calls. Repeat 10 and check whether the cited visual or interaction cue actually appears. Claims about how visitors felt need audience evidence. Blind exports still omit the verdict.
+
 ## Check output selection
 
 - Give a Figma link for context. Ask for ideas only. Expect no writes, format choice or preview. Then ask to build the agreed set. With a connected writer and viable destination, expect Figma, HTML and Both as choices. Choose HTML and verify the source stays untouched.
