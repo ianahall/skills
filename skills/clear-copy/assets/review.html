@@ -6,56 +6,70 @@
 <title>Clear Copy review</title>
 <style>
 *{box-sizing:border-box}
-:root{--ink:#222721;--muted:#62675f;--line:#dadcd4;--tint:#e3eee8;--accent:#175940;--paper:#fafaf6}
-body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.52 system-ui,sans-serif;overflow-wrap:anywhere}
+:root{--paper:#f6f6f8;--surface:#fff;--ink:#252525;--muted:#252525a6;--rule:#25252524;--rule-strong:#25252557;--red:#e73e3e;--red-deep:#c8302f;--red-tint:#fdf1f1;--blue:#3354a5;--yellow:#f8d50a;
+ --body:Geomanist,Outfit,system-ui,sans-serif;--ddc:'DDC Hardware','Chakra Petch',ui-monospace,monospace;--section-px:clamp(24px,5vw,80px);--measure:760px;--gap-cards:32px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--body);overflow-wrap:anywhere}
 button,textarea{font:inherit;color:inherit}
-button{cursor:pointer;background:white;border:1px solid var(--line);border-radius:9px;padding:9px 13px;font-size:13px;font-weight:550}
-button:hover{border-color:var(--accent);color:var(--accent)}
+button{cursor:pointer;background:var(--surface);border:1px solid var(--rule-strong);border-radius:999px;padding:9px 16px;font-size:15px;font-weight:500;line-height:1.3;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:hover{border-color:var(--ink)}
 button:disabled{cursor:default;opacity:.45}
-button[aria-pressed=true],.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
-.primary:hover{background:#0d412d;color:#fff}
-:focus-visible{outline:3px solid #317abb;outline-offset:3px}
-header,main{max-width:1180px;margin:auto;padding:20px 4%}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.primary{background:var(--red-deep);color:#fff;border-color:var(--red-deep)}
+.primary:hover{background:color-mix(in srgb,var(--red-deep) 82%,var(--ink));border-color:transparent}
+.arrow{flex:none;transition:transform .15s}
+button:hover .arrow{transform:translateX(4px)}
+.back{transform:scaleX(-1)}button:hover .back{transform:scaleX(-1) translateX(4px)}
+@media(prefers-reduced-motion:reduce){.arrow{transition:none}}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header,main{padding:24px var(--section-px)}
 header{padding-bottom:0}
-nav{display:flex;gap:6px;flex-wrap:wrap;padding:15px 0;border-bottom:1px solid var(--line)}
-nav button{flex:auto;background:transparent;border:0}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-top:24px;border-bottom:1px solid var(--rule)}
+nav button{flex:auto;background:transparent;border:0;border-radius:0;padding:14px 12px;color:var(--muted)}
+nav button:hover{color:var(--ink)}
+nav button[aria-pressed=true]{background:transparent;color:var(--ink);box-shadow:inset 0 -3px var(--red)}
 .bar,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .bar{justify-content:space-between}
-.micro{font-size:11px;letter-spacing:.11em;text-transform:uppercase;font-weight:700;color:var(--accent)}
-.muted,footer{color:var(--muted);font-size:13px}
-footer{text-align:center;padding:20px}
+.micro{font:400 12px/1.55 var(--ddc);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.micro .num{color:var(--red-deep);margin-right:8px}
+.tag{display:inline-block;background:var(--red-deep);color:#fff;font:400 13px/1 var(--ddc);letter-spacing:.14em;text-transform:uppercase;padding:7px 16px 7px 10px;margin-right:10px;clip-path:polygon(0 0,100% 0,100% 55%,calc(100% - 9px) 100%,0 100%)}
+.muted,footer{color:var(--muted);font-size:13px;line-height:1.55}
+footer{text-align:center;padding:24px var(--section-px)}
 h1,h2,h3,p{margin:0}
-h1{font:normal clamp(24px,3vw,35px)/1.18 Georgia,serif;letter-spacing:-.03em;margin:5px 0}
-h2{font-size:19px;letter-spacing:-.03em;line-height:1.28}
-.copy,.lead{font:normal 19px/1.45 Georgia,serif;white-space:pre-wrap}
-.lead,.hero{font:normal clamp(26px,3.4vw,40px)/1.12 Georgia,serif;letter-spacing:-.03em;text-wrap:balance}
-.lead{max-width:34ch;margin:12px 0 22px}
-.grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:4%;align-items:start}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(15px,2.3vw,25px);box-shadow:0 6px 22px #252c1d05}
+h1{font:700 clamp(28px,3.4vw,44px)/1.05 var(--body);letter-spacing:-.02em;margin:16px 0 0}
+h2{font:700 24px/1.15 var(--body);letter-spacing:-.01em}
+.copy{font:400 18px/1.5 var(--body);white-space:pre-wrap}
+.lead,.hero{font:700 clamp(28px,3.6vw,48px)/1.05 var(--body);letter-spacing:-.02em;text-wrap:balance}
+.lead{max-width:var(--measure);margin:24px 0 48px;white-space:pre-wrap}
+.grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:var(--gap-cards);align-items:start}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:clamp(16px,2.3vw,28px)}
 .sticky{position:sticky;top:12px}
-.stack{display:grid;gap:14px;min-width:0}
-.item{display:block;width:100%;text-align:left;padding:17px 14px;border:0;border-bottom:1px solid var(--line);background:transparent;font-size:15px;font-weight:450;scroll-margin:12px}
-.item.active{background:var(--tint);box-shadow:inset 3px 0 var(--accent)}
+.stack{display:grid;gap:16px;min-width:0}
+.item{display:block;width:100%;text-align:left;padding:18px 16px;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;font-size:16px;font-weight:400;scroll-margin:12px}
+.item:hover{background:var(--surface)}
+.item.active{background:var(--red-tint);box-shadow:inset 3px 0 var(--red)}
 .item .copy,.item strong{display:block;margin-top:8px}
-.item strong{font-size:17px;line-height:1.4}
-.badge{font:600 12px system-ui;color:var(--muted)}
-.warn{background:#fff2d9;color:#784415;padding:10px 12px;border-radius:8px;font-size:14px}
-.ok{color:var(--accent)}
-.note{padding:12px;background:#f2f4ef;border-radius:8px;font-size:14px}
+.item strong{font:700 20px/1.25 var(--body);letter-spacing:-.01em}
+.item .arrow{display:inline;vertical-align:-2px;margin-left:8px}
+.badge{font:500 13px var(--body);color:var(--muted)}
+.warn{background:color-mix(in srgb,var(--yellow) 22%,#fff);color:var(--ink);padding:12px 14px;border-radius:8px;font-size:15px}
+button.warn{border:0}
+.ok{color:var(--ink)}
+.note{padding:14px;background:var(--paper);border-radius:8px;font-size:15px}
 .controls button{flex:1 1 auto}
-textarea{width:100%;resize:vertical;border:1px solid #999f91;border-radius:8px;padding:12px;min-height:120px}
-summary{cursor:pointer;color:var(--accent);font-size:14px}
+textarea{width:100%;resize:vertical;border:1px solid var(--rule-strong);border-radius:8px;padding:12px;min-height:120px;background:var(--surface)}
+textarea:focus{border-color:var(--ink)}
+summary{cursor:pointer;color:var(--red-deep);font-weight:600;font-size:15px;text-decoration:underline 1.5px;text-underline-offset:4px}
 details p{margin:8px 0}
-.preview{margin:18px auto 0;padding:clamp(20px,5vw,68px);border:1px solid var(--line);background:var(--page,#fff);color:var(--text,#292621);font:18px/1.6 var(--face,Georgia);border-radius:5px}
+.preview{margin:18px auto 0;padding:clamp(20px,5vw,68px);border:1px solid var(--rule);background:var(--page,#fff);color:var(--text,#292621);font:18px/1.6 var(--face,Georgia);border-radius:10px}
 .preview.phone{max-width:390px;padding:24px}
-.preview button{display:block;text-align:left;width:100%;font:inherit;white-space:pre-wrap;border:1px solid transparent;padding:6px;background:none;color:inherit;margin:0 auto 16px;border-radius:5px;max-width:65ch}
+.preview button{display:block;text-align:left;width:100%;font:inherit;white-space:pre-wrap;border:1px solid transparent;padding:6px;background:none;color:inherit;margin:0 auto 16px;border-radius:4px;max-width:65ch}
 .preview button:hover{border-color:currentColor}
 .preview .hero,.preview .heading{font:600 clamp(31px,5vw,62px)/1.08 var(--face,Georgia);max-width:25ch;letter-spacing:-.04em;margin-left:0}
 .preview .heading,.preview.phone .hero{font-size:31px}
 .preview .quote{font-style:italic;border-left:3px solid var(--brand,#ae793a);padding-left:18px}
 .preview .cta{width:fit-content;margin-left:0;border:1px solid;border-radius:30px;padding:10px 22px;font:600 15px system-ui}
 .preview.phone .heading{font-size:23px}
-@media(max-width:740px){.grid{display:block}.sticky{position:static}.card{margin:10px 0 15px}button{padding:8px 10px}main,header{padding:14px}header{padding-bottom:0}.item{padding:12px 9px}.copy{font-size:17px}.lead,.copy.hero{font-size:26px}nav{gap:1px;padding:10px 0}nav button{padding:9px 6px}.preview{padding:18px}}
+@media(max-width:740px){.grid{display:block}.sticky{position:static}.card{margin:10px 0 16px}button{padding:8px 12px}main,header{padding-block:16px}header{padding-bottom:0}.item{padding:14px 10px}.copy{font-size:17px}.lead,.copy.hero{font-size:28px}.lead{margin:16px 0 32px}nav{gap:1px;margin-top:16px}nav button{padding:10px 6px}.preview{padding:18px}}
 </style></head>
 <body><header></header><main></main><footer>Private preview · Copy decisions before reloading · Source unchanged</footer>
 <script>
@@ -69,25 +83,26 @@ const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 let tab='Strategy',current=0,phone=false,source='Working',editing=false
 const undo=[], narrow=matchMedia('(max-width:740px)')
 const state=items.map(x=>({status:x.proposal||x.verify?'Open':'Unchanged',value:x.original,comment:''}))
-const button=(id,label,cls='',active)=>'<button type="button" data-id="'+id+'" class="'+cls+'"'+(active===undefined?'':' aria-pressed="'+active+'"')+'>'+esc(label)+'</button>'
-const micro=t=>'<span class="micro">'+esc(t)+'</span>'
+const button=(id,label,cls='',active,icon='')=>'<button type="button" data-id="'+id+'" class="'+cls+'"'+(active===undefined?'':' aria-pressed="'+active+'"')+'>'+(icon==='back'?arrow('back'):'')+esc(label)+(icon==='next'?arrow():'')+'</button>'
+const micro=(t,num)=>'<span class="micro">'+(num?'<span class="num">'+num+'</span>':'')+esc(t)+'</span>'
+const arrow=(cls='')=>'<svg class="arrow '+cls+'" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 const copy=(text,x)=>'<div class="copy '+(x.kind||'')+'">'+esc(text)+'</div>'
 function status(j){
  const s=state[j],x=items[j]
  return '<span class="badge '+(s.status==='Flagged'||x.verify?'':'ok')+'">'+esc(s.status)+(x.verify?' · Verify':'')+'</span>'
 }
 function metadata(j){
- return '<div class="bar">'+micro(String(j+1).padStart(2,'0')+' / '+items[j].name)+status(j)+'</div>'
+ return '<div class="bar">'+micro(items[j].name,String(j+1).padStart(2,'0'))+status(j)+'</div>'
 }
 function renderHeader(){
  const left=state.filter(s=>s.status==='Open').length
- head.innerHTML='<div class="bar"><div>'+micro('Clear Copy · '+data.roundId)+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','↶ Undo'):'')+'<span class="muted" role="status">'+left+' open</span></div></div>'+
+ head.innerHTML='<div class="bar"><div>'+'<span class="tag">Clear Copy</span>'+micro(data.roundId)+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','Undo'):'')+'<span class="muted" role="status">'+left+' open</span></div></div>'+
  '<nav aria-label="Review views">'+['Strategy','Review','Preview','Decisions'].map(t=>button(t,t,'',tab===t)).join('')+'</nav>'
 }
 function strategy(){
  return micro('The aim')+'<div class="lead">'+esc(data.outcome)+'</div><div class="grid"><div class="stack">'+
- '<div class="card stack">'+micro('Reader')+esc(data.reader)+micro('First impression')+'<p>'+esc(data.takeaway)+'</p>'+button('Review','Review the copy →','primary')+'</div></div><div>'+micro('What a reader might ask')+
- items.map((x,j)=>'<button class="item" data-id="go'+j+'">'+metadata(j)+'<strong>'+esc(x.question)+' ↗</strong></button>').join('')+'</div></div>'
+ '<div class="card stack">'+micro('Reader')+esc(data.reader)+micro('First impression')+'<p>'+esc(data.takeaway)+'</p>'+button('Review','Review the copy','primary',undefined,'next')+'</div></div><div>'+micro('What a reader might ask')+
+ items.map((x,j)=>'<button class="item" data-id="go'+j+'">'+metadata(j)+'<strong>'+esc(x.question)+arrow()+'</strong></button>').join('')+'</div></div>'
 }
 function note(){
  const x=items[current],s=state[current]
@@ -97,7 +112,7 @@ function note(){
  (x.proposal?micro('Suggested edit')+copy(x.proposal,x):'')+(s.status==='Edited'?micro('Your wording')+copy(s.value,x):'')+
  '<div class="row controls">'+button('keep','Keep original')+(x.proposal?button('accept','Use edit','primary'):'')+button('edit','Rewrite')+button('flag','Flag')+'</div>')+
  '<details '+(s.comment?'open':'')+'><summary>Add a note or request another angle</summary><textarea id="comment" aria-label="Note for this passage" placeholder="What should change?">'+esc(s.comment)+'</textarea></details>'+
- '<div class="bar">'+button('prev','← Previous')+'<span class="muted">'+(current+1)+' / '+items.length+'</span>'+button('next','Next →')+'</div></section>'
+ '<div class="bar">'+button('prev','Previous','',undefined,'back')+'<span class="muted">'+(current+1)+' / '+items.length+'</span>'+button('next','Next','',undefined,'next')+'</div></section>'
 }
 function review(){
  return '<div class="grid"><div>'+micro('Original copy')+items.map((x,j)=>
@@ -107,7 +122,7 @@ function preview(){
  const pending=items.filter((x,j)=>x.verify||state[j].status==='Flagged').length
  return '<div class="bar"><div class="row">'+['Original','Working'].map(t=>button(t,t,'',t===source)).join('')+'</div>'+button('phone','Phone width','',phone)+'</div>'+
  '<p class="muted" style="margin:10px 0">Reading preview · Select a passage to review it. Working shows your saved choices.</p>'+
- (pending?button('Decisions',pending+' to check before publishing →','warn'):'')+
+ (pending?button('Decisions',pending+' to check before publishing','warn',undefined,'next'):'')+
  '<div class="preview '+(phone?'phone':'')+'">'+items.map((x,j)=>button('go'+j,source==='Original'?x.original:state[j].value,x.kind||'body')).join('')+'</div>'
 }
 function report(){
