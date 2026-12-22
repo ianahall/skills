@@ -81,7 +81,7 @@ Each skill is a set of instructions for the AI, with examples, test prompts and 
 
 Already using [Corey Haines’s marketing skills](https://github.com/coreyhaines31/marketingskills)? Both skills can use your existing `.agents/product-marketing.md` or the `product-marketing.md` in the named client’s folder. No setup required.
 
-**Clear Copy** draws on [Steven Pinker and William Zinsser](skills/clear-copy/references/principles.md), and on [reading research and advice on positioning](skills/clear-copy/references/messaging.md). One [test](tests/clear-copy.md) checks whether a shorter headline still makes it clear that a result came from a pilot.
+**Clear Copy** draws on [Steven Pinker and William Zinsser](skills/clear-copy/references/principles.md), on [reading research and advice on positioning](skills/clear-copy/references/messaging.md), and on [Felix Rieseberg’s advice](https://felixrieseberg.com/the-slop-machine-is-a-great-editor/) to play ideas back and read like a first reader. One [test](tests/clear-copy.md) checks whether a shorter headline still makes it clear that a result came from a pilot.
 
 **Give Me Five** takes inspiration from [gstack’s Design Shotgun](https://github.com/garrytan/gstack) and borrows anti-default checks from [antialgorithm](https://github.com/mankidev/antialgorithm). I turned the problems I ran into on the services page into [tests for keeping the ideas focused and easy to compare](tests/give-me-five.md).
 

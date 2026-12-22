@@ -93,6 +93,15 @@ Keep what is already vivid. "The pilot sat unused for months" has a scene in it;
 
 Pinker's account: LLM prose is clear, orderly and free of jargon, and generic, because it averages what has already been written. He also notes machine text has no traceable source and no author standing behind it. So the test for an AI draft is not whether it reads well. It is whether anything in it is specific, first-hand and checkable. Those details come from the person, which is why you ask.
 
+## From Felix Rieseberg
+
+From [“The slop machine is a great editor”](https://felixrieseberg.com/the-slop-machine-is-a-great-editor/) (2026). Rieseberg argues models are better editors than authors, and that most of the quality comes from clarifying the thinking before any prose.
+
+- **Play the idea back.** Restating the writer’s point in your own words helps them see what they’re actually saying. Do it before recommending a direction.
+- **Read like a first reader.** Ask where you got lost, what you think is being claimed and which paragraph you’d skip. A reader without the brief answers more honestly than one who helped write it.
+
+Not adopted: his advice that the writer drafts first and the model only edits. Clear Copy drafts so the writer can delegate, and relies on discovery for the thinking he wants the draft to do.
+
 ## Not adopted
 
 - "Cut adjectives and adverbs" as a general rule. Linguists have shown it doesn't describe good prose, Zinsser's included. Cut the word that repeats what is already there.
