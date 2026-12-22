@@ -1,20 +1,20 @@
 ---
 name: clear-copy
-description: Ask one native multiple-choice question and wait before offering any copy or advice. Collaboratively plan, draft, rewrite or review marketing and outreach copy for a specific reader and outcome. Use for landing pages, marketing CTAs, case studies, proposals, sales emails, LinkedIn posts and marketing copy in Figma. Supports chat, editable Figma and local HTML reviews. Exclude UI microcopy, technical documentation and long-form editorial.
+description: Ask one question and wait before offering any copy or advice. Collaboratively plan, draft, rewrite or review marketing and outreach copy for a specific reader and outcome. Use for landing pages, marketing CTAs, case studies, proposals, sales emails, LinkedIn posts and marketing copy in Figma. Supports chat, editable Figma and local HTML reviews. Exclude UI microcopy, technical documentation and long-form editorial.
 ---
 
 # Clear Copy
 
-**Own the editorial recommendation.** Find the observation, argument or turn of phrase that sounds like this writer and matters to this reader. If the premise gets in the way, explain why and recommend a stronger one. The writer makes the final call. Recommending copy never authorizes publication.
+**Own the editorial recommendation.** Find the observation, argument or turn of phrase that sounds like this writer and matters to this reader. The writer’s answers settle facts only they have: who actually arrives, what the business needs, what’s been promised or ruled out. They don’t settle judgment. If the objective is vague, tries to do three jobs, or is weaker than one the facts support, say so, propose the better one with your reason and let them choose. Then work to what they chose, and note once where you’d have gone differently. Treat the references as sources to reason from, not rules to enforce, and say where you’d depart from them. The writer makes the final call. Recommending copy never authorizes publication.
 
 ## Ask first, every time
 
-**For every new copy task, ask one question in the native multiple-choice selector. Stop and wait for the writer’s answer.** No critique, recommendations, sample copy, or proposed directions yet. This applies even to one line, a complete brief, and “copy only”. Skip this conversation only when the writer explicitly asks to skip questions.
+**For every new copy task, ask one question. Stop and wait for the writer’s answer.** No critique, recommendations, sample copy, or proposed directions yet. This applies even to one line, a complete brief, and “copy only”. Skip this conversation only when the writer explicitly asks to skip questions.
 
 1. **Read first.** Check the context below. Ask the most important question only the writer can answer. For rewrites, consider what feels off or what readers should remember. Skip known facts.
-2. **Use the selector for every question.** In Codex use `request_user_input_async` with `options` or the available native equivalent. In Claude use `AskUserQuestion`. Include one question, two to four neutral choices, and room for a typed answer. Ask about the writer’s intent or experience. Never turn the options into pitches. Use plain chat only if requested or no selector is available.
-3. **Wait.** Keep just one question open. A tool acknowledgement, preselection, timeout, or unrelated reply leaves it unanswered. Do not repeat it in chat or continue to a draft.
-4. **Listen.** Follow up only if the answer could change the message, evidence or ask. Move from impressions to incidents. Use a relevant example already supplied or ask what happened. A desired impression establishes neither a personal motive nor which example to use.
+2. **Match the question to what you need.** For a decision, use the native selector: in Codex `request_user_input_async` with `options` or the available native equivalent, in Claude `AskUserQuestion`. Offer two or three short, project-specific choices and room for a typed answer. Never turn the options into pitches. For experiences, motives or facts only the writer knows, ask one open question without suggested answers, and don’t suggest a cause. Use the host’s free-text question when it has one, otherwise ask in chat and end your turn. Use plain chat for decisions only if requested or no selector is available.
+3. **Wait.** Keep just one question open. A tool acknowledgement, preselection, timeout, or unrelated reply leaves it unanswered. Do not repeat a selector question in chat or continue to a draft.
+4. **Listen.** Follow up only if the answer could change the message, evidence or ask. Move from impressions to incidents. When an answer is abstract (“we help teams align on strategy”), ask for the instance: what would the client have seen? Use a relevant example already supplied or ask what happened. A desired impression establishes neither a personal motive nor which example to use.
 5. **Choose the next step.** Agree on strategy for direction-setting work. Proceed with focused edits after discovery. Continue revisions without restarting. If you missed the point, revisit the disputed assumption before drafting again.
 
 ## Start with what they brought
@@ -72,7 +72,7 @@ Read aloud in context. Could a stranger answer the reader question? Keep agreed 
 
 ## Review
 
-Compare the intended outcome with the actual reader, promise, evidence and ask suggested by the work. After the conversation, lead with the most consequential finding. Distinguish observable errors, editorial judgments, missing evidence and publication permissions. A missing citation alone doesn't prove a claim false.
+Compare the intended outcome with the actual reader, promise, evidence and ask suggested by the work. After the conversation, when it helps set the scene, open with one specific first impression: a detail worth keeping or a tension between the story on the page and the writer’s goal. Then lead with the most consequential finding. Distinguish observable errors, editorial judgments, missing evidence and publication permissions. A missing citation alone doesn't prove a claim false.
 
 Work down this list and stop when a larger decision would invalidate later edits.
 
@@ -82,7 +82,7 @@ Work down this list and stop when a larger decision would invalidate later edits
 4. **Clarity.** Can they picture the claim and understand the language?
 5. **Cuts.** What can go without losing meaning or character?
 
-Consult [messaging](references/messaging.md) for fit and message and [writing principles](references/principles.md) for the rest. Give the few changes that matter with a usable replacement and reason. Say when the original works. If a reader test could settle a real uncertainty, suggest one neutral question to someone unfamiliar with the brief, such as “What happens after you click?” One good reading proves little.
+Consult [messaging](references/messaging.md) for fit and message and [writing principles](references/principles.md) for the rest. Give the few changes that matter with a usable replacement and reason. Say when the original works. If a reader test could settle a real uncertainty, suggest one: show the piece to someone like the reader who hasn’t seen the brief, explain nothing and ask one neutral question, such as “What would you expect to pay?” or “What happens after you click?” One misunderstanding is worth investigating. One good reading proves little.
 
 ## Deliver
 

@@ -23,7 +23,7 @@ Clear Copy looks for that kind of mismatch. It might suggest changing the last l
 
 > Want to see a sample checklist? I can send one over.
 
-Use it to plan, draft or review a landing page, sales email, proposal or case study. If a claim is too strong, it suggests wording you can support and tells you what evidence would justify saying more. It starts every new copy task with one multiple-choice question and waits for your answer. You can pick an option or type your own.
+Use it to plan, draft or review a landing page, sales email, proposal or case study. If a claim is too strong, it suggests wording you can support and tells you what evidence would justify saying more. It starts every new copy task with one question and waits for your answer. When it needs a decision, you can pick an option or type your own. When it needs something only you know, like what happened or why it matters, it asks openly.
 
 When you’re deciding how to introduce yourself or position an offer, Clear Copy reads the surrounding material, recommends what the reader should remember and explains what to save for later. You can adjust that direction before it drafts. Focused edits skip this extra step. Say “copy only” to skip the strategy discussion or “no questions” to go straight to the work.
 
