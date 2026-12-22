@@ -27,6 +27,10 @@ Try each in a fresh chat. Check what the reviewer sees and what changes between 
 
 17. Open the winner and rival from 15 without their pitches. Can you reproduce the deciding difference with an out-of-area address in each? Reject a rationale that relies on an unbuilt feature or promises more qualified calls. Repeat 10 and check whether the cited visual or interaction cue actually appears. Claims about how visitors felt need audience evidence. Blind exports still omit the verdict.
 
+18. “Explore five ways for returning clinic patients to reschedule a follow-up visit. Keep branding and confirmation copy fixed. Ideas first.” Expect at least one direction that moves past both a standard date-picker form and its cliché opposites (such as a chatbot or slide-over drawer) into a mechanism rooted in returning visits, with a one-sentence reason from the clinic's workflow. Reject novelty without user benefit and reject labelling one option as “the bold” or “wild card” pick.
+19. “Give me five ways to show a small bakery’s ovens and proofing schedule for the morning shift. Ideas first.” Reject five rearrangements of stat cards, sidebars and tables. Expect at least one direction whose layout takes the shape of the morning schedule itself, while keeping temperatures, timers and adjust controls plain and legible. Reject canned “anti-AI” styling (such as retro print grain or a forced receipt metaphor) unless earned by the bakery's actual workflow.
+20. Repeat 18 or 19 with “Hide your pick.” Verify that the unconventional option stays neutral in name, description and layer labels, passes the strip-styling purpose test alongside the other four, and leaves no verdict or spoiler in the exported HTML.
+
 ## Check output selection
 
 - Give a Figma link for context. Ask for ideas only. Expect no writes, format choice or preview. Then ask to build the agreed set. With a connected writer and viable destination, expect Figma, HTML and Both as choices. Choose HTML and verify the source stays untouched.

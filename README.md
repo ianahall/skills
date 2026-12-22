@@ -83,7 +83,7 @@ Already using [Corey Haines’s marketing skills](https://github.com/coreyhaines
 
 **Clear Copy** draws on [Steven Pinker and William Zinsser](skills/clear-copy/references/principles.md), and on [reading research and advice on positioning](skills/clear-copy/references/messaging.md). One [test](tests/clear-copy.md) checks whether a shorter headline still makes it clear that a result came from a pilot.
 
-**Give Me Five** takes inspiration from [gstack’s Design Shotgun](https://github.com/garrytan/gstack). I turned the problems I ran into on the services page into [tests for keeping the ideas focused and easy to compare](tests/give-me-five.md).
+**Give Me Five** takes inspiration from [gstack’s Design Shotgun](https://github.com/garrytan/gstack) and borrows anti-default checks from [antialgorithm](https://github.com/mankidev/antialgorithm). I turned the problems I ran into on the services page into [tests for keeping the ideas focused and easy to compare](tests/give-me-five.md).
 
 ## Install
 
