@@ -38,6 +38,7 @@ h1,h2,h3,p{margin:0}
 h1{font:700 clamp(28px,3.4vw,44px)/1.05 var(--body);letter-spacing:-.02em;margin:16px 0 0}
 h2{font:700 24px/1.15 var(--body);letter-spacing:-.01em}
 .copy{font:400 18px/1.5 var(--body);white-space:pre-wrap}
+.copy.orig{font-size:15px;color:var(--muted)}
 .lead,.hero{font:700 clamp(28px,3.6vw,48px)/1.05 var(--body);letter-spacing:-.02em;text-wrap:balance}
 .lead{max-width:var(--measure);margin:24px 0 48px;white-space:pre-wrap}
 .grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:var(--gap-cards);align-items:start}
@@ -50,10 +51,12 @@ h2{font:700 24px/1.15 var(--body);letter-spacing:-.01em}
 .item .copy,.item strong{display:block;margin-top:8px}
 .item strong{font:700 20px/1.25 var(--body);letter-spacing:-.01em}
 .item .arrow{display:inline;vertical-align:-2px;margin-left:8px}
-.badge{font:500 13px var(--body);color:var(--muted)}
+.badge{font:600 12px/1.2 var(--body);padding:3px 9px;border-radius:999px;background:var(--paper);color:var(--muted);border:1px solid var(--rule)}
+.badge.done{background:var(--surface);color:var(--ink);border-color:var(--rule-strong)}
+.badge.verify{background:color-mix(in srgb,var(--yellow) 34%,#fff);color:var(--ink);border-color:color-mix(in srgb,var(--yellow) 65%,var(--ink))}
+.badge.flag{background:var(--red-tint);color:var(--red-deep);border-color:color-mix(in srgb,var(--red) 45%,#fff)}
 .warn{background:color-mix(in srgb,var(--yellow) 22%,#fff);color:var(--ink);padding:12px 14px;border-radius:8px;font-size:15px}
 button.warn{border:0}
-.ok{color:var(--ink)}
 .note{padding:14px;background:var(--paper);border-radius:8px;font-size:15px}
 .controls button{flex:1 1 auto}
 textarea{width:100%;resize:vertical;border:1px solid var(--rule-strong);border-radius:8px;padding:12px;min-height:120px;background:var(--surface)}
@@ -71,7 +74,7 @@ details p{margin:8px 0}
 .preview.phone .heading{font-size:23px}
 @media(max-width:740px){.grid{display:block}.sticky{position:static}.card{margin:10px 0 16px}button{padding:8px 12px}main,header{padding-block:16px}header{padding-bottom:0}.item{padding:14px 10px}.copy{font-size:17px}.lead,.copy.hero{font-size:28px}.lead{margin:16px 0 32px}nav{gap:1px;margin-top:16px}nav button{padding:10px 6px}.preview{padding:18px}}
 </style></head>
-<body><header></header><main></main><footer>Private preview · Copy decisions before reloading · Source unchanged</footer>
+<body><header></header><main></main><footer>Private preview · Copy decisions back to chat · Source unchanged</footer>
 <script>
 'use strict'
 const data=/*REVIEW_DATA*/, items=data.sections, theme=data.theme||{}
@@ -80,24 +83,40 @@ document.title=data.title+' · Clear Copy'
 for(const [k,v] of Object.entries({page:theme.paper,text:theme.ink,brand:theme.accent,face:theme.type==='sans'?'system-ui':'Georgia,serif'}))
  if(v) document.documentElement.style.setProperty('--'+k,v)
 const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
-let tab='Strategy',current=0,phone=false,source='Working',editing=false
-const undo=[], narrow=matchMedia('(max-width:740px)')
-const state=items.map(x=>({status:x.proposal||x.verify?'Open':'Unchanged',value:x.original,comment:''}))
+let tab='Review',current=0,phone=false,source='Working',editing=false,copyNotice=''
+const undo=[], narrow=matchMedia('(max-width:740px)'), storageKey='clear-copy:'+data.roundId
+const initialState=()=>items.map(x=>({status:x.proposal||x.verify?'Open':'Unchanged',value:x.original,comment:''}))
+let state=initialState()
+try{
+ const saved=JSON.parse(sessionStorage.getItem(storageKey)||'null')
+ if(Array.isArray(saved)&&saved.length===items.length&&saved.every(x=>x&&typeof x.status==='string'&&typeof x.value==='string'&&typeof x.comment==='string'))state=saved
+}catch{}
+function persist(){try{sessionStorage.setItem(storageKey,JSON.stringify(state))}catch{}}
+const firstOpen=state.findIndex(s=>s.status==='Open')
+if(firstOpen>0)current=firstOpen
 const button=(id,label,cls='',active,icon='')=>'<button type="button" data-id="'+id+'" class="'+cls+'"'+(active===undefined?'':' aria-pressed="'+active+'"')+'>'+(icon==='back'?arrow('back'):'')+esc(label)+(icon==='next'?arrow():'')+'</button>'
 const micro=(t,num)=>'<span class="micro">'+(num?'<span class="num">'+num+'</span>':'')+esc(t)+'</span>'
 const arrow=(cls='')=>'<svg class="arrow '+cls+'" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-const copy=(text,x)=>'<div class="copy '+(x.kind||'')+'">'+esc(text)+'</div>'
+const copy=(text,x,extra='')=>'<div class="copy '+(x.kind||'')+' '+extra+'">'+esc(text)+'</div>'
 function status(j){
  const s=state[j],x=items[j]
- return '<span class="badge '+(s.status==='Flagged'||x.verify?'':'ok')+'">'+esc(s.status)+(x.verify?' · Verify':'')+'</span>'
+ const cls=s.status==='Flagged'?'flag':x.verify?'verify':['Accepted','Edited','Original'].includes(s.status)?'done':''
+ return '<span class="badge '+cls+'">'+esc(s.status)+(x.verify?' · Verify':'')+'</span>'
 }
 function metadata(j){
  return '<div class="bar">'+micro(items[j].name,String(j+1).padStart(2,'0'))+status(j)+'</div>'
 }
+function nextOpenIndex(){
+ for(let step=1;step<items.length;step++){
+  const idx=(current+step)%items.length
+  if(state[idx].status==='Open')return idx
+ }
+ return -1
+}
 function renderHeader(){
  const left=state.filter(s=>s.status==='Open').length
- head.innerHTML='<div class="bar"><div>'+'<span class="tag">Clear Copy</span>'+micro(data.roundId)+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','Undo'):'')+'<span class="muted" role="status">'+left+' open</span></div></div>'+
- '<nav aria-label="Review views">'+['Strategy','Review','Preview','Decisions'].map(t=>button(t,t,'',tab===t)).join('')+'</nav>'
+ head.innerHTML='<div class="bar"><div>'+'<span class="tag">Clear Copy</span>'+micro(data.roundId)+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','Undo'):'')+'<span class="muted" role="status">'+(copyNotice||left+' open')+'</span>'+button('copy','Copy decisions','primary')+'</div></div>'+
+ '<nav aria-label="Review views">'+['Review','Strategy','Preview','Decisions'].map(t=>button(t,t,'',tab===t)).join('')+'</nav>'
 }
 function strategy(){
  return micro('The aim')+'<div class="lead">'+esc(data.outcome)+'</div><div class="grid"><div class="stack">'+
@@ -105,18 +124,19 @@ function strategy(){
  items.map((x,j)=>'<button class="item" data-id="go'+j+'">'+metadata(j)+'<strong>'+esc(x.question)+arrow()+'</strong></button>').join('')+'</div></div>'
 }
 function note(){
- const x=items[current],s=state[current]
+ const x=items[current],s=state[current],nextOpen=nextOpenIndex()
  return '<section class="card stack sticky" id="note">'+metadata(current)+'<h2>'+esc(x.question)+'</h2><div class="note">'+esc(x.reason)+'</div>'+
  (x.verify?'<div class="warn"><b>Check before publishing</b><br>'+esc(x.verify)+'</div>':'')+
+ (s.value!==x.original?micro('Original')+copy(x.original,x,'orig'):'')+
  (editing?'<label>Your wording<textarea id="words" rows="5">'+esc(s.status==='Edited'?s.value:x.proposal||s.value)+'</textarea></label><div class="row">'+button('save','Save wording','primary')+button('cancel','Cancel')+'</div>':
  (x.proposal?micro('Suggested edit')+copy(x.proposal,x):'')+(s.status==='Edited'?micro('Your wording')+copy(s.value,x):'')+
  '<div class="row controls">'+button('keep','Keep original')+(x.proposal?button('accept','Use edit','primary'):'')+button('edit','Rewrite')+button('flag','Flag')+'</div>')+
  '<details '+(s.comment?'open':'')+'><summary>Add a note or request another angle</summary><textarea id="comment" aria-label="Note for this passage" placeholder="What should change?">'+esc(s.comment)+'</textarea></details>'+
- '<div class="bar">'+button('prev','Previous','',undefined,'back')+'<span class="muted">'+(current+1)+' / '+items.length+'</span>'+button('next','Next','',undefined,'next')+'</div></section>'
+ '<div class="bar">'+button('prev','Previous','',undefined,'back')+'<span class="muted">'+(current+1)+' / '+items.length+'</span><div class="row">'+(nextOpen>=0?button('nextOpen','Next open','',undefined,'next'):'')+button('next','Next','',undefined,'next')+'</div></div></section>'
 }
 function review(){
- return '<div class="grid"><div>'+micro('Original copy')+items.map((x,j)=>
- '<button class="item '+(current===j?'active':'')+'" data-id="go'+j+'">'+metadata(j)+copy(x.original,x)+'</button>'+(narrow.matches&&current===j?note():'')).join('')+'</div>'+(narrow.matches?'':note())+'</div>'
+ return '<div class="grid"><div>'+micro('Working copy')+items.map((x,j)=>
+ '<button class="item '+(current===j?'active':'')+'" data-id="go'+j+'">'+metadata(j)+copy(state[j].value,x)+'</button>'+(narrow.matches&&current===j?note():'')).join('')+'</div>'+(narrow.matches?'':note())+'</div>'
 }
 function preview(){
  const pending=items.filter((x,j)=>x.verify||state[j].status==='Flagged').length
@@ -132,7 +152,7 @@ function report(){
  })].filter(Boolean).join('\n\n')
 }
 function decisions(){
- return '<div class="stack"><div class="bar"><h2>Decisions &amp; open questions</h2>'+button('copy','Copy decisions','primary')+'</div><span id="result" class="muted" role="status">Paste back into chat. Flags and unconfirmed facts stay visible.</span><textarea id="output" aria-label="Review decisions" readonly rows="8">'+esc(report())+'</textarea><div>'+
+ return '<div class="stack"><div class="bar"><h2>Decisions &amp; open questions</h2><div class="row">'+button('reset','Reset choices')+button('copy','Copy decisions','primary')+'</div></div><span id="result" class="muted" role="status">Paste back into chat. Flags and unconfirmed facts stay visible.</span><textarea id="output" aria-label="Review decisions" readonly rows="8">'+esc(report())+'</textarea><div>'+
  items.map((x,j)=>'<button class="item" data-id="go'+j+'">'+metadata(j)+(x.verify?'<p class="warn">'+esc(x.verify)+'</p>':'')+'</button>').join('')+'</div></div>'
 }
 function render(){
@@ -143,17 +163,27 @@ function focusPassage(){
  const el=document.querySelector('.active')
  if(el){el.focus({preventScroll:true});el.scrollIntoView({block:'nearest'})}
 }
-document.addEventListener('input',e=>{if(e.target.id==='comment')state[current].comment=e.target.value})
+document.addEventListener('input',e=>{if(e.target.id==='comment'){state[current].comment=e.target.value;persist()}})
 document.addEventListener('keydown',e=>{if(editing&&e.key==='Escape')document.querySelector('[data-id="cancel"]').click()})
 document.addEventListener('click',async e=>{
  const action=e.target.closest('button')?.dataset.id
  if(!action)return
  if(action==='copy'){
-  const result=document.querySelector('#result')
-  try{await navigator.clipboard.writeText(report());result.textContent='Copied. Paste your decisions into chat.'}
-  catch{document.querySelector('#output').select();result.textContent='Text selected. Press ⌘C or Ctrl+C to copy.'}
+  try{
+   await navigator.clipboard.writeText(report())
+   copyNotice='Copied · paste into chat'
+   renderHeader()
+   const result=document.querySelector('#result')
+   if(result)result.textContent='Copied. Paste your decisions into chat.'
+  }catch{
+   copyNotice=''
+   tab='Decisions';render()
+   document.querySelector('#output').select()
+   document.querySelector('#result').textContent='Text selected. Press ⌘C or Ctrl+C to copy.'
+  }
   return
  }
+ copyNotice=''
  if(editing&&!['cancel','save'].includes(action)){
   document.querySelector('#words').focus()
   document.querySelector('#words').setCustomValidity('Save or cancel your wording before leaving.')
@@ -168,10 +198,17 @@ document.addEventListener('click',async e=>{
   if(action==='phone')phone=!phone;else source=action
   render();main.querySelector('[data-id="'+action+'"]').focus();return
  }
+ if(action==='reset'){
+  state=initialState();undo.length=0;editing=false;persist()
+  render();return
+ }
  if(action==='undo'){
-  const prev=undo.pop();current=prev.index;Object.assign(state[current],prev.choice)
+  const prev=undo.pop();current=prev.index;Object.assign(state[current],prev.choice);persist()
  }else if(action.startsWith('go'))current=Number(action.slice(2))
- else if(action==='prev'||action==='next')current=(current+(action==='next'?1:-1)+items.length)%items.length
+ else if(action==='nextOpen'){
+  const idx=nextOpenIndex()
+  if(idx>=0)current=idx
+ }else if(action==='prev'||action==='next')current=(current+(action==='next'?1:-1)+items.length)%items.length
  else if(action==='edit'||action==='cancel')editing=action==='edit'
  else{
   let val=x.original
@@ -184,13 +221,17 @@ document.addEventListener('click',async e=>{
   undo.push({index:current,choice:{status:s.status,value:s.value}})
   s.status=({keep:'Original',accept:'Accepted',save:'Edited',flag:'Flagged'})[action]
   s.value=action==='accept'?x.proposal:action==='flag'?s.value:val
+  persist()
  }
  tab='Review';render()
  if(editing)document.querySelector('#words').focus()
- else if(action.startsWith('go')||['prev','next','undo'].includes(action)){
+ else if(action.startsWith('go')||['prev','next','nextOpen','undo'].includes(action)){
   focusPassage()
   if(narrow.matches)document.querySelector('.active').scrollIntoView({block:'start'})
- }else document.querySelector('[data-id="next"]').focus({preventScroll:true})
+ }else{
+  const target=document.querySelector('[data-id="nextOpen"]')||document.querySelector('[data-id="next"]')
+  if(target)target.focus({preventScroll:true})
+ }
 })
 narrow.addEventListener('change',()=>{
  if(tab!=='Review')return

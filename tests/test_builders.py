@@ -163,6 +163,24 @@ class BuilderTests(unittest.TestCase):
             directory = self.make_round(**changes)
             self.assertNotEqual(self.run_cli("five", directory, self.base / f"invalid-{i}.html").returncode, 0)
 
+    def test_ui_exports_include_updated_review_and_viewer_behaviors(self):
+        copy_out = self.base / "review-ui.html"
+        self.assertEqual(self.run_cli("clear", self.make_copy(), copy_out).returncode, 0)
+        review_html = copy_out.read_text(encoding="utf-8")
+        self.assertIn("let tab='Review'", review_html)
+        self.assertIn("button('copy','Copy decisions','primary')", review_html)
+        self.assertIn("button('nextOpen','Next open'", review_html)
+        self.assertIn(".badge.flag", review_html)
+        self.assertIn("copy(state[j].value,x)", review_html)
+
+        five_out = self.base / "viewer-ui.html"
+        self.assertEqual(self.run_cli("five", self.make_round(difficultCase="Hard case"), five_out).returncode, 0)
+        viewer_html = five_out.read_text(encoding="utf-8")
+        self.assertIn('id="difficult"', viewer_html)
+        self.assertIn('"difficultCase": "Hard case"', viewer_html)
+        self.assertIn("'Note on '+label(", viewer_html)
+        self.assertIn("button.onclick=()=>preview(i)", viewer_html)
+
 
 if __name__ == "__main__":
     unittest.main()

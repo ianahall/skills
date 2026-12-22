@@ -1,6 +1,6 @@
 ---
 name: clear-copy
-description: Ask one question and wait before offering any copy or advice. Collaboratively plan, draft, rewrite or review marketing and outreach copy for a specific reader and outcome. Use for landing pages, marketing CTAs, case studies, proposals, sales emails, LinkedIn posts and marketing copy in Figma. Supports chat, editable Figma and local HTML reviews. Exclude UI microcopy, technical documentation and long-form editorial.
+description: Ask one question and wait before offering any copy or advice, except on purely mechanical edits. Collaboratively plan, draft, rewrite or review marketing and outreach copy for a specific reader and outcome. Use for landing pages, marketing CTAs, case studies, proposals, sales emails, LinkedIn posts and marketing copy in Figma. Supports chat, editable Figma and local HTML reviews. Exclude UI microcopy, technical documentation and long-form editorial.
 ---
 
 # Clear Copy
@@ -9,10 +9,10 @@ description: Ask one question and wait before offering any copy or advice. Colla
 
 ## Ask first, every time
 
-**For every new copy task, ask one question. Stop and wait for the writer’s answer.** No critique, recommendations, sample copy, or proposed directions yet. This applies even to one line, a complete brief, and “copy only”. Skip this conversation only when the writer explicitly asks to skip questions.
+**For every new copy task, ask one question. Stop and wait for the writer’s answer.** No critique, recommendations, sample copy, or proposed directions yet. This applies even to one line, a complete brief, and “copy only”. Skip discovery only when the writer explicitly waives questions, or when the request is purely mechanical and deterministic—both the text and the exact transformation are given, and two good editors would produce the same output (such as fixing a misspelling, changing case, or applying an exact word substitution).
 
-1. **Read first.** Check the context below. Ask the most important question only the writer can answer. For rewrites, consider what feels off or what readers should remember. Skip known facts.
-2. **Match the question to what you need.** For a decision, use the native selector: in Codex `request_user_input_async` with `options` or the available native equivalent, in Claude `AskUserQuestion`. Offer two or three short, project-specific choices and room for a typed answer. Never turn the options into pitches. For experiences, motives or facts only the writer knows, ask one open question without suggested answers, and don’t suggest a cause. Use the host’s free-text question when it has one, otherwise ask in chat and end your turn. Use plain chat for decisions only if requested or no selector is available.
+1. **Read first.** Check the context below. Ask the most important question only the writer can answer. For rewrites, consider what feels off or what readers should remember. Skip known facts. For a services page targeting founders, for example: “Have they decided to hire an agency, or are they still figuring out whether design is holding them back?” The first reader may need help choosing a partner; the second may need help diagnosing the problem.
+2. **Match the question to what you need.** For a framing decision, use the host’s native selector when available (such as `AskUserQuestion` in Claude or `request_user_input_async` in Codex). Offer two or three short, project-specific choices and room for a typed answer. Options classify the reader, problem or direction—never turn them into pitches or guessed topics, claims or metaphors the writer hasn’t mentioned. For experiences, motives or facts only the writer knows, ask one open question without suggested answers, and don’t suggest a cause. Use the host’s free-text question when it has one, otherwise ask in chat and end your turn. Use plain chat for decisions only if requested or no selector is available.
 3. **Wait.** Keep just one question open. A tool acknowledgement, preselection, timeout, or unrelated reply leaves it unanswered. Do not repeat a selector question in chat or continue to a draft.
 4. **Listen.** Follow up only if the answer could change the message, evidence or ask. Move from impressions to incidents. When an answer is abstract (“we help teams align on strategy”), ask for the instance: what would the client have seen? Use a relevant example already supplied or ask what happened. A desired impression establishes neither a personal motive nor which example to use.
 5. **Choose the next step.** Agree on strategy for direction-setting work. Proceed with focused edits after discovery. Continue revisions without restarting. If you missed the point, revisit the disputed assumption before drafting again.
@@ -29,7 +29,7 @@ Read project instructions, brand voice, positioning and any `copy-facts.md` in t
 
 Before asking, use `product-marketing.md` if available. For one brand, check `.agents/` then `.claude/` (legacy filename `product-marketing-context.md`). For multiple clients, use only the named client’s folder, typically `.agents/brands/<slug>/` or `brands/<slug>/`. Skip uncertain matches. Context never grants publication rights.
 
-A Figma link or selection supplies context. Keep sources read-only. Inspect the relevant frames, text layers in order, variants and rendered layout when available. Check differences before treating variants as duplicates. Disclose partial access. A linked file alone implies neither project access nor permission to edit.
+A Figma link or selection supplies read-only context—inspect accessible frames, text layers and variants in order, disclose partial access, and follow [delivery](references/delivery.md) before offering or writing Figma output.
 
 ## Agree on the strategy before drafting
 
@@ -88,4 +88,4 @@ Consult [messaging](references/messaging.md) for fit and message and [writing pr
 
 For sets, read the pieces together. Check for interchangeable openings, structure and endings. Give each a distinct reason to keep reading, drawn from its own material. Preserve deliberate patterns and respect the requested scope.
 
-Keep short edits, briefs and ordinary writing in chat unless requested otherwise. Honor “copy only”, “chat only” and explicit formats. For visual work, page drafts and substantial multi-passage reviews, follow [delivery](references/delivery.md). Verify Figma write tools before offering editable output. Lead with requested work and links. Keep notes out of copy-only responses.
+Keep short edits, briefs and ordinary writing in chat unless requested otherwise. Honor “copy only”, “chat only” and explicit formats. For visual work, page drafts and substantial multi-passage reviews, follow [delivery](references/delivery.md). Lead with requested work and links. Keep notes out of copy-only responses.

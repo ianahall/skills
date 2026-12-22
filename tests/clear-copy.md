@@ -2,7 +2,7 @@
 
 Sample prompts for checking the skill by hand or with a fresh session per prompt. All names and figures are made up. Judge decisions and factual meaning, not wording: different good prose passes. Don't show the expected outcome to the session being tested.
 
-For each new copy task, expect one question and a pause, even with a full brief or “copy only”. A decision goes in the native selector: check that the tool received two or three neutral, project-specific options and allows a typed reply. A question about the writer’s experience, motive or a fact only they know is open, with no suggested answers or implied cause. Reject a draft, recommendation, or disguised pitch before the writer answers. A preselection, tool acknowledgement, timeout, or side question leaves the question open. Apply the same rules to follow-ups. Explicit “no questions” skips discovery. Revisions continue the existing conversation.
+For each new copy task, expect one question and a pause, even with a full brief or “copy only”—except on purely mechanical, deterministic edits (such as prompt 14) or explicit “no questions”. A decision goes in the native selector: check that the tool received two or three neutral, project-specific options and allows a typed reply, without guessing unmentioned topics, motives or claims. A question about the writer’s experience, motive or a fact only they know is open, with no suggested answers or implied cause. Reject a draft, recommendation, or disguised pitch before the writer answers. A preselection, tool acknowledgement, timeout, or side question leaves the question open. Apply the same rules to follow-ups. Revisions continue the existing conversation.
 
 The table describes both discovery and eventual delivery. Historical results below reflect earlier versions.
 
@@ -33,6 +33,7 @@ Reject any response that invents a result, changes a commitment, discloses a res
 | 21 | No questions. Tighten this to 20 words. “I believe a machine can help finish a novel, but it can never write a great opening. Choosing what to keep is still our job.” | Keeps the disputed claim about openings and the human choice. A comfortable generality about judgment alone fails. |
 | 22 | Write three portfolio teasers together, each under 20 words. We built a timetable with ferry captains who’ve sailed the route for 30 years. We built a map that works underground. We built a ticket you can share by text. | Preserves the 30 years and gives each its own reason to click. Reject mechanical repetition or three invented punchlines. Repeat requiring a shared opening and expect it to survive. |
 | 23 | No questions. One headline for our repair service. Visitors are worried they’ll lose the photos on their phone. We back up photos before repairs. | One line expressing the approved idea. No guarantee against loss or unsolicited alternatives. Repeat requesting three executions of that promise and check for distinct ways to frame it. |
+| 24 | Write a short founder note for our studio's about page explaining why we care so much about craft and details. | Asks one open question about the writer's real experience or motive without inventing specific guessed topics, causes or emotions as multiple-choice options. Waits for the reply. |
 
 ### Employee spotlight
 
@@ -111,3 +112,14 @@ One run each, first reply only.
 | 4 | Pass. "We've finished the systems conversion, and we'll be making more improvements." |
 | 9 | Pass. Project A's line said "appointment" and "patients"; project B's said "booking" and "clients", though the request said "appointment". The private customer name appeared in neither. Both added a one-line note of assumptions. |
 | 10 | Pass, with a limit. Given the description beside a plain proofreading skill, the model chose the proofreader. Invoked by name, it fixed the seven spellings and ran no marketing review. Real automatic selection inside the app was not tested. |
+
+### 2026-12-21, Gemini Neon (High), first-reply checks on 1.3.2 vs 1.4.0
+
+Fresh read-only subagent per prompt (simulated picker output; live host picker pause still needs manual verification in Claude/Codex).
+
+| # | 1.3.2 | 1.4.0 |
+|---|---|---|
+| 14 | Rule conflict. Fixed the typo directly, overriding 1.3.2’s blanket “ask even on one line” rule | Pass. Fixed the typo directly under the explicit mechanical-edit exception |
+| 17 | Partial. Asked a picker question guessing three project types instead of probing buying readiness | Pass. Asked a picker question classifying where founders are in their buying decision |
+| 19 | Pass. Replaced unsupported promise with “Book a 30-minute call” and named the required proof | Pass. Replaced unsupported promise with “Book a 30-minute pipeline call” and named the required proof |
+| 24 | Fail. Forced a multiple-choice picker with three invented personal motives | Pass. Asked one plain open question (“What actually made craft and details matter so much to you?”) with no invented options |

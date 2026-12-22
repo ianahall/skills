@@ -17,7 +17,7 @@ Focus on one decision. Default to five viable answers. Respect the requested cou
 
 Before asking, use `product-marketing.md` if available. For one brand, check `.agents/` then `.claude/` (legacy filename `product-marketing-context.md`). For multiple clients, use only the named client’s folder, typically `.agents/brands/<slug>/` or `brands/<slug>/`. Skip uncertain matches. Context never grants publication rights.
 
-Inspect accessible Figma frames, variants, dimensions, text and rendered states. Report limits. Keep originals read-only. A link implies neither format nor edit permission.
+A Figma link or selection supplies read-only context—inspect accessible frames, variants and states, disclose limits, and follow [delivery](references/delivery.md) before offering or writing Figma output.
 
 Use known answers. Clarify scope with concrete choices such as the closing panel, both calls to action or the whole page. If the user defers, choose the smallest useful scope. Skip unrelated audits.
 
@@ -25,7 +25,7 @@ Use known answers. Clarify scope with concrete choices such as the closing panel
 
 Probe the unresolved assumption most likely to change the set or the winner, even when you could start building. For “get us more bookings”, ask whether the problem is empty slots or too many calls with people the business can’t help. Ask follow-ups only while the answers could change the work. Resolve ambiguity that would make the options solve different problems: a mistyped postcode and a valid postcode outside the delivery area need different recovery paths. Check the product first, then ask one specific question. For broad briefs, establish who needs to do what, what must survive and how far structure, copy, visual language or behavior can change. Usually two or three follow-ups suffice. Stop when you can name the shared task, protected elements including their behavior, and the main decision. If several independent decisions are open, start with the highest-impact one, explain the order and carry the chosen direction into later rounds. Never guess a missing target. When questions are waived, state the narrowest workable assumptions.
 
-Use the host’s native picker for decisions. Ask one question at a time. Accept typed alternatives and use chat for open questions when preferred or free text is unavailable. Wait for a real reply. Acknowledgements, defaults, timeouts and silence never count as answers or approval.
+For framing decisions, use the host’s native picker when available (such as `AskUserQuestion` in Claude or `request_user_input_async` in Codex), one question at a time, with room for a typed answer. For open questions or when no picker is available, ask in plain chat and end your turn. Wait for a real reply. Acknowledgements, defaults, timeouts and silence never count as answers or approval.
 
 ## Choose a strategy
 
@@ -49,7 +49,7 @@ Moving a fictional appointment may teach nothing about booking. Picking a time t
 
 Before sketching or coding a new set, give the decision, constants and priority criteria. Pitch one line per idea with a stable letter, neutral name, concrete moment and intended benefit. Flag dependencies. Protect agreed copy and controls. Avoid rankings and spoilers. For concepts only, stop here. If blind review excludes advance ideas, show just the decision and constants.
 
-Check [delivery](references/delivery.md) before offering output. **Combine approval and format in one decision.** With a connected, write-capable Figma tool, offer “Build in HTML”, “Build in Figma”, “Build both” and “Change ideas”. Otherwise offer “Build in HTML” and “Change ideas”. With a known viable format offer “Build this set” and “Change ideas”. Accept a different strategy in words. A scope choice alone never approves the lineup.
+Follow [delivery](references/delivery.md) to check available formats, then **combine approval and format in one decision** (e.g. “Build in HTML” and “Change ideas”, adding Figma or Both only when delivery confirms write access, or “Build this set” and “Change ideas” when the format is already settled). Accept a different strategy in words. A scope choice alone never approves the lineup.
 
 Wait for the reply. For changes, retain accepted letters, recheck replacements and show just the revisions for approval. Skip the approval pause for “just build it”, “no questions”, an explicitly supplied or approved lineup or a direct refinement of an agreed idea. Resolve only genuinely missing delivery details. With questions waived, use HTML unless another format was requested. Never guess a Figma destination.
 
