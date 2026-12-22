@@ -15,8 +15,12 @@ button[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--ink)}
 #tabs{min-width:0;max-width:100%}#tabs button{min-width:42px;max-width:100%;overflow-wrap:anywhere;font-family:var(--ddc);letter-spacing:.08em;display:inline-flex;align-items:center;gap:6px}#tabs span{font:500 15px var(--body);letter-spacing:0}#tabs .dot{width:7px;height:7px;border-radius:999px;background:var(--pink);flex:none}#tabs .dot.picked{background:var(--red)}button[aria-pressed=true] .dot.picked{background:var(--red-deep)}select{max-width:100%}.row{min-width:0;max-width:100%}body{overflow-wrap:anywhere}#fixed,#difficult{font-size:15px}#fixed strong,#difficult strong{font:400 12px var(--ddc);letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}#stage{display:grid;gap:32px 16px;grid-template-columns:minmax(0,1fr)}
 #stage.dual{grid-template-columns:repeat(2,minmax(0,1fr))}article{grid-row:1;min-width:0;border-radius:10px;border:1px solid var(--line);overflow:hidden;background:var(--raised);display:flex;flex-direction:column}
 [hidden]{display:none!important}.bar{padding:14px 18px}.bar strong{font:700 18px/1.25 var(--body);letter-spacing:-.01em;color:#fff}.bar p{font-size:14px;margin-bottom:0;color:var(--muted)}.bar div{flex:1;min-width:160px}
-.bar button[aria-pressed=false]{background:#fff;color:var(--ink);border-color:#fff}.bar button[aria-pressed=false]:hover{background:var(--red);border-color:var(--red);color:#fff}
-.bar button[aria-pressed=true]{background:var(--red-deep);border-color:var(--red-deep);color:#fff}
+.bar button.choose[aria-pressed=false]{background:#fff;color:var(--ink);border-color:#fff}.bar button.choose[aria-pressed=false]:hover{background:var(--red);border-color:var(--red);color:#fff}
+.bar button.choose[aria-pressed=true]{background:var(--red-deep);border-color:var(--red-deep);color:#fff}
+.bar button.note-btn[data-has-note=true]{border-color:var(--pink);color:var(--pink)}
+.card-note{padding:10px 18px 14px;border-top:1px solid var(--line);background:var(--well)}
+.card-note textarea{margin:0;min-height:56px;background:var(--raised);font-size:14px;line-height:1.45;padding:9px 12px}
+.card-note textarea::placeholder{color:#ffffff8c}
 #picked-pill{background:var(--red-deep);border-color:var(--red-deep);color:#fff}
 #picked-pill:hover{background:var(--red);border-color:var(--red)}
 .well{background:var(--well);overflow:auto;margin-top:auto}iframe{border:0;background:white;display:block;width:100%;height:clamp(340px,var(--fit,calc(100dvh - 340px)),1100px);margin:auto}
@@ -104,24 +108,38 @@ const views=data.options.map((o,i)=>{
  tab.title=o.name;
  tab.onclick=()=>select(i);$('#tabs').append(tab);
  $('#other').add(new Option(label(i)+' · '+o.name,i));
- card.innerHTML='<div class="bar"><div><strong></strong><p></p></div><button aria-pressed="false"></button></div><div class="well"><iframe sandbox="allow-scripts allow-forms"></iframe></div>';
+ card.innerHTML='<div class="bar"><div><strong></strong><p></p></div><div class="row"><button type="button" class="note-btn" aria-expanded="false">Note</button><button type="button" class="choose" aria-pressed="false"></button></div></div><div class="card-note" hidden><textarea rows="2"></textarea></div><div class="well"><iframe sandbox="allow-scripts allow-forms"></iframe></div>';
  card.querySelector('strong').textContent=label(i)+'  /  '+o.name;
  card.querySelector('p').textContent=o.description;
- const frame=card.querySelector('iframe'),button=card.querySelector('button');
+ const frame=card.querySelector('iframe'),button=card.querySelector('.choose'),noteBtn=card.querySelector('.note-btn'),noteBox=card.querySelector('.card-note'),noteInput=noteBox.querySelector('textarea');
  frame.title=label(i)+' · '+o.name;
+ noteInput.setAttribute('aria-label','Note on '+label(i)+' ('+o.name+')');
+ noteInput.placeholder='Jot a note on '+label(i)+' (included when you copy a reply)…';
+ noteBtn.onclick=()=>{
+  const open=noteBox.hidden;
+  noteBox.hidden=!open;
+  noteBtn.setAttribute('aria-expanded',open);
+  if(open)noteInput.focus();
+  fit();
+ };
+ noteInput.oninput=()=>{
+  notes.set(i,noteInput.value);
+  updateBadges();
+ };
  button.setAttribute('aria-haspopup','dialog');
  button.onclick=()=>preview(i);
  $('#stage').append(card);
- return {tab,card,frame,button};
+ return {tab,card,frame,button,noteBtn,noteBox,noteInput};
 });
 function select(i){if(i===second)second=current;current=i;render()}
-function render(){
- $('#compare').setAttribute('aria-pressed',dual);$('#stage').classList.toggle('dual',dual);
- $('#other').hidden=!dual;$('#other').value=second;
+function updateBadges(){
  pickedPill.hidden=pick<0;
  if(pick>=0)pickedPill.textContent='Picked '+label(pick)+' · Reply';
- views.forEach(({tab,card,frame,button},i)=>{
-  const o=data.options[i],hasNote=Boolean((notes.get(i)||'').trim()),isPick=pick===i;
+ views.forEach(({tab,button,noteBtn,noteInput},i)=>{
+  const o=data.options[i],text=notes.get(i)||'',hasNote=Boolean(text.trim()),isPick=pick===i;
+  if(document.activeElement!==noteInput&&noteInput.value!==text)noteInput.value=text;
+  noteBtn.textContent=hasNote?'Edit note':'Note';
+  noteBtn.dataset.hasNote=hasNote;
   tab.replaceChildren(label(i));
   if(data.options.length<=6){
    const name=document.createElement('span');name.textContent=o.name;tab.append(name);
@@ -130,11 +148,18 @@ function render(){
    const dot=document.createElement('span');dot.className='dot'+(isPick?' picked':'');dot.setAttribute('aria-hidden','true');tab.append(dot);
   }
   tab.setAttribute('aria-label',label(i)+' · '+o.name+(isPick?' (picked)':'')+(hasNote?' (has note)':''));
-  tab.setAttribute('aria-pressed',i===current);$('#other').options[i].disabled=i===current;
-  card.hidden=i!==current&&(!dual||i!==second);card.style.order=i===current?0:1;
-  if(!card.hidden&&!frame.hasAttribute('srcdoc'))frame.srcdoc=o.html;
   button.textContent=(isPick?'Selected ':'Choose ')+label(i);button.setAttribute('aria-pressed',isPick);
   button.title=isPick?'Reopen your reply':'Preview a reply for '+label(i);
+ });
+}
+function render(){
+ $('#compare').setAttribute('aria-pressed',dual);$('#stage').classList.toggle('dual',dual);
+ $('#other').hidden=!dual;$('#other').value=second;
+ updateBadges();
+ views.forEach(({tab,card,frame},i)=>{
+  tab.setAttribute('aria-pressed',i===current);$('#other').options[i].disabled=i===current;
+  card.hidden=i!==current&&(!dual||i!==second);card.style.order=i===current?0:1;
+  if(!card.hidden&&!frame.hasAttribute('srcdoc'))frame.srcdoc=data.options[i].html;
  });
  fit();
 }
@@ -225,7 +250,7 @@ copy.onclick=async()=>{
 };
 function fit(){
  const cards=views.filter(v=>!v.card.hidden).map(v=>v.card);
- const tallest=Math.max(...cards.map(c=>c.querySelector('.bar').getBoundingClientRect().height));
+ const tallest=Math.max(...cards.map(c=>c.querySelector('.bar').getBoundingClientRect().height+c.querySelector('.card-note').getBoundingClientRect().height));
  const top=$('#stage').getBoundingClientRect().top+window.scrollY;
  const padding=$('#stage').classList.contains('phone') ? 28 : 0;
  $('#stage').style.setProperty('--fit',(window.innerHeight-top-tallest-padding-22)+'px');

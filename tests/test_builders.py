@@ -168,7 +168,9 @@ class BuilderTests(unittest.TestCase):
         self.assertEqual(self.run_cli("clear", self.make_copy(), copy_out).returncode, 0)
         review_html = copy_out.read_text(encoding="utf-8")
         self.assertIn("let tab='Review'", review_html)
-        self.assertIn("button('copy','Copy decisions','primary')", review_html)
+        self.assertIn("button('copy',copyLabel,'primary')", review_html)
+        self.assertIn("Still open: ", review_html)
+        self.assertIn("Click again to reset", review_html)
         self.assertIn("button('nextOpen','Next open'", review_html)
         self.assertIn(".badge.flag", review_html)
         self.assertIn("copy(state[j].value,x)", review_html)
@@ -179,6 +181,7 @@ class BuilderTests(unittest.TestCase):
         self.assertIn('id="difficult"', viewer_html)
         self.assertIn('"difficultCase": "Hard case"', viewer_html)
         self.assertIn("'Note on '+label(", viewer_html)
+        self.assertIn('class="note-btn"', viewer_html)
         self.assertIn("button.onclick=()=>preview(i)", viewer_html)
 
 

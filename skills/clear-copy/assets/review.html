@@ -83,7 +83,7 @@ document.title=data.title+' · Clear Copy'
 for(const [k,v] of Object.entries({page:theme.paper,text:theme.ink,brand:theme.accent,face:theme.type==='sans'?'system-ui':'Georgia,serif'}))
  if(v) document.documentElement.style.setProperty('--'+k,v)
 const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
-let tab='Review',current=0,phone=false,source='Working',editing=false,copyNotice=''
+let tab='Review',current=0,phone=false,source='Working',editing=false,copyNotice='',confirmReset=false
 const undo=[], narrow=matchMedia('(max-width:740px)'), storageKey='clear-copy:'+data.roundId
 const initialState=()=>items.map(x=>({status:x.proposal||x.verify?'Open':'Unchanged',value:x.original,comment:''}))
 let state=initialState()
@@ -115,7 +115,8 @@ function nextOpenIndex(){
 }
 function renderHeader(){
  const left=state.filter(s=>s.status==='Open').length
- head.innerHTML='<div class="bar"><div>'+'<span class="tag">Clear Copy</span>'+micro(data.roundId)+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','Undo'):'')+'<span class="muted" role="status">'+(copyNotice||left+' open')+'</span>'+button('copy','Copy decisions','primary')+'</div></div>'+
+ const copyLabel=left?'Copy decisions ('+left+' open)':'Copy decisions'
+ head.innerHTML='<div class="bar"><div>'+'<span class="tag">Clear Copy</span>'+micro(data.roundId)+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','Undo'):'')+'<span class="muted" role="status">'+(copyNotice||left+' open')+'</span>'+button('copy',copyLabel,'primary')+'</div></div>'+
  '<nav aria-label="Review views">'+['Review','Strategy','Preview','Decisions'].map(t=>button(t,t,'',tab===t)).join('')+'</nav>'
 }
 function strategy(){
@@ -146,13 +147,15 @@ function preview(){
  '<div class="preview '+(phone?'phone':'')+'">'+items.map((x,j)=>button('go'+j,source==='Original'?x.original:state[j].value,x.kind||'body')).join('')+'</div>'
 }
 function report(){
- return ['['+data.roundId+'] '+data.title,data.scope||'',data.outcome,...items.map((x,j)=>{
+ const left=state.filter(s=>s.status==='Open').length
+ return ['['+data.roundId+'] '+data.title,data.scope||'',data.outcome,left?'Still open: '+left+' of '+items.length+' passages':'',...items.map((x,j)=>{
  const s=state[j]
  return [(j+1)+'. '+x.name+' — '+s.status,s.value,x.verify?'Verify: '+x.verify:'',s.comment?'Note: '+s.comment:''].filter(Boolean).join('\n')
  })].filter(Boolean).join('\n\n')
 }
 function decisions(){
- return '<div class="stack"><div class="bar"><h2>Decisions &amp; open questions</h2><div class="row">'+button('reset','Reset choices')+button('copy','Copy decisions','primary')+'</div></div><span id="result" class="muted" role="status">Paste back into chat. Flags and unconfirmed facts stay visible.</span><textarea id="output" aria-label="Review decisions" readonly rows="8">'+esc(report())+'</textarea><div>'+
+ const resetBtn=confirmReset?button('reset','Click again to reset','warn'):button('reset','Reset choices')
+ return '<div class="stack"><div class="bar"><h2>Decisions &amp; open questions</h2><div class="row">'+resetBtn+button('copy','Copy decisions','primary')+'</div></div><span id="result" class="muted" role="status">Paste back into chat. Flags and unconfirmed facts stay visible.</span><textarea id="output" aria-label="Review decisions" readonly rows="8">'+esc(report())+'</textarea><div>'+
  items.map((x,j)=>'<button class="item" data-id="go'+j+'">'+metadata(j)+(x.verify?'<p class="warn">'+esc(x.verify)+'</p>':'')+'</button>').join('')+'</div></div>'
 }
 function render(){
@@ -176,13 +179,15 @@ document.addEventListener('click',async e=>{
    const result=document.querySelector('#result')
    if(result)result.textContent='Copied. Paste your decisions into chat.'
   }catch{
-   copyNotice=''
+   if(action!=='reset')confirmReset=false
+ copyNotice=''
    tab='Decisions';render()
    document.querySelector('#output').select()
    document.querySelector('#result').textContent='Text selected. Press ⌘C or Ctrl+C to copy.'
   }
   return
  }
+ if(action!=='reset')confirmReset=false
  copyNotice=''
  if(editing&&!['cancel','save'].includes(action)){
   document.querySelector('#words').focus()
@@ -199,7 +204,14 @@ document.addEventListener('click',async e=>{
   render();main.querySelector('[data-id="'+action+'"]').focus();return
  }
  if(action==='reset'){
-  state=initialState();undo.length=0;editing=false;persist()
+  if(!confirmReset){
+   confirmReset=true;render()
+   const result=document.querySelector('#result')
+   if(result)result.textContent='Click again to clear all saved choices and notes for this round.'
+   document.querySelector('[data-id="reset"]')?.focus()
+   return
+  }
+  confirmReset=false;state=initialState();undo.length=0;editing=false;persist()
   render();return
  }
  if(action==='undo'){
