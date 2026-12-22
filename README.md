@@ -2,32 +2,33 @@
 
 **Delegate the creative work. Bring your judgment.**
 
-I built these two skills so I could brief Claude or Codex the way I’d brief a talented writer or designer. I want them to ask the questions I’ve overlooked and come back with ideas I wouldn’t have thought of.
+I built these two skills so I could brief Claude the way I’d brief a talented writer or designer. A good collaborator doesn’t just take the order. They ask the question you hadn’t thought of, tell you when the brief is off and come back with ideas you wouldn’t have had.
 
-Say you ask for a better booking page. A good first question might be “Are there too many empty slots, or too many calls with people you can’t help?” Your answer changes both the work and how you’ll judge it.
+- **[Clear Copy](#clear-copy)** works out what to say before polishing how to say it, then drafts or reviews copy for the reader you want to reach.
+- **[Give Me Five](#give-me-five)** explores five genuinely different ways to solve one design problem and builds prototypes you can compare.
 
-- **[Clear Copy](#clear-copy)** checks what you can promise and prove, then drafts or revises the copy for the reader you want to reach.
-- **[Give Me Five](#give-me-five)** explores five ways to solve one design problem and builds prototypes you can compare.
+Both explain what they recommend and why. You make the final call.
 
-Both explain what they recommend and why. You steer the work and make the final call.
-
-**First time using a skill?** Think of it as a way of working you can call up with one command. [Install both](#install), then try one of the prompts below.
-
-[Choose Figma, HTML or both](#choose-your-output) · [How I built them](#how-i-built-them)
+**First time using a skill?** It’s a way of working you call up with one command. [Install both](#install), then try one of the prompts below.
 
 ## Clear Copy
 
-You want someone to reply and ask for a sample checklist. You ask AI for a punchier subject line. But the email ends with “Book a call.”
-
-Clear Copy looks for that kind of mismatch. It might suggest changing the last line first.
+You want someone to reply and ask for a sample checklist. You ask AI for a punchier subject line. But the email ends with “Book a call.” Clear Copy spots that mismatch and suggests fixing the last line first.
 
 > Want to see a sample checklist? I can send one over.
 
-Use it to plan, draft or review a landing page, sales email, proposal or case study. If a claim is too strong, it suggests wording you can support and tells you what evidence would justify saying more. It starts every new copy task with one question and waits for your answer. When it needs a decision, you can pick an option or type your own. When it needs something only you know, like what happened or why it matters, it asks openly.
+What it does that a quick prompt won’t:
 
-When you’re deciding how to introduce yourself or position an offer, Clear Copy reads the surrounding material, recommends what the reader should remember and explains what to save for later. You can adjust that direction before it drafts. Focused edits skip this extra step. Say “copy only” to skip the strategy discussion or “no questions” to go straight to the work.
+- **Asks the one question only you can answer, then waits.** For a services page aimed at founders: “Have they decided to hire an agency, or are they still figuring out whether design is holding them back?” The first reader needs help choosing a partner. The second needs help naming the problem.
+- **Plays your point back to you.** Before it recommends a direction, it says what it thinks you’re trying to say, to whom and what you want them to do. It’s specific enough to be wrong, so you can correct it in a sentence.
+- **Tells you when the goal is weak.** If the objective is vague or tries to do three jobs, it proposes a better one and explains why. You choose, and it works to your choice.
+- **Won’t let a claim outrun the proof.** “Three teams use it daily” doesn’t become “saves two hours a day”. It gives you the strongest wording you can support and says what evidence would justify more. When it shortens a line, “in a two-week pilot” survives.
+- **Reads like a stranger.** Reviews start where your reader starts. Where would they get lost? What would they think you’re claiming? Which paragraph would they skip? For long pieces, it can hand the piece to a fresh Claude that hasn’t seen the brief, so nothing fills the gaps for you.
+- **Keeps your voice.** It tries several versions of the lines that matter, keeps the strongest and leaves good original lines alone. Edits that only sound different get reverted.
 
 ![Clear Copy shows the original meeting request alongside a suggested invitation to reply for a sample.](docs/images/clear-copy.png)
+
+Use it for landing pages, sales emails, proposals, case studies and LinkedIn posts. The HTML review panel lets you accept, edit or flag each suggestion. Say “copy only” to skip the strategy discussion or “no questions” to go straight to the work.
 
 **Try it** with a draft, URL or Figma frame.
 
@@ -39,19 +40,20 @@ When you’re deciding how to introduce yourself or position an offer, Clear Cop
 
 ## Give Me Five
 
-I asked for five ideas for our services page. So much changed between versions that comparing them was a design project in itself.
+I asked AI for five ideas for our services page. So much changed between versions that comparing them was a design project in itself. Give Me Five fixes that.
 
-Now each round focuses on one decision. The pitch spells out what can change and what to look for when you compare the results. Give Me Five can use your design system and code to keep everything else consistent.
+What it does that a quick prompt won’t:
 
-**By default, you see the five ideas before anything gets built.** You can swap an idea or change the whole approach. At least one idea must challenge an assumption. If you’re designing a daily reminder, the assumption might be that someone has to set it. Could finishing today’s task set up tomorrow’s automatically?
-
-For tasks like booking a call, it checks what makes each idea useful. Take away the animation and the artwork. Can you still tell how each option helps someone understand, decide or act?
-
-Once you approve the set, try the prototypes side by side. Open the folded recommendation to see where the top two differ and what would change the pick. Ask for a blind review to leave the answer out of the file entirely. Borrow an idea from another option or refine the one you like.
+- **Asks the question that changes the answer.** “Get us more bookings” could mean too many empty slots or too many calls with people you can’t help. A mistyped postcode and one outside your delivery area need different fixes.
+- **Changes one thing at a time.** Each round focuses on one decision and holds everything else steady, using your design system and code where it can. You compare ideas, not noise.
+- **Pitches before it builds.** You see five one-line ideas first. Swap one, change the approach or approve the set.
+- **Guarantees at least one surprise.** It names the obvious answer and its obvious opposite, then pushes past both. Designing a daily reminder? Maybe nobody has to set it. Finishing today’s task could set up tomorrow’s.
+- **Checks the ideas really differ.** Strip away the styling and animation. If two options help people in the same way, one gets replaced before you see it.
+- **Recommends without deciding for you.** Try working prototypes side by side. Unfold the recommendation to see where the top two differ and what would change the pick, or ask for a blind review and judge first.
 
 ![Give Me Five compares two ways to recognise a book, by its cover or the last passage you read.](docs/images/give-me-five.png)
 
-**Take your pick back to chat.** In the HTML viewer, click **Choose** on a design. **Preview reply** shows the message you’ll copy. You can add a note like “Keep the excerpt from C, but bring back the cover from A.” Click **Copy reply**, then paste it into your original chat and send. Choosing a design on its own leaves your project untouched.
+**Take your pick back to chat.** In the HTML viewer, click **Choose** on a design and add a note like “Keep the excerpt from C, but bring back the cover from A.” Click **Copy reply** and paste it into your chat. Choosing a design leaves your project untouched.
 
 **Try it** on a single interaction or a whole experience.
 
