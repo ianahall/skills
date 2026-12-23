@@ -53,7 +53,7 @@ h2{font:700 24px/1.15 var(--body);letter-spacing:-.01em}
 .item strong{font:700 20px/1.25 var(--body);letter-spacing:-.01em}
 .item .arrow{display:inline;vertical-align:-2px;margin-left:8px}
 .badge{font:600 12px/1.2 var(--body);padding:calc(3px + .1em) 9px calc(3px - .1em);border-radius:999px;background:var(--paper);color:var(--muted);border:1px solid var(--rule)}
-.badge.done{background:var(--surface);color:var(--ink);border-color:var(--rule-strong)}
+.badge.done{background:var(--ink);color:#fff;border-color:var(--ink)}
 .badge.verify{background:color-mix(in srgb,var(--yellow) 34%,#fff);color:var(--ink);border-color:color-mix(in srgb,var(--yellow) 65%,var(--ink))}
 .badge.flag{background:var(--red-tint);color:var(--red-deep);border-color:color-mix(in srgb,var(--red) 45%,#fff)}
 .warn{background:color-mix(in srgb,var(--yellow) 22%,#fff);color:var(--ink);padding:12px 14px;border-radius:8px;font-size:15px}
@@ -117,7 +117,7 @@ function nextOpenIndex(){
 function renderHeader(){
  const left=state.filter(s=>s.status==='Open').length
  const copyLabel=left?'Copy decisions ('+left+' open)':'Copy decisions'
- head.innerHTML='<div class="bar"><div>'+'<span class="tag">Clear Copy</span>'+micro(data.roundId)+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','Undo'):'')+'<span class="muted" role="status">'+(copyNotice||left+' open')+'</span>'+button('copy',copyLabel,'primary')+'</div></div>'+
+ head.innerHTML='<div class="bar"><div>'+'<span class="tag">Clear Copy</span>'+micro(data.roundId)+'<h1>'+esc(data.title)+'</h1></div><div class="row">'+(undo.length?button('undo','Undo'):'')+'<span class="muted" role="status">'+copyNotice+'</span>'+button('copy',copyLabel,'primary')+'</div></div>'+
  '<nav aria-label="Review views">'+['Review','Strategy','Preview','Decisions'].map(t=>button(t,t,'',tab===t)).join('')+'</nav>'
 }
 function strategy(){
