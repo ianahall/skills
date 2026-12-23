@@ -1,27 +1,29 @@
 <!doctype html><!-- clear-copy review -->
 <html lang="en"><head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>Clear Copy review</title>
 <style>
 *{box-sizing:border-box}
-:root{--paper:#f6f6f8;--surface:#fff;--ink:#252525;--muted:#252525a6;--rule:#25252524;--rule-strong:#25252557;--red:#e73e3e;--red-deep:#c8302f;--red-tint:#fdf1f1;--pink:#f8b8b9;--blue:#3354a5;--yellow:#f8d50a;
+:root{--paper:#f6f6f8;--surface:#fff;--ink:#252525;--muted:#252525a6;--rule:#25252524;--rule-strong:#25252557;--red:#e73e3e;--red-deep:#c8302f;--red-tint:#fdf1f1;--pink:#f8b8b9;--on-ink:#fff;--accent:var(--red-deep);--focus:var(--blue);color-scheme:light dark;--blue:#3354a5;--yellow:#f8d50a;
  --body:Geomanist,Outfit,system-ui,sans-serif;--ddc:'DDC Hardware','Chakra Petch',ui-monospace,monospace;--section-px:clamp(24px,5vw,80px);--measure:760px;--gap-cards:32px}
+@media(prefers-color-scheme:dark){:root{--paper:#252525;--surface:#2f2f2f;--ink:#fff;--muted:#ffffffb8;--rule:#ffffff24;--rule-strong:#ffffff57;--red-tint:#3b2a2a;--on-ink:#252525;--accent:var(--pink);--focus:var(--pink)}}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--body);overflow-wrap:anywhere}
 button,textarea{font:inherit;color:inherit}
 button{cursor:pointer;background:var(--surface);border:1px solid var(--rule-strong);border-radius:999px;padding:calc(9px + .1em) 16px calc(9px - .1em);min-height:44px;font-size:15px;font-weight:500;line-height:1.3;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 button:hover{border-color:var(--ink)}
 button:disabled{cursor:default;opacity:.45}
-button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+button[aria-pressed=true]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
 .primary{background:var(--red-deep);color:#fff;border-color:var(--red-deep)}
-.primary:hover{background:color-mix(in srgb,var(--red-deep) 82%,var(--ink));border-color:transparent}
+.primary:hover{background:color-mix(in srgb,var(--red-deep) 82%,#252525);border-color:transparent}
 .arrow{flex:none;transition:transform .15s}
 button:hover .arrow{transform:translateX(4px)}
 .back{transform:scaleX(-1)}button:hover .back{transform:scaleX(-1) translateX(4px)}
 @media(prefers-reduced-motion:reduce){.arrow{transition:none}}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-::selection{background:var(--pink);color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+::selection{background:var(--pink);color:#252525}
 textarea{caret-color:var(--red)}
 header,main{padding:24px var(--section-px)}
 header{padding-bottom:0}
@@ -32,7 +34,7 @@ nav button[aria-pressed=true]{background:transparent;color:var(--ink);box-shadow
 .bar,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .bar{justify-content:space-between}
 .micro{font:400 12px/1.55 var(--ddc);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.micro .num{color:var(--red-deep);margin-right:8px}
+.micro .num{color:var(--accent);margin-right:8px}
 .tag{display:inline-block;background:var(--red-deep);color:#fff;font:400 13px/1 var(--ddc);letter-spacing:.14em;text-transform:uppercase;padding:7px 16px 7px 10px;margin-right:10px;clip-path:polygon(0 0,100% 0,100% 55%,calc(100% - 9px) 100%,0 100%)}
 .muted,footer{color:var(--muted);font-size:13px;line-height:1.55}
 footer{text-align:center;padding:24px var(--section-px)}
@@ -55,16 +57,16 @@ h2{font:700 24px/1.15 var(--body);letter-spacing:-.01em}
 .item strong{font:700 20px/1.25 var(--body);letter-spacing:-.01em}
 .item .arrow{display:inline;vertical-align:-2px;margin-left:8px}
 .badge{font:600 12px/1.2 var(--body);padding:calc(3px + .1em) 9px calc(3px - .1em);border-radius:999px;background:var(--paper);color:var(--muted);border:1px solid var(--rule)}
-.badge.done{background:var(--ink);color:#fff;border-color:var(--ink)}
-.badge.verify{background:color-mix(in srgb,var(--yellow) 34%,#fff);color:var(--ink);border-color:color-mix(in srgb,var(--yellow) 65%,var(--ink))}
-.badge.flag{background:var(--red-tint);color:var(--red-deep);border-color:color-mix(in srgb,var(--red) 45%,#fff)}
-.warn{background:color-mix(in srgb,var(--yellow) 22%,#fff);color:var(--ink);padding:12px 14px;border-radius:8px;font-size:15px}
+.badge.done{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+.badge.verify{background:color-mix(in srgb,var(--yellow) 34%,var(--surface));color:var(--ink);border-color:color-mix(in srgb,var(--yellow) 65%,var(--ink))}
+.badge.flag{background:var(--red-tint);color:var(--accent);border-color:color-mix(in srgb,var(--red) 45%,var(--surface))}
+.warn{background:color-mix(in srgb,var(--yellow) 22%,var(--surface));color:var(--ink);padding:12px 14px;border-radius:8px;font-size:15px}
 button.warn{border:0}
 .note{padding:14px;background:var(--paper);border-radius:8px;font-size:15px}
 .controls button{flex:1 1 auto}
 textarea{width:100%;resize:vertical;border:1px solid var(--rule-strong);border-radius:8px;padding:12px;min-height:120px;background:var(--surface)}
 textarea:focus{border-color:var(--ink)}
-summary{padding-block:11px;cursor:pointer;color:var(--red-deep);font-weight:600;font-size:15px;text-decoration:underline 1.5px;text-underline-offset:4px}
+summary{padding-block:11px;cursor:pointer;color:var(--accent);font-weight:600;font-size:15px;text-decoration:underline 1.5px;text-underline-offset:4px}
 details p{margin:8px 0}
 .preview{margin:18px auto 0;padding:clamp(20px,5vw,68px);border:1px solid var(--rule);background:var(--page,#fff);color:var(--text,#292621);font:18px/1.6 var(--face,Georgia);border-radius:10px}
 .preview.phone{max-width:390px;padding:24px}
