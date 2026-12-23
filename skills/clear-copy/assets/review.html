@@ -21,6 +21,8 @@ button:hover .arrow{transform:translateX(4px)}
 .back{transform:scaleX(-1)}button:hover .back{transform:scaleX(-1) translateX(4px)}
 @media(prefers-reduced-motion:reduce){.arrow{transition:none}}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+::selection{background:var(--pink);color:var(--ink)}
+textarea{caret-color:var(--red)}
 header,main{padding:24px var(--section-px)}
 header{padding-bottom:0}
 nav{display:flex;gap:6px;flex-wrap:wrap;margin-top:24px;border-bottom:1px solid var(--rule)}
